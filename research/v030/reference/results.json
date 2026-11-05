@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "scope": "Finite numerical diagnostics, analytic conditional construction; no certified roundoff or microscopic reservoir model.",
+  "parameters_fixed_from_v020": {
+    "coupling": 0.35,
+    "omega": 0.8,
+    "gamma": 0.7,
+    "T": 1.3
+  },
+  "checks": {
+    "released_benchmark_agreement": 5.38251753984227e-16,
+    "L2_kraus_complete": 0.0,
+    "L2_bare_energy_commutator": 0.0,
+    "L2_shift_overlap": 1.1102230246251565e-16,
+    "L2_prepared_isometry_bound": 2.220446049250313e-16,
+    "L2_shared_reference_archive": 3.710394782990769e-16,
+    "L4_kraus_complete": 0.0,
+    "L4_bare_energy_commutator": 0.0,
+    "L4_shift_overlap": 0.0,
+    "L4_prepared_isometry_bound": 1.6653345369377348e-16,
+    "L4_shared_reference_archive": 3.633923060211682e-16,
+    "L8_kraus_complete": 0.0,
+    "L8_bare_energy_commutator": 0.0,
+    "L8_shift_overlap": 1.1102230246251565e-16,
+    "L8_prepared_isometry_bound": 1.1102230246251565e-16,
+    "L8_shared_reference_archive": 3.8909759525263166e-16,
+    "L16_kraus_complete": 0.0,
+    "L16_bare_energy_commutator": 0.0,
+    "L16_shift_overlap": 2.220446049250313e-16,
+    "L16_prepared_isometry_bound": 8.326672684688674e-17,
+    "L32_kraus_complete": 0.0,
+    "L32_bare_energy_commutator": 0.0,
+    "L32_shift_overlap": 2.220446049250313e-16,
+    "L32_prepared_isometry_bound": 4.163336342344337e-17,
+    "L64_kraus_complete": 0.0,
+    "L64_bare_energy_commutator": 0.0,
+    "L64_shift_overlap": 2.220446049250313e-16,
+    "L64_prepared_isometry_bound": 0.0,
+    "dephased_reference_archive": 3.685684415645578e-16,
+    "dephased_reference_first_scalar": 3.1250700253694e-16,
+    "dephased_reference_second_scalar": 2.8913818718279886e-16,
+    "quadrature_12_vs_16": 7.712863259918597e-17,
+    "archive_normalization": 8.605531232796989e-16
+  },
+  "minimum_co_rotating_archive_effect_eigenvalue": 0.0023728539511398005,
+  "co_rotating_ideal_B_given_A": {
+    "source_pair_total_variation": 3.4681865669280998e-15,
+    "target_pair_total_variation": 0.0003506445711159454,
+    "deficiency_lower_bound": 0.0001753222855562386,
+    "maximum_mean_free_energy": 1.03937349206134,
+    "free_energy_spectral_cap": 2.2,
+    "constant_postprocessor_upper_bound_on_pair": 0.0001753222855566429
+  },
+  "co_rotating_ideal_A_given_B": {
+    "source_pair_total_variation": 3.604848895517182e-14,
+    "target_pair_total_variation": 0.0019299268102417866,
+    "deficiency_lower_bound": 0.0009649634051028691,
+    "maximum_mean_free_energy": 1.0363350467540273,
+    "free_energy_spectral_cap": 2.2,
+    "constant_postprocessor_upper_bound_on_pair": 0.0009649634051136849
+  },
+  "finite_reference_cases": [
+    {
+      "coherent_support_length": 2,
+      "reference_dimension": 6,
+      "initial_reference_mean_energy_over_detector_gap": 2.5,
+      "coherence": 0.5000000000000001,
+      "B_not_postprocessing_A_lower_bound": 8.76611427779181e-05,
+      "A_not_postprocessing_B_lower_bound": 0.000482481702546052,
+      "initial_phase_half_diamond_upper_bound": 0.5773502691896256
+    },
+    {
+      "coherent_support_length": 4,
+      "reference_dimension": 8,
+      "initial_reference_mean_energy_over_detector_gap": 3.5,
+      "coherence": 0.8090169943749475,
+      "B_not_postprocessing_A_lower_bound": 0.0001418387085075778,
+      "A_not_postprocessing_B_lower_bound": 0.0007806717936760818,
+      "initial_phase_half_diamond_upper_bound": 0.3568220897730899
+    },
+    {
+      "coherent_support_length": 8,
+      "reference_dimension": 12,
+      "initial_reference_mean_energy_over_detector_gap": 5.5,
+      "coherence": 0.9396926207859084,
+      "B_not_postprocessing_A_lower_bound": 0.00016474905799649327,
+      "A_not_postprocessing_B_lower_bound": 0.0009067689911029601,
+      "initial_phase_half_diamond_upper_bound": 0.20051164424058035
+    },
+    {
+      "coherent_support_length": 16,
+      "reference_dimension": 20,
+      "initial_reference_mean_energy_over_detector_gap": 9.5,
+      "coherence": 0.9829730996839018,
+      "B_not_postprocessing_A_lower_bound": 0.00017233709047687558,
+      "A_not_postprocessing_B_lower_bound": 0.0009485330693953167,
+      "initial_phase_half_diamond_upper_bound": 0.1065423243476451
+    },
+    {
+      "coherent_support_length": 32,
+      "reference_dimension": 36,
+      "initial_reference_mean_energy_over_detector_gap": 17.5,
+      "coherence": 0.9954719225730846,
+      "B_not_postprocessing_A_lower_bound": 0.00017452841267257474,
+      "A_not_postprocessing_B_lower_bound": 0.0009605939760903747,
+      "initial_phase_half_diamond_upper_bound": 0.054942863818791446
+    },
+    {
+      "coherent_support_length": 64,
+      "reference_dimension": 68,
+      "initial_reference_mean_energy_over_detector_gap": 33.5,
+      "coherence": 0.9988322268323266,
+      "B_not_postprocessing_A_lower_bound": 0.00017511754889547074,
+      "A_not_postprocessing_B_lower_bound": 0.0009638365467305911,
+      "initial_phase_half_diamond_upper_bound": 0.027901889633421027
+    }
+  ],
+  "fixed_phase_vs_co_rotating_archive_TV_for_free_ground_input": 0.06799933964676645,
+  "no_postselection": true,
+  "same_reference_reused_without_reset": true,
+  "phase_rotation_included": true,
+  "full_field_interaction_energy_conservation_established": false
+}

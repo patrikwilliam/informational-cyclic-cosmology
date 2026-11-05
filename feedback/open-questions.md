@@ -1,6 +1,6 @@
 # Open Questions
 
-This document accompanies version 0.2.0 (19 October 2026). Its purpose is to
+This document accompanies version 0.3.0 (3 November 2026). Its purpose is to
 identify what remains unresolved.
 
 The first selection-rule issue is isolated as a finite-dimensional
@@ -80,6 +80,20 @@ and memory resources are required? The same-POVM reset counterexample prevents
 substituting first-outcome agreement for instrument agreement. Neither the
 analytic continuum argument nor selected Lean proofs establishes different
 generated algebras, physical algebra selection or an ICC transition.
+
+The v0.3.0 [finite-resource study](../research/v030/README.md) specifies a
+shared reference and internal countdown, then retains both statistical
+witnesses under small modelled faults over a finite window. Its co-rotating
+readout differs from the original fixed-phase experiment. Can a fixed
+microscopic writer and reader realize this labelled instrument and its
+retention rule, with full interaction energy, preparation, phase, reservoirs
+and memory costs accounted for? Can their errors be certified below the
+required separation margins rather than inferred from numerical agreement?
+An autonomous finite-window reader or retained completion latch is still
+missing. The Lean statistical bounds do not derive these physical inputs.
+Applying gravitational observer-entropy constructions additionally requires
+the appropriate constraints, regions, clock representation and trace
+calibration; the finite countdown does not supply them.
 
 ## Main failure points
 

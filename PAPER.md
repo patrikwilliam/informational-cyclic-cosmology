@@ -8,19 +8,18 @@ ORCID: [0009-0008-1618-6619](https://orcid.org/0009-0008-1618-6619)
 
 DOI (all versions): [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416)
 
-Version: 0.2.0
+Version: 0.3.0
 
-Release date: 19 October 2026
+Release date: 3 November 2026
 
 Status: speculative hypothesis, not a completed physical theory.
 
-Revision note: version 0.2.0 adds a conditional continuum detector and
-outcome-bearing tick construction. Its two retained-record marginals have
-different operator systems under a stipulated instrument. A same-POVM
-counterexample exposes instrument dependence. Selected detector identities
-and a conditional span lemma are Lean-checked, not the continuum dynamics.
-Earlier results and core postulates are unchanged; no physical algebra
-selector or aeonic transition is derived.
+Revision note: version 0.3.0 adds finite reference reuse, an internally
+controlled stopping clock and a finite-window record-fault study. Selected
+statistical bounds are Lean-verified; numerical margins and device dynamics
+are not formally certified. Earlier results and core postulates are retained.
+No microscopic instrument, physical algebra selector or aeonic transition is
+derived.
 
 ## Abstract
 
@@ -29,34 +28,28 @@ observable algebra of one conserved global state, rather than restart external
 time. No physical selector, quantitative cosmological prediction or new general
 factorization theorem is supplied.
 
-Finite studies constrain the proposal: an interaction-projection selector
-encounters a preliminary obstruction; restricted Einstein-Cartan-inspired CAR
-examples fail robustness and specificity tests. A scrambling example has an
-internally certified entangled strict local minimum, but a product competitor
-has lower cost and better recovery.
+Earlier finite studies constrain the proposal: tested selectors encounter
+obstructions or fail robustness and specificity tests. Refactorization and
+measurement examples clarify algebra-relative entropy and access without
+deriving an entropy reset. Reference redistribution changes attainable effects
+under specified restrictions, not their generated algebra. A continuum
+detector yields distinct marginal operator systems under a supplied labelled
+instrument; a same-POVM alternative removes that distinction.
 
-For a fixed Bell state, specified protocols give reduced-state entropies of one
-and zero bits but observational entropies of two and five-thirds bits. On
-arbitrary inputs at nonzero sharpness, the measurement statistics require access
-beyond the first original qubit, without establishing coherent subsystem control
-or an entropy reset.
+The new finite study combines a shared quantum reference, a dissipative
+countdown and retained outcome records. In a co-rotating readout distinct from
+the original fixed-phase experiment, numerical paired-input witnesses exclude
+classical simulation of either marginal from the other at stated parameters.
+Both witnesses survive specified small clock and flagged-record faults over a
+finite inspection window. All failure outcomes are retained. Scoped Lean proofs
+verify statistical contraction, witness lower bounds, perturbation stability
+and flagged-erasure scaling, not the numerical margins or full dynamics.
 
-A reference example gives smaller attainable effect sets after unread priming
-under fixed symmetry restrictions and loss of old-input access. Retaining that
-input restores equivalence under full symmetric control. Both reduced sets
-span the same qubit algebra.
-
-A continuum detector with a fixed effective tick-and-record law gives compatible
-marginals whose operator systems intersect only in scalars under a supplied
-tetrahedral Luders instrument. Different generated algebras are not established.
-The instrument is not microscopically derived; a same-POVM alternative makes
-the second marginal field-independent.
-
-Stability and prescribed transport remain conditional. Arithmetic reconstruction
-encounters stationary entropy equality and full-norm instability. Selected
-components are Lean-checked, not complete constructions. Physical algebra
-selection, cosmological entropy, relational dynamics, repeatability and tests
-remain open. Reported reviews are LLM-assisted, not independent expert review.
+This is a conditional effective-model result, not a microscopic apparatus or a
+gravitational clock. The compatible marginals do not establish different full
+observable algebras. Physical selection, cosmological entropy, relational
+transition dynamics, repeatability and empirical tests remain unresolved.
+Reported reviews are LLM-assisted, not independent expert review.
 
 ## Scope and Claimed Contribution
 
@@ -92,6 +85,16 @@ uses ordinary apparatus time and supplied material resources, not a derived
 Page-Wootters clock or a cosmological boundary. The version number marks a new
 research branch, not resolution of the main selection problem.
 
+Version 0.3.0 adds Appendix E and a finite-resource implementation study. It
+distinguishes the original fixed-phase readout from a shared-reference
+co-rotating experiment, then replaces an externally switched stop with a
+prepared finite countdown. Numerical witnesses survive stated finite-window
+faults; statistical bounds are separately Lean-checked. The writer, bath,
+preparation and final inspection remain supplied effective ingredients.
+Neither a fully autonomous microscopic apparatus nor the main ICC selector
+is derived. Existing reference-frame and clock methods are used without a
+claim to a new general principle.
+
 The narrower claim explored here is that these ingredients may admit a distinct
 cosmological application. In this interpretation, successive aeons are not
 fundamentally successive global states. They are different locally readable
@@ -124,6 +127,7 @@ limited to the proposed synthesis and research question.
 | Arithmetic reconstruction | Stationary entropy equality; full-norm instability; conditional finite-access stability | An independently derived selector, uniform energy-only guarantee, or ICC no-go |
 | Finite reference redistribution | Strictly smaller attainable effect set under fixed symmetry and reduced access | A different generated algebra, derived access boundary, or ICC transition |
 | Outcome-bearing ticks | Distinct marginal operator systems under a fixed stipulated instrument | Different generated algebras, microscopic instrument derivation, or an ICC transition |
+| Finite reference and clock resources | Positive numerical statistical witnesses with reference reuse, internal stopping and specified finite-window faults; formal statistical bounds | Certified numerical margins, a fully autonomous material apparatus, new full algebras, or an ICC transition |
 
 The [v0.1.5 reproducibility supplement](./research/v015/README.md) separates
 analytic identities, exact-arithmetic certificates, numerical checks and
@@ -140,6 +144,9 @@ Its access restrictions remain explicit inputs.
 The [v0.2.0 supplement](./research/v020/README.md) provides the tick diagnostics,
 instrument counterexample, scoped Lean verification and reproduction
 instructions. The continuum independence argument remains analytic.
+The [v0.3.0 supplement](./research/v030/README.md) separates the finite
+reference, stopping-clock and noisy-archive calculations, the scoped
+statistical proofs, and the gravitational-clock applicability boundary.
 
 ## 1. Core Postulates
 
@@ -1752,6 +1759,14 @@ still supplied; the next relevant gate is their physical derivation, not a
 new entropy calculation. Its open-system law is an effective description,
 not a proposed violation of fundamental global unitarity.
 
+Appendix E supplies a narrower finite-resource follow-up: the same reference
+can serve two writes in a co-rotating experiment, and a prepared countdown
+can control stopping through one fixed effective generator. Both statistical
+witnesses survive specified finite-window faults numerically. The new Lean
+proofs validate the statistical implications of supplied error bounds, not
+their physical derivation or the displayed decimals. This advance does not
+turn different readout capabilities into selected full observable algebras.
+
 To become a physical theory, the hypothesis needs:
 
 1. a rigorous definition of the admissible observable algebras and their
@@ -3098,8 +3113,284 @@ and numerical cross-checks. Three deliberately false controls are rejected;
 this is a regression check, not physical validation. The scoped proof work
 does not establish a microscopic instrument or an ICC transition.
 
+## Appendix E. Finite Reference, Clock and Record Resources
+
+### E.1 Scope and fixed preparation
+
+This appendix tests finite feasibility of retaining two statistically
+distinct measurements, not a cosmological transition. The
+[full derivation and reproducibility package](./research/v030/README.md)
+separate three experiments: Appendix D's fixed-phase readout at a prescribed
+horizon, a shared-reference co-rotating readout, and that co-rotating
+experiment with internal stopping. Increasing reference size does not by
+itself make the co-rotating experiment converge to the original fixed-phase
+one. The following finite calculation does not extend the continuum
+independence proof to noisy material apparatus.
+
+In model units with $\hbar=1$, use a three-level field surrogate
+
+$$
+H_F=\operatorname{diag}(0,0.9,2.2),\qquad
+Q=\begin{pmatrix}0.2&0.6&0.1i\\0.6&-0.3&0.4\\-0.1i&0.4&0.1\end{pmatrix},
+$$
+
+$$
+H_{FD}=H_F\otimes I+I\otimes\Omega Z/2+gQ\otimes Z,
+\qquad g=0.35,\quad\Omega=0.8,\quad\gamma=0.7.
+$$
+
+Use the tetrahedral $M_j$ of Appendix D, with at most two detector events
+and both labels retained. The field input, detector $|+\rangle$, and quantum
+reference are initially in product. The detector and reference preparations
+are phase-aligned. The countdown begins at its top level, the two-write
+counter and label registers are blank, and the loss indicator is untriggered.
+Preparation, relative phase and re-preparation are supplied resources. No
+laboratory energy or timescale is calibrated by these model units.
+
+### E.2 Shared finite reference
+
+The reference is a twelve-level ladder, with $L=8$:
+
+$$
+H_R=\Omega\sum_{n=0}^{L+3}n|n\rangle\langle n|,\qquad
+|\chi_L\rangle=\sqrt{\frac2{L+1}}\sum_{r=1}^L
+\sin\frac{\pi r}{L+1}|r+1\rangle.
+$$
+
+Its initial mean bare energy is $5.5\Omega$. On the accessed energy sectors,
+with detector labels $e_0=1,e_1=0$, lift the instrument as
+
+$$
+K_j=\sum_{a,b}(M_j)_{ab}|a\rangle\langle b|\otimes S^{e_b-e_a},
+$$
+
+where $S$ raises the reference ladder on the accessed support. Complete the
+unvisited edge sectors as in the [reference construction](./research/v030/reference/README.md).
+This gives $\sum_jK_j^\dagger K_j=I$ and $[K_j,H_D+H_R]=0$.
+Energy-shift reference constructions are established prior art
+(Aberg, 2014), not a new dilation principle here.
+
+The same reference is reused twice without resetting. Since the intervening
+field coupling is diagonal in detector $Z$, its shifts telescope from the
+initial to final detector energy index. Tracing the reference weights the
+initial off-diagonal detector terms by $c_L=\cos(\pi/9)$ once, not twice.
+Common free evolution generated by $H_D+H_R$ cancels in record probabilities.
+The co-rotating record statistics therefore equal those from
+
+$$
+H=H_F\otimes I+gQ\otimes Z,\qquad\rho_D=(I+c_LX)/2.
+$$
+
+This is a record-probability identity, not equality of the final joint
+apparatus states or replacement of the physical nonzero gap by zero.
+Clock-dependent hazards below preserve the trajectory identity. Full
+interaction-energy conservation remains unresolved: generally
+$[K_j,H_{FD}+H_R]\ne0$, with the field identity understood in $K_j$.
+Bare-energy conservation alone is not a microscopic implementation.
+
+### E.3 Internally controlled stopping
+
+A separate $N+1=33$ level countdown starts at $|N\rangle$ and has
+$H_C=\varepsilon\sum_n n|n\rangle\langle n|$. Downward jumps
+$\sqrt\kappa|n-1\rangle\langle n|$ use $N=32$, $T=1.3$ and $\kappa=N/T$.
+Every detector-write jump is multiplied by
+$P_{\rm active}=\sum_{n=1}^N|n\rangle\langle n|$.
+The effective generator is fixed and time-homogeneous; the field coupling
+is not switched off. Under ideal absorption the stop time is Erlang with
+mean $T$ and variance $T^2/N$, retaining zero- and one-event runs.
+
+For active archive generator $\mathcal L$, preparation $\mathcal I$ and
+record readout $\mathcal R$, the stopped channel is
+
+$$
+\overline{\mathcal E}_N=
+\mathcal R[\kappa(\kappa I-\mathcal L)^{-1}]^N\mathcal I.
+$$
+
+This uses established effective clock machinery (Woods, 2021). Initial bare
+clock energy $N\varepsilon$ is assigned to its reservoir in the ideal decay
+model; it is not total work or heat accounting. Reference preparation, blank
+memory, the bath, writer and reader remain supplied. Rates and energy spacing
+are not derived together from a microscopic thermal model. Autonomous-clock
+resource analyses such as Erker et al. (2017) motivate that remaining task,
+not a claim that this countdown already satisfies their implementation.
+
+### E.4 Noisy finite-window archive
+
+Keep the instrument and witness preparations fixed. Add upward clock jumps
+at rate $u=\kappa r$ below the reflecting top; terminal detector leakage at
+rate $\gamma\lambda$, with $0\le\lambda\le1$; and independent recognized
+whole-archive erasure at rate $\eta$. The terminal write amplitude is
+$\sqrt\lambda$ times the original jump, not $\lambda$. Other clock levels
+retain detector rate $\gamma$ and the counter still permits at most two events.
+The fault parameters are phenomenological, not calibrated bath or hardware
+parameters. For $r>0$, $T$ remains the ideal calibration, not the perturbed
+mean first-passage time.
+
+At inspection $D=2T=2.6$, a clock currently at zero returns its archive,
+unless erased. Otherwise the result is `unfinished`; erasure takes priority.
+This is a clock-occupancy test, not a retained first-arrival latch. All runs
+contribute to 23 outcomes: 21 archive labels, unfinished and erased. Each
+marginal has seven outcomes: missing event, four labels, unfinished, erased.
+Unfinished partial archives are coarse-grained, not postselected away.
+
+For column-convention clock generator $Q_C$, write
+$B=\operatorname{diag}(\gamma\lambda,\gamma,\ldots,\gamma)$ and
+$A_0=Q_C-B$. With $e_n$ the clock basis vectors, successful-archive weights are
+
+$$
+\begin{aligned}
+w_0&=e_0^T e^{A_0D}e_N,\\
+w_1(t)&=e_0^T e^{A_0(D-t)}B e^{A_0t}e_N,\\
+w_2(t_1,t_2)&=e_0^T e^{Q_C(D-t_2)}B
+ e^{A_0(t_2-t_1)}B e^{A_0t_1}e_N.
+\end{aligned}
+$$
+
+After the second event use $Q_C$, not $A_0$, because the counter is exhausted.
+These nonnegative weights multiply the corresponding quantum trajectory
+effects. In particular, with $U(t)=e^{-iHt}$ and
+$\mathcal F(K)=\operatorname{Tr}_D[(I\otimes\rho_D)K^\dagger K]$,
+
+$$
+\begin{aligned}
+E_0&=w_0 I,\\
+E_j&=\int_0^D w_1(t)\mathcal F((I\otimes M_j)U(t))\,dt,\\
+E_{jk}&=\int_{0<t_1<t_2<D} w_2(t_1,t_2)
+\mathcal F((I\otimes M_k)U(t_2-t_1)(I\otimes M_j)U(t_1))\,dt_1dt_2.
+\end{aligned}
+$$
+
+Add $E_{\rm unfinished}=(1-e_0^T e^{Q_CD}e_N)I$, multiply all 22 effects
+by $s=e^{-\eta D}$, and add $E_{\rm erased}=(1-s)I$.
+The scalar unfinished effect follows from input-independent clock populations
+and instrument completeness, not removal of detector outcomes. A reliable
+failure flag is assumed; generic hidden memory corruption is not modelled.
+
+The fixed inspection time evaluates a finite reliability window, without
+switching the detector. It still requires a reader. With backward jumps zero
+is not absorbing; with leakage writes can continue; with nonzero erasure rate
+the survival probability tends to zero at long delays. Permanent storage or
+fully clock-free reading would require an additional physical construction.
+
+### E.5 Statistical margin and finite results
+
+For one fixed four-state preparation set $\mathcal K$, define directed
+classical deficiency with one common column-stochastic matrix $P$:
+
+$$
+d_{\mathcal K}(B\mid A)=\inf_P\sup_{\rho\in\mathcal K}
+\operatorname{TV}(p_B(\rho),Pp_A(\rho)),\qquad
+\operatorname{TV}(p,q)=\tfrac12\|p-q\|_1.
+$$
+
+Each fixed pair supplies the lower bound
+
+$$
+\Delta_{BA}=\tfrac12[\operatorname{TV}(B_+,B_-)
+-\operatorname{TV}(A_+,A_-)]_+\le d_{\mathcal K}(B\mid A).
+$$
+
+Use the other original pair for the reverse direction; their union is
+$\mathcal K$. States and detector parameters are fixed before the fault sweep,
+with field energy support at most 2.2 in the stated model units. For the joint
+grid below, $r=\lambda=x$ and the numerical rate $\eta=x$ per model time unit.
+These quantities have different units; $x$ is not a universal noise percentage.
+
+| Setting | Lower bound on $d(B\mid A)$ | Lower bound on $d(A\mid B)$ |
+| --- | --- | --- |
+| Ideal eventual stop | $8.14562\times10^{-5}$ | $6.80924\times10^{-4}$ |
+| Ideal finite inspection | $8.14700\times10^{-5}$ | $6.80957\times10^{-4}$ |
+| Joint faults $x=10^{-7}$ | $8.14681\times10^{-5}$ | $6.80953\times10^{-4}$ |
+| Joint faults $x=10^{-4}$ | $7.95105\times10^{-5}$ | $6.77517\times10^{-4}$ |
+| Joint faults $x=10^{-3}$ | $6.19862\times10^{-5}$ | $6.46717\times10^{-4}$ |
+| Joint faults $x=10^{-2}$ | $0$ | $3.53433\times10^{-4}$ |
+
+These are rounded floating-point estimates of the paired-witness lower bounds,
+not interval-certified inequalities. A zero witness is inconclusive, not
+postprocessing equivalence or a no-go result. Positive values distinguish
+classical simulability, not measurement compatibility: both measurements
+remain marginals of the same archive. Nor do they establish different full
+algebras. In the finite ideal reference example a commutant diagnostic supports
+the same generated matrix algebra $M_3$ for both marginals, not a continuum
+or certified-rank theorem.
+
+### E.6 Robustness and formal verification boundary
+
+Classical postprocessing contracts TV. If every relevant distribution of
+$A$ and $B$ changes by at most $\epsilon_A$ and $\epsilon_B$, respectively,
+then the paired witness decreases by at most $\epsilon_A+\epsilon_B$.
+Uniform bounds on all preparations give the same bound for optimized
+deficiency. A common archive bound $\epsilon$ transfers to two fixed marginal
+readouts and gives a witness loss of at most $2\epsilon$. Original and noisy
+alphabets must be aligned, padding absent failure labels with zero.
+
+For the specified classical hazards, couple ideal and faulty runs until
+the first extra event. Their additional total rate is bounded by
+$a=u+\gamma\lambda+\eta$. Relative to ideal eventual stopping, a conservative
+finite-window archive bound is
+
+$$
+\epsilon_{\rm total}\le\min\{1,s_N(D)+1-e^{-aD}\},\qquad
+s_N(D)=e^{-\kappa D}\sum_{j=0}^{N-1}\frac{(\kappa D)^j}{j!}.
+$$
+
+At the chosen parameters, the computed sufficient threshold for both margins
+is $a<1.4273\times10^{-5}$ per model time unit, rounded downward from the
+numerical threshold. At joint $x=10^{-7}$ the conservative lower estimates
+are $6.0538\times10^{-5}$ and $6.6001\times10^{-4}$. This conditional numerical
+threshold is not a certified experimental tolerance. Larger faults can defeat
+the conservative guarantee while direct model-specific witnesses remain positive.
+The coupling argument does not cover arbitrary coherent errors, quantum
+no-click backaction or unknown bath memory.
+
+Shared, state-independent flagged erasure gives exactly
+$\operatorname{TV}(sp\oplus(1-s),sq\oplus(1-s))=s\operatorname{TV}(p,q)$
+and $\Delta_{\rm erased}=s\Delta$ for $0\le s\le1$. Keep the failure flag and
+use the same survival probability for all preparations and both measurements.
+This is neither a generic corruption law nor an asserted exact scaling law
+for optimized deficiency.
+
+The [new Lean supplement](./research/v030/lean/README.md) checks 28 declarations,
+including helpers and exact examples, with no added axioms or proof
+placeholders beyond standard classical Lean/mathlib foundations. It proves
+TV contraction from stochastic matrix entries, the paired-witness lower bound
+including the actual infimum over simulators, perturbation stability, fixed
+archive-to-marginal transfer, and the flagged-erasure identities. Three
+deliberately false controls are rejected. These are standard statistical
+consequences, not 28 new scientific results.
+
+Lean does not certify the displayed decimals, the Poisson coupling or Erlang
+derivation, the full reference/clock dynamics, the 23-effect instrument or its
+physical realization. The numerical suite reconstructs all effects, checks
+normalization and positivity, compares two quadrature orders, independently
+checks clock propagation, and tests leakage and erasure controls. It remains
+floating-point verification, distinct from exact formal proof.
+
+### E.7 Gravitational-clock applicability and next gate
+
+A direct connection between Page-Wootters conditioning and gravitational
+observer algebras already exists in De Vuyst et al. (2025a, 2025b). Their
+construction requires specified field regions, reference states, constraints,
+clock representations and appropriate traces. It is relevant prior art, not
+a derivation of those inputs for this detector. The finite dissipative
+countdown internalizes a stop command; it is not a gravitational relational
+clock, and its prepared phase reference supplies no automatic modular-time
+identification. Periodic-clock restrictions in that literature do not imply
+a universal obstruction for every clock or field algebra.
+
+The [bounded applicability review](./research/v030/bridge/README.md) records
+these distinctions. No gravitational density, calibrated cross-algebra
+entropy comparison or aeonic transition follows from this finite study.
+The next implementation gate remains a fixed microscopic writer and reader,
+with energy, phase, memory and reservoir resources accounted for and
+operational errors smaller than the required separation margins. Selecting
+physically relevant full observable algebras is a separate unresolved task.
+
 ## References
 
+- Aberg, J. (2014). [Catalytic Coherence](https://arxiv.org/abs/1304.1060v3).
+  *Physical Review Letters* 113, 150402.
 - Ahmad, S. A., Galley, T. D., Hoehn, P. A., Lock, M. P. E., and Smith, A. R. H.
   (2022). [Quantum Relativity of
   Subsystems](https://arxiv.org/abs/2103.01232). *Physical Review Letters* 128, 170401.
@@ -3157,9 +3448,20 @@ does not establish a microscopic instrument or an ICC transition.
 - DESI Collaboration (2025). [DESI DR2 Results II: Measurements of Baryon
   Acoustic Oscillations and Cosmological
   Constraints](https://arxiv.org/abs/2503.14738). *Physical Review D* 112, 083515.
+- De Vuyst, J., Eccles, S., Hoehn, P. A., and Kirklin, J. (2025a).
+  [Gravitational entropy is observer-dependent](https://arxiv.org/abs/2405.00114v3).
+  *Journal of High Energy Physics* 2025(07), 146.
+- De Vuyst, J., Eccles, S., Hoehn, P. A., and Kirklin, J. (2025b).
+  [Crossed products and quantum reference frames: on the observer-dependence
+  of gravitational entropy](https://arxiv.org/abs/2412.15502v3).
+  *Journal of High Energy Physics* 2025(07), 063.
 - Diakonov, D., Tumanov, A. G., and Vladimirov, A. A. (2011). [Low-energy
   general relativity with torsion: a systematic derivative
   expansion](https://arxiv.org/abs/1104.2432). *Physical Review D* 84, 124042.
+- Erker, P., Mitchison, M. T., Silva, R., Woods, M. P., Brunner, N., and
+  Huber, M. (2017). [Autonomous quantum clocks: does thermodynamics limit
+  our ability to measure time?](https://arxiv.org/abs/1609.06704v3).
+  *Physical Review X* 7, 031022.
 - Hackl, L., and Myers, R. C. (2018). [Circuit complexity for free
   fermions](https://arxiv.org/abs/1803.10638). *Journal of High Energy Physics*
   2018(07), 139.
@@ -3291,7 +3593,8 @@ study, the measurement-entropy and access analyses, and the finite
 entropy-stability, transport, conditional arithmetic-reconstruction and
 finite-access analyses, and the finite reference-resource and measurement-
 capability study; the conditional field-detector and outcome-bearing tick
-construction, its instrument counterexample and diagnostics; scoped Lean
+construction, its instrument counterexample and diagnostics; the finite
+shared-reference, countdown-clock and record-fault analyses; scoped Lean
 proof development and review;
 literature discovery and
 comparison; code drafting and review; manuscript organization; English drafting

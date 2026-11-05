@@ -1,0 +1,121 @@
+{
+  "status": "passed",
+  "cases": {
+    "original_fixed_phase": {
+      "omega_effective": 0.8,
+      "coherence": 1.0,
+      "quadrature_difference": 1.2580399058171029e-16,
+      "normalization_error": 8.410674680867917e-16,
+      "first_commutant": {
+        "singular_values": [
+          0.09204001640776707,
+          0.0920301476054622,
+          0.05947529473470393,
+          0.059442781935572966,
+          0.03448774647674674,
+          0.03435308353643974,
+          0.003288825883414166,
+          0.0020308771283304924,
+          6.905374342050924e-18
+        ],
+        "numerical_nullity": 1,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      },
+      "second_commutant": {
+        "singular_values": [
+          0.0170456298879301,
+          0.017044729138751782,
+          0.011035609476844175,
+          0.011032572842649895,
+          0.006473490688766085,
+          0.0064611958712861685,
+          0.00043095744940536816,
+          0.00026629220919356834,
+          1.3128329862296288e-18
+        ],
+        "numerical_nullity": 1,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      }
+    },
+    "shared_reference_L8": {
+      "omega_effective": 0.0,
+      "coherence": 0.9396926207859084,
+      "quadrature_difference": 1.1098449821889096e-16,
+      "normalization_error": 7.9314826439268e-16,
+      "first_commutant": {
+        "singular_values": [
+          0.08903916670082053,
+          0.08903881304099881,
+          0.05668250609052985,
+          0.056676348960682396,
+          0.034069771700582833,
+          0.03406315402373176,
+          0.0009406617586989307,
+          0.0005718172231794513,
+          8.833815910859127e-18
+        ],
+        "numerical_nullity": 1,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      },
+      "second_commutant": {
+        "singular_values": [
+          0.01635389862065015,
+          0.0163538619886243,
+          0.010475410845954521,
+          0.010474829979871352,
+          0.006307944709566478,
+          0.006307349795992445,
+          0.0001234151343703486,
+          7.510720204241735e-05,
+          1.4073573718692211e-18
+        ],
+        "numerical_nullity": 1,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      }
+    },
+    "dephased_reference_control": {
+      "omega_effective": 0.0,
+      "coherence": 0.0,
+      "quadrature_difference": 8.17915047710667e-17,
+      "normalization_error": 7.117017143289792e-16,
+      "first_commutant": {
+        "singular_values": [
+          6.423238634653955e-16,
+          6.419672876231183e-16,
+          4.967294289971789e-16,
+          4.600703237112907e-16,
+          2.0894170557657293e-16,
+          2.0431013791452435e-16,
+          1.930194533698027e-16,
+          5.871538632921012e-17,
+          4.486006746419513e-32
+        ],
+        "numerical_nullity": 9,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      },
+      "second_commutant": {
+        "singular_values": [
+          6.135408579215709e-16,
+          6.134863279286347e-16,
+          3.946757346473146e-16,
+          3.874718532479053e-16,
+          2.449475874748209e-16,
+          2.436155419088936e-16,
+          8.731767048813612e-17,
+          2.9036014408010583e-17,
+          2.0093633133472875e-32
+        ],
+        "numerical_nullity": 9,
+        "rank_threshold": 1e-10,
+        "identity_residual": 0.0
+      }
+    }
+  },
+  "interpretation": "Scalar commutant implies generated algebra M3 in exact finite algebra; ranks here are numerical diagnostics only.",
+  "limits": "No interval-certified rank, continuum closure, physical ability to measure products, or gravitational entropy result."
+}

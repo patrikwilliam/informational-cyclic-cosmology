@@ -1,0 +1,89 @@
+{
+  "started_utc": "2026-11-03T10:59:27.882946+00:00",
+  "timeout_seconds": 120.0,
+  "assertions_enabled": true,
+  "python_executable": "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "python_version": "3.12.14",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "suites": {
+    "reference": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v030/reference/check.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.247,
+      "original_record_comparison": "passed",
+      "output": "verification-output/reference.json",
+      "output_sha256": "b40af7644ddea4d108446559831b5c78ab0fadfed93d5c7faf055ae7227d98e2"
+    },
+    "clock": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v030/clock/check.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.63,
+      "original_record_comparison": "passed",
+      "output": "verification-output/clock.json",
+      "output_sha256": "be8f74d03a9b20ba30f32e0cb66acea2b4a669012e4caa11b57879ef506f90f0"
+    },
+    "noisy": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v030/noisy/check.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.263,
+      "original_record_comparison": "passed",
+      "output": "verification-output/noisy.json",
+      "output_sha256": "6d33ec12845dfed118879412e31c2598dc47949051f2b30ee08b5b994e9beef1"
+    },
+    "bridge": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v030/bridge/check.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.163,
+      "original_record_comparison": "passed",
+      "output": "verification-output/bridge.json",
+      "output_sha256": "7e688f0c7f823c1df3c5a5a8696c9ea5917cfb0e7acbe7b1b02de40d6d7cb400"
+    }
+  },
+  "comparison": {
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "ignored_fields": [
+      "elapsed_seconds"
+    ]
+  },
+  "lean_rerun": false,
+  "scope": "Finite floating-point diagnostics; not interval, microscopic, continuum or ICC validation.",
+  "numpy_version": "2.3.5",
+  "source_sha256": {
+    "run_checks.py": "89ad7f6d7addeb43a029fbd291b60fc44809a0bfdc8167e61af5c4e81a5598da",
+    "../v020/check.py": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+    "reference/check.py": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+    "clock/check.py": "62995f91320521d949122f5b4c4ed6673e7108fbdfc5307a9fa681b1fc593247",
+    "noisy/check.py": "95ac711f2e0d90bcdf321393ae090a4ad7e17141a4b2cd68bdbe50afe45f278c",
+    "bridge/check.py": "bbcd7cc61fca3936a5e941d0c65d7b8481d7c48ad2b118f4c54eb069d26e7f6e"
+  },
+  "original_result_sha256": {
+    "reference/results.json": "b40af7644ddea4d108446559831b5c78ab0fadfed93d5c7faf055ae7227d98e2",
+    "clock/results.json": "be8f74d03a9b20ba30f32e0cb66acea2b4a669012e4caa11b57879ef506f90f0",
+    "noisy/results.json": "4a417672192968ca162708df74e55a507dcc1696d07b9cd44c10cfd6a5ba80f2",
+    "bridge/results.json": "7e688f0c7f823c1df3c5a5a8696c9ea5917cfb0e7acbe7b1b02de40d6d7cb400"
+  },
+  "status": "passed",
+  "elapsed_seconds": 3.372,
+  "finished_utc": "2026-11-03T10:59:31.254987+00:00"
+}

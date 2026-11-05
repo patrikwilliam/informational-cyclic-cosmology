@@ -2,6 +2,27 @@
 
 Initial audit date: 2026-07-01
 
+## Version 0.3.0 Targeted Additions
+
+Date: 2026-11-03. The four new Appendix E references were checked against
+primary arXiv metadata and the relevant full-text framework/assumption
+sections. This is not another exhaustive audit of the historical bibliography.
+
+| Source | Use and limit |
+| --- | --- |
+| [Aberg (2014), v3](https://arxiv.org/abs/1304.1060v3), *Physical Review Letters* 113, 150402 | Energy-shift/coherence-reference prior art; the finite two-write completion and record identity are this note's conditional construction, not a new general dilation theorem or an unlimited-use claim attributed to the source. |
+| [Erker et al. (2017), v3](https://arxiv.org/abs/1609.06704v3), *Physical Review X* 7, 031022 | Sections II-III motivate accounting for nonequilibrium clock resources. The effective countdown is not represented as their microscopic thermal-clock implementation. |
+| [De Vuyst et al. (2025a), v3](https://arxiv.org/abs/2405.00114v3), *JHEP* 07 (2025) 146 | Direct Page-Wootters/CLPW correspondence under specified gravitational, field and observer assumptions. No such constraint or gravitational entropy is derived for this apparatus. |
+| [De Vuyst et al. (2025b), v3](https://arxiv.org/abs/2412.15502v3), *JHEP* 07 (2025) 063 | Detailed QRF/crossed-product framework and Section 8.4's periodic-clock restrictions. Neither a universal clock no-go nor an ICC transition is inferred. |
+
+The author lists, titles, version identifiers and journal references match
+the primary records. The old Woods reference is reused for effective clock
+machinery, not rebranded as a microscopic derivation. All four added sources
+are present in the manuscript bibliography and linked in the PDF. None is
+used as independent confirmation of ICC or as a substitute for the four
+explicit finite statistical proofs. This audit is AI-assisted, not human
+expert review.
+
 Version 0.1.3 update: 2026-07-18
 
 Version 0.1.4 targeted check: 2026-09-14. Equations (14) and (16) of

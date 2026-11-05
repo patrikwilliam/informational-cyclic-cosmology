@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-03",
+  "started_utc": "2026-11-03T10:24:04Z",
+  "verified_and_reviewed_by_utc": "2026-11-03T10:33:57Z",
+  "budget_seconds": 7200,
+  "deadline_utc": "2026-11-03T12:24:04Z",
+  "status": "four_requested_statistical_targets_completed_within_budget",
+  "final_recheck_seconds": 46.103,
+  "theorem_declarations_including_helpers_and_examples": 28,
+  "expected_false_controls_rejected": 3,
+  "new_installations": false,
+  "release_artifacts_changed": false,
+  "review_scope": "separate AI mathematical source and physics applicability reviews; not human peer review",
+  "not_covered": [
+    "numerical positive margins and fault cutoff",
+    "hazard coupling and Erlang tail derivation",
+    "quantum and clock dynamics",
+    "physical device-to-probability mapping",
+    "ICC algebra selection, entropy or cosmology"
+  ]
+}

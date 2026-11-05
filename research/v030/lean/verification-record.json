@@ -1,0 +1,285 @@
+{
+  "started_utc": "2026-11-03T10:32:55.990341+00:00",
+  "steps": [
+    {
+      "name": "mathlib-revision",
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/working-notes/v030-bounded-readiness-2026-11-03/lean/.lake/packages/mathlib",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.027,
+      "expected_failure": false
+    },
+    {
+      "name": "mathlib-clean",
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/working-notes/v030-bounded-readiness-2026-11-03/lean/.lake/packages/mathlib",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.274,
+      "expected_failure": false
+    },
+    {
+      "name": "version",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.777,
+      "expected_failure": false
+    },
+    {
+      "name": "build",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 13.941,
+      "expected_failure": false
+    },
+    {
+      "name": "check-IccStatistical",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "IccStatistical.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.786,
+      "expected_failure": false
+    },
+    {
+      "name": "check-IccStatisticalControls",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "IccStatisticalControls.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.696,
+      "expected_failure": false
+    },
+    {
+      "name": "audit",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "Audit.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 7.734,
+      "expected_failure": false
+    },
+    {
+      "name": "NegativeControlStability",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "NegativeControlStability.lean"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 4.255,
+      "expected_failure": true
+    },
+    {
+      "name": "NegativeControlErasure",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "NegativeControlErasure.lean"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 3.952,
+      "expected_failure": true
+    },
+    {
+      "name": "NegativeControlContraction",
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "NegativeControlContraction.lean"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 3.656,
+      "expected_failure": true
+    }
+  ],
+  "source_sha256": {
+    "Audit.lean": "418fed890f6a55b8138c94b06598841709e4747d62947082dc7224fe82b5f478",
+    "IccStatistical.lean": "085bcf0ecc6c961f5e6a882378796b2f0df68123b9142f929a7d1cb5ad0b42d2",
+    "IccStatisticalControls.lean": "7db9bff105d952ef2b8bc69a074fb4443c9e24ee3d04711e89694e1b722b0c09",
+    "NegativeControlContraction.lean": "a6600e2635b6ae870d3cdd3acd6e15910b07491e4242d3449e04aea78a1a1917",
+    "NegativeControlErasure.lean": "7fb0b6e7e7dd1ee611194b331566c983828317ba4fa07bc2b4d444d91c260177",
+    "NegativeControlStability.lean": "1ca50b9a62a033fd5d605d02d46befcebdd3844450db23c7bdb1e26358920b3b",
+    "lakefile.toml": "dcf07479e83ad1af2d377219027dfa68ae37c44651c9c53ea9bfe2d3d9ea964b",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "lake-manifest.json": "aaa55cd189edeb5928f1b5b3df019733adf964477af7ea6b1370b7ae48392b69",
+    "verify.py": "445b8aee764b30ad388c63351aedd4c61aad2d689eee5098ae4afc8ef5e94962"
+  },
+  "mathlib_revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "lean_version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "axioms": {
+    "IccStatistical.tv_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_triangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.post_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_post_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_le_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_stability_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.archive_witness_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.erase_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.kernel_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.error_range_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.error_le_worst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_range_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.deficiency_le_worst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_le_deficiency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.deficiency_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatisticalControls.coin_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatisticalControls.sharp_stability_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatisticalControls.erasure_example": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatisticalControls.signed_map_expands": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "status": "passed",
+  "elapsed_seconds": 46.103,
+  "finished_utc": "2026-11-03T10:33:42.090269+00:00"
+}
