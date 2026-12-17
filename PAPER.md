@@ -8,18 +8,18 @@ ORCID: [0009-0008-1618-6619](https://orcid.org/0009-0008-1618-6619)
 
 DOI (all versions): [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416)
 
-Version: 0.3.0
+Version: 0.3.1
 
-Release date: 3 November 2026
+Release date: 6 November 2026
 
 Status: speculative hypothesis, not a completed physical theory.
 
-Revision note: version 0.3.0 adds finite reference reuse, an internally
-controlled stopping clock and a finite-window record-fault study. Selected
-statistical bounds are Lean-verified; numerical margins and device dynamics
-are not formally certified. Earlier results and core postulates are retained.
-No microscopic instrument, physical algebra selector or aeonic transition is
-derived.
+Revision note: the unpublished version 0.3.1 retains the carrier writer-reader
+model and adds a timing-label robustness obstruction and a conditional local
+field-access example. Selected carrier proof components are formalized; the
+new algebra-access arguments are analytic, with scoped exact diagnostics, not
+Lean proofs. Core postulates and Appendices A-F are retained. No autonomous
+algebra selector, two-write implementation or aeonic transition is derived.
 
 ## Abstract
 
@@ -36,7 +36,7 @@ under specified restrictions, not their generated algebra. A continuum
 detector yields distinct marginal operator systems under a supplied labelled
 instrument; a same-POVM alternative removes that distinction.
 
-The new finite study combines a shared quantum reference, a dissipative
+The preceding finite study combines a shared quantum reference, a dissipative
 countdown and retained outcome records. In a co-rotating readout distinct from
 the original fixed-phase experiment, numerical paired-input witnesses exclude
 classical simulation of either marginal from the other at stated parameters.
@@ -45,10 +45,26 @@ finite inspection window. All failure outcomes are retained. Scoped Lean proofs
 verify statistical contraction, witness lower bounds, perturbation stability
 and flagged-erasure scaling, not the numerical margins or full dynamics.
 
-This is a conditional effective-model result, not a microscopic apparatus or a
-gravitational clock. The compatible marginals do not establish different full
-observable algebras. Physical selection, cosmological entropy, relational
-transition dynamics, repeatability and empirical tests remain unresolved.
+The present increment specifies one quadratic-kinetic carrier passing two
+fixed interaction regions, implementing one prescribed write and a coherent
+reader without an intermediate ideal copy. An analytic finite-window bound
+controls the full labelled instrument and record errors. Energy conservation,
+including residual interaction energy, bounds reader uptake and actual mean
+carrier depletion for a fixed probe. This calibrated model does not implement
+the earlier two-write archive or transfer its statistical margins.
+
+Two separate access tests sharpen the remaining problem. For a specified Weyl
+pair, arbitrarily weak timing-label corruption makes the conditional generated
+algebras coincide. Conversely, one fixed local two-field model has scalar early
+and nonscalar late induced records throughout supplied timing windows. The
+latter establishes different generated readout algebras, not full regional
+measurement access. Hard bounds on actual readout events, switching and the
+terminal probe measurement remain inputs; the existing Erlang clock does not
+provide those bounds. Neither construction derives an autonomous selector.
+
+These are conditional model results, not a complete material apparatus or a
+gravitational clock. Physical selection, cosmological entropy, relational transition dynamics,
+repeatability and empirical tests remain unresolved.
 Reported reviews are LLM-assisted, not independent expert review.
 
 ## Scope and Claimed Contribution
@@ -95,6 +111,22 @@ Neither a fully autonomous microscopic apparatus nor the main ICC selector
 is derived. Existing reference-frame and clock methods are used without a
 claim to a new general principle.
 
+Version 0.3.1 adds Appendix F: a finite internal writer-reader coupled to one
+unbounded but quadratic-kinetic carrier. An explicit Hamiltonian replaces the
+assumed instantaneous copy, with finite read-window and mean-energy bounds.
+Selected finite and scalar proof components are separately formalized. The
+calibrated couplings, prepared resources, support geometry and terminal
+pointer interface remain supplied. No new general copying principle or
+scattering framework is claimed, and no two-write archive result is inferred.
+
+The same unpublished version adds Appendix G, a separate algebra-access branch.
+It combines a conditional timing-label obstruction with a local 1+1-dimensional
+field example protected against support-bounded timing uncertainty. The latter
+compares actual induced effects, not causal regions alone. Its supplied
+spacetime switching and readout supports are not derived from the carrier or
+countdown models, and its analytic proof is not Lean-certified. This is neither
+a new general locality principle nor a claim of mathematical priority.
+
 The narrower claim explored here is that these ingredients may admit a distinct
 cosmological application. In this interpretation, successive aeons are not
 fundamentally successive global states. They are different locally readable
@@ -128,6 +160,9 @@ limited to the proposed synthesis and research question.
 | Finite reference redistribution | Strictly smaller attainable effect set under fixed symmetry and reduced access | A different generated algebra, derived access boundary, or ICC transition |
 | Outcome-bearing ticks | Distinct marginal operator systems under a fixed stipulated instrument | Different generated algebras, microscopic instrument derivation, or an ICC transition |
 | Finite reference and clock resources | Positive numerical statistical witnesses with reference reuse, internal stopping and specified finite-window faults; formal statistical bounds | Certified numerical margins, a fully autonomous material apparatus, new full algebras, or an ICC transition |
+| One-carrier writer-reader | Conditional finite-window instrument, record-error and mean-energy bounds under one fixed calibrated Hamiltonian | A complete material reader, a two-write archive, a selected algebra, or an ICC transition |
+| Timing-label robustness | Conditional generated-algebra distinction collapses for the stated nonreal Weyl phase and binary label error | A no-go for all timing noise, physical selectors or ICC |
+| Causal field access | Scalar early and nonscalar late induced records under one fixed local coupling and supplied support-bounded timing laws | A derived clock-support guarantee, full regional access, autonomous selector or aeonic transition |
 
 The [v0.1.5 reproducibility supplement](./research/v015/README.md) separates
 analytic identities, exact-arithmetic certificates, numerical checks and
@@ -147,6 +182,13 @@ instructions. The continuum independence argument remains analytic.
 The [v0.3.0 supplement](./research/v030/README.md) separates the finite
 reference, stopping-clock and noisy-archive calculations, the scoped
 statistical proofs, and the gravitational-clock applicability boundary.
+The [v0.3.1 supplement](./research/v031/README.md) adds the carrier-reader
+derivation, exact scalar and finite-sector checks, scoped Lean proofs and
+separate AI-assisted mathematical and physics reviews. The different levels
+of verification are not interchangeable.
+Its separate [algebra-access supplement](./research/v031/access/README.md)
+contains the two analytic arguments, exact diagnostic checks and historical
+review provenance. These checks do not certify material timing support.
 
 ## 1. Core Postulates
 
@@ -1766,6 +1808,25 @@ witnesses survive specified finite-window faults numerically. The new Lean
 proofs validate the statistical implications of supplied error bounds, not
 their physical derivation or the displayed decimals. This advance does not
 turn different readout capabilities into selected full observable algebras.
+
+Appendix F replaces an ideal intermediate copy with a spatially activated
+reader in the same fixed Hamiltonian as one write and one moving carrier.
+Its analytic estimate retains the full labelled backaction and bounds
+finite-window record errors. A nondegenerate reader and explicit interaction
+endpoints permit a conditional mean-energy account. The construction is
+calibrated rather than physically selected; preparation, support, terminal
+amplification and reuse remain open. It is not yet the two-write archive of
+Appendix E, so that appendix's statistical margins are not transferred.
+
+Appendix G separates an exact-algebra robustness failure from a conditional
+locality-based success. Fallible labels can remove a distinction between
+conditional generated algebras without removing statistical differences.
+In a separate local field model, a causal buffer protects scalar early
+records and a uniform later response gives a genuinely larger generated
+readout algebra. This works for every timing law supported in the declared
+windows, not for arbitrary timing tails. The physical origin of those support
+bounds, compact switching and terminal readout is still supplied. Ordinary
+causal acquisition of information is not an aeonic boundary or entropy reset.
 
 To become a physical theory, the hypothesis needs:
 
@@ -3387,6 +3448,461 @@ with energy, phase, memory and reservoir resources accounted for and
 operational errors smaller than the required separation margins. Selecting
 physically relevant full observable algebras is a separate unresolved task.
 
+## Appendix F. One-Carrier Writer and Energy-Bearing Reader
+
+### F.1 Scope and prescribed instrument
+
+This appendix gives a conditional implementation model for one write and
+one coherent reader stage. It does not add a second carrier, second write,
+stochastic arrival process or cosmological selector. Keep the finite $FDR$
+system of Appendix E, all twelve reference levels, and its charge-preserving
+Kraus operators $K_j$, including both edge completions. The target is this
+finite-reference instrument, not an infinite-reference detector channel.
+Let $A_j=I_F\otimes K_j$ and let $M,L$ each have a blank state $|0\rangle$
+and four labelled states. Their initial blanks are pure and uncorrelated
+with $FDR$ and the carrier. Define
+
+$$
+W=\sum_{j=1}^4 A_j\otimes|j\rangle\langle0|_M,
+\qquad G=W+W^\dagger,
+\qquad H_L=\Delta_L\sum_{j=1}^4j|j\rangle\langle j|_L,
+$$
+
+$$
+J=\sum_{j=1}^4 |j\rangle\langle j|_M\otimes
+  (|j\rangle\langle0|+|0\rangle\langle j|)_L,
+\qquad \Delta_L>0.
+$$
+
+Unwritten identity factors are understood. Completeness implies
+$G^3=G$ and $\|G\|=1$; also $J^3=J$ and $\|J\|=1$. The ordered target is
+
+$$
+U_*=e^{-i\pi J/2}e^{-i\pi G/2},\qquad
+U_*|\psi,0,0\rangle=-\sum_{j=1}^4 A_j|\psi\rangle|j,j\rangle_{ML}.
+$$
+
+The reader preserves each source-label projector, but correlates $M$ with
+$L$. Ignoring the ideal reader dephases the source-label coherences; it does
+not clone an arbitrary quantum state. It leaves the ideal nonselective $FDR$
+marginal and the intended conditional Kraus instrument unchanged. The actual
+full Hamiltonian below is not globally nondemolition for $M$.
+
+### F.2 One fixed Hamiltonian
+
+Let $H_0=H_{FDR}\otimes I_{ML}$ include the always-on $gQ\otimes Z$ term
+from Appendix E, with $H_M=0$. In units $\hbar=1$, take $m,a,v>0$, gap
+$d>0$, and $b=2a+d$. Put
+
+$$
+f(x)=\lambda\sin^2(\pi x/a)\,1_{[0,a]}(x),\qquad
+\lambda=\pi v/a,\qquad f_w(x)=f(x),\quad f_r(x)=f(x-a-d),
+$$
+
+$$
+H=H_I+K+V(X),\qquad H_I=H_0+H_L,\quad K=P^2/(2m),
+\qquad V(x)=f_w(x)G+f_r(x)J.
+$$
+
+The two profiles are present throughout. One prepared carrier encounters
+the writer region $[0,a]$ and reader region $[a+d,b]$. No intermediate
+read, carrier replacement or externally timed copy is inserted. Although
+$G$ and $J$ do not commute, their profiles are disjoint, so
+$\|V(x)\|\le\lambda$ and $\|V'(x)\|\le\lambda\pi/a$.
+The potential is $C^1$ with bounded weak second derivative. Thus $H$ is
+lower bounded and self-adjoint on Sobolev $H^2$ by bounded perturbation of
+$K$. The supports are external geometry; support recoil and the spatial
+locality of all internal couplings are not derived.
+
+Prepare an independent Gaussian carrier with mean position $-r\sigma_x$,
+mean momentum $p_0=mv$, and $\sigma_p=1/(2\sigma_x)$, where $\sigma_x>0$
+and $r\ge0$. Set
+
+$$
+T=(b+2r\sigma_x)/v,\qquad q=\Pr(N(0,1)>r),\qquad 0\le u\le h.
+$$
+
+The comparison at read time $T+u$ is the target $U_*$ at time zero followed
+by the same free $H_I$ evolution. Latency and internal evolution during both
+encounters are charged to the error. The input bound is uniform over $FDR$
+and spectators, not over arbitrary carrier preparations or nonblank memories.
+It requires no fresh-reference assumption, but does not implement two uses.
+
+### F.3 Analytic finite-window bound
+
+The complete derivation is in the
+[reader supplement](./research/v031/reader/README.md); the following states
+the proof boundary and constants. Since
+$[H_L,G]=[H_0,J]=0$, $\|[H_0,G]\|\le0.91$, and
+$\|[H_L,J]\|=4\Delta_L$, put $C=\max(0.91,4\Delta_L)$. Strong vector
+Duhamel integration on the common $H^2$ domain, followed by density, gives
+
+$$
+\|e^{-iTH}-e^{-iTH_I}e^{-iT(K+V)}\|
+\le d_D:=C\lambda T^2/2.
+$$
+
+This is an operator-norm bound obtained from vector estimates, not an
+assumption of operator-norm continuity of an unbounded kinetic propagator.
+After a momentum boost, compare $vP+P^2/(2m)+V$ with the auxiliary
+$vP+V$. The latter is not the physical, lower-bounded generator. Its exact
+characteristic solution is $\phi_0(x-vt)S(x,x-vt)\psi$, where
+
+$$
+\partial_xS(x,y)=-iV(x)S(x,y)/v,\qquad S(y,y)=I.
+$$
+
+Path ordering is essential. For $S_t(x)=S(x,x-vt)$, endpoint differentiation
+gives $S_t'=(-i/v)V(x)S_t+(i/v)S_tV(x-vt)$ and the uniform bounds
+
+$$
+\|S_t'\|_\infty\le c_1=2\lambda/v,\qquad
+\|S_t''\|_\infty\le c_2=2\lambda\pi/(av)+4\lambda^2/v^2.
+$$
+
+The orbit is $H^2$-continuous with continuous image under the quadratic
+generator. Strong Duhamel therefore bounds its kinetic comparison error by
+
+$$
+B_2=\sqrt3\sigma_p^2+2c_1\sigma_p+c_2,\qquad d_K=TB_2/(2m).
+$$
+
+The $c_2$ term already bounds the full second derivative of $S_t$; adding
+$c_1^2$ again would double count. Initial coordinates in
+$[-2r\sigma_x,0]$ traverse both entire profiles in the right order by $T$.
+The complementary Gaussian weight is $2q$, giving error $2\sqrt{2q}$.
+The comparison packet in the original frame is
+$e^{-ip_0^2T/(2m)}e^{ip_0x}\phi_0(x-vT)$, with the phase of $U_*$ retained.
+
+For holding, propagate the existing error unitarily and apply Duhamel only
+to the freely evolved comparison packet. If $p_0/\sigma_p\ge r$, its
+probability in the union of both supports stays at most $q$. Consequently
+
+$$
+\epsilon=d_D+d_K+2\sqrt{2q}+\lambda h\sqrt q
+$$
+
+bounds the blank-input joint isometry error at every chosen time in
+$[T,T+h]$. Common carrier tracing and terminal pointer readout give a
+full labelled-channel half-diamond bound $\epsilon$, retaining $FDR$
+backaction. General label TV error is at most $\epsilon$, not its square.
+No reflected, unfinished or unsuccessful outcome is postselected.
+
+### F.4 Disturbance and energy account
+
+The ideal output has no blank register or mismatched labels. Projection of
+the joint-vector error therefore gives probability at most $\epsilon^2$
+for each of $M=0$, $L=0$ and $M\ne L$. For an actual read probability
+$p_j=\Pr(L=j)>0$,
+
+$$
+\Pr(M\ne j\mid L=j)\le\min(1,\epsilon^2/p_j).
+$$
+
+These are endpoint statistics, not continuous nondisturbing observations or
+a permanent-storage theorem. The reader interaction is reversible, not a
+latch. $H_L$ preserves pointer projectors, but residual $f_rJ$ does not.
+
+During uninterrupted evolution, the mean-energy balance is exactly
+
+$$
+\Delta\langle K\rangle+\Delta\langle H_0\rangle+
+\Delta\langle H_L\rangle+\Delta\langle V\rangle=0.
+$$
+
+Initially $\langle V\rangle=0$, which does not mean exact decoupling on
+Gaussian tails. At read times the actual support probability gives
+
+$$
+|\langle V\rangle|\le E_V:=\lambda(\sqrt q+\epsilon)^2.
+$$
+
+Take the additional probe $|F=0,D=0,\chi_8,0,0\rangle$ and
+$\Delta_L=1$. This is not a released statistical witness. The target has
+$\Delta\langle H_0\rangle_*=-7/150$ and
+$\Delta\langle H_L\rangle_*=5/2$. Since the spectral diameter of $H_I$
+is at most $16.71$, conservation and bounded-observable estimates imply
+
+$$
+\left|\Delta\langle K\rangle+\frac{184}{75}\right|
+\le16.71\epsilon+E_V,\qquad
+\left|\langle H_L\rangle-\frac52\right|\le4\epsilon.
+$$
+
+This infers actual mean carrier depletion without using trace-distance
+continuity of the unbounded kinetic observable. It is an ensemble-mean,
+input-specific bound, not a per-run energy price. Reader excitation is not
+automatically extractable work or dissipated heat.
+
+For a terminal nonselective pinching $\mathcal D_L$ in all five pointer
+projectors, with quantum $L$ retained, the dual fixes $K,H_0,H_L,f_wG$
+and kills $f_rJ$. Thus the ideal terminal channel changes total mean energy
+by $-\langle f_rJ\rangle$, of magnitude at most $E_V$. The jump need not
+be zero or positive. This accounts for the declared channel's state-energy
+change, not a microscopic amplifier or reset cost. Pinching cannot generally
+be moved earlier through the remaining reader interaction.
+
+### F.5 Fixed point and verification scope
+
+Choose $(m,a,d,\Delta_L,v,\sigma_x,r,h)=(1,1,1,1,10^8,0.1,12,1)$ in
+nonrelativistic model units, not SI units or a hardware-speed claim. Then
+$T=5.4\times10^{-8}$ and $\lambda=\pi\times10^8$. Mills' bound supplies
+$q<1.8\times10^{-33}$. The rational caps
+$\pi<22/7$, $\sqrt3<7/4$ and $B_2<166$ give
+
+$$
+\epsilon\le\frac{1107475000021}{175000000000000000}
+<6.33\times10^{-6}.
+$$
+
+| Quantity | Conservative bound or outward rounded interval |
+|---|---:|
+| Joint isometry / labelled half-diamond error | $6.33\times10^{-6}$ |
+| Blank or mismatch probability | $4.005\times10^{-11}$ |
+| Absolute endpoint interaction energy | $0.01258684$ |
+| Probe reader mean energy | $2.5\pm2.54\times10^{-5}$ |
+| Probe carrier mean kinetic-energy change | $[-2.466026,-2.440640]$ |
+
+The incoming carrier mean kinetic energy is $5\times10^{15}+12.5$, with
+standard deviation approximately $5\times10^8$. These large resource ratios
+are part of the example, not a cost-free accuracy limit or an optimal design.
+The level spacing is supplied, not a universal minimum measurement cost.
+
+The [diagnostics](./research/v031/README.md) separate exact rational scalar
+arithmetic from floating-point matrices. All eleven interior charge sectors
+and both edge sectors are retained; blocks of at most 150 represent the
+1800-dimensional internal space. Checks cover the prescribed labelled gate,
+commutators, energy probe, terminal pinching and sampled spatial derivatives.
+Reversing the interaction order fails, and the instantaneous reader alone
+does not conserve bare internal energy. These checks do not simulate the
+physical continuum propagator or prove its domain estimates.
+
+The [Lean supplement](./research/v031/lean/README.md) checks 33 declarations,
+including helpers and exact counterexamples, using standard classical
+Lean/mathlib foundations without added axioms or proof placeholders. Six
+deliberately false controls are rejected. Coverage includes generic
+norm-to-squared-event bounds and the conditional denominator, finite
+pointer-pinching identities, residual-inclusive scalar energy accounting,
+and rational consequences of supplied analytic caps. A finite polynomial
+reader gate's blank-input action and phase are checked, but its equality
+with the matrix exponential is not formalized. These are scoped components,
+not 33 independent physical results.
+
+The unbounded propagator, strong-Duhamel argument, Gaussian/Mills tail
+derivation, full labelled-channel half-diamond estimate, model-to-channel
+mapping and physical realization are outside the Lean proof boundary.
+The supplied analytic caps and observable-energy premises must be justified
+separately. Analytic estimates and finite diagnostics must not be described
+as an end-to-end machine-checked apparatus.
+
+### F.6 Prior art and remaining boundary
+
+Jacob et al. (2022) provide the moving-particle scattering setting for
+kinetic-to-internal energy exchange. Their single-profile asymptotic
+approximation does not supply this noncommuting, two-profile finite-window
+bound or justify discarding interaction energy at finite endpoints.
+Miyadera (2016) motivates including timing resources in a measurement
+model; its exact past-half-line noninteraction condition fails for these
+Gaussian tails. The present construction is not a counterexample to that
+exact-switch obstruction or a direct application of its perfect-sharp-
+measurement tradeoff. No general copying or scattering principle is claimed
+as new.
+
+The calibrated $G,J,H_L$, pure blanks, finite reference, carrier preparation
+and support geometry remain inputs. Localized carrier profiles do not derive
+microscopic internal couplings, finite-mass support mechanics or relativistic
+locality. Terminal classical amplification, preparation and reset costs,
+repeatability, a second write and an appropriate arrival/stop protocol remain
+open. In particular, the statistical margins of Appendix E are not inherited
+by this one-write experiment. Implementing an instrument does not physically
+select its observable algebra. The separate reviews are AI-assisted, not
+independent expert validation.
+
+## Appendix G. Timing Robustness and Conditional Causal Access
+
+### G.1 What timing-label errors can change
+
+The algebra generated by a readout is not interchangeable with its finite
+measurement capabilities. This appendix gives two conditional comparisons,
+separate from the apparatus and statistical margins in Appendices D-F. Full
+proofs and diagnostics are in the
+[access supplement](./research/v031/access/README.md).
+Throughout, $W^*(T)$ includes $T$, $T^*$ and the identity in one common
+representation; it is not an adjoint-free double commutant of a nonnormal
+operator.
+
+Let $U,V$ be unitaries with $UV=qVU$, $|q|=1$ and
+$\operatorname{Im}q\ne0$. For $T=aU+bV$, where $a,b>0$ and $a\ne b$, put
+$R=U^*V$ and $c=a^2+b^2$. Then
+
+$$
+X=\frac{T^*T-cI}{ab}=R+R^*,\qquad
+Y=\frac{TT^*-cI}{ab}=qR+\bar qR^*.
+$$
+
+Consequently $R=(Y-\bar qX)/(q-\bar q)$ lies in $C^*(T)$.
+The inverse of $aI+bR$ is bounded by $1/|a-b|$ and belongs to $C^*(R)$.
+Since $U=T(aI+bR)^{-1}$ and $V=UR$,
+
+$$
+C^*(T)=C^*(U,V),\qquad W^*(T)=W^*(U,V).
+$$
+
+Suppose one terminal read occurs at either of two latent times, chosen with
+equal probability independently of the input. Its fixed four-outcome readout
+spans the real and imaginary parts of $U$ or $V$. Only a fallible binary time
+label and the probe outcome are accessible; no true timestamp or error flag
+is available. Independent label flips with probability $p$ give conditional
+responses
+
+$$
+T_0=(1-p)U+pV,\qquad T_1=pU+(1-p)V.
+$$
+
+For $0<p<1/2$, both generate $W^*(U,V)$, whereas at $p=0$ they generate
+distinct abelian algebras. Operational response errors are at most $2p$ in
+norm. A paired-input statistical separation can survive the algebra equality.
+All eight joint outcomes are retained: the complete experiment already
+generates the join at $p=0$. Noise does not create additional total access.
+The exact reconstruction can be ill-conditioned and is not a measurement
+implementation. Real phases $q=\pm1$, equal weights and zero weights are
+outside the inverse argument; this is not a theorem about every noise law.
+
+### G.2 Locality with a finite timing window
+
+A separate example uses two real massive scalar fields in 1+1 Minkowski
+spacetime. Set $\hbar=c=m_\Phi=m_\Psi=1$ and keep one local interaction
+
+$$
+S_{\rm int}=-\lambda\int\rho(t,x)\Phi(t,x)\Psi(t,x)\,dt\,dx,
+\qquad\lambda=\tfrac12.
+$$
+
+For the fixed smooth bump $b(s)=\exp[-1/(1-s^2)]$ on $|s|<1$, zero
+otherwise, choose $r=1/100$ and
+
+$$
+\rho(t,x)=b(t/r)b(x/r),\qquad
+h_T(t,x)=b((t-T)/r)b((x-1)/r).
+$$
+
+The receiver worldline, preparation and readout shape are fixed. The compact
+coupling is the same in both terminal experiments, not truncated at their
+read times. It is still an externally supplied spacetime profile. Initially
+the target and centered vacuum probe are uncorrelated. The fixed probe rule is
+
+$$
+P_{1,2}(T)=\frac{I\pm\operatorname{Re}W_\Psi(h_T)}4,\qquad
+P_{3,4}(T)=\frac{I\pm\operatorname{Im}W_\Psi(h_T)}4.
+$$
+
+These positive effects sum to $I$. The terminal reader is supplied, not
+microscopically constructed. Every run retains its outcome $J$. Additional
+metadata is a fixed target-independent classical processing of $(T,J)$ that
+does not erase $J$. There is no additional failure or erasure channel.
+
+Actual readout centers have preparation-independent distributions supported
+in $I_E=[0.49,0.51]$ or $I_L=[1.99,2.01]$. These are assumed support bounds,
+not confidence intervals. The Fewster-Verch local measurement construction
+and its regular Weyl realization provide the induced map (Fewster and Verch,
+2020; Mandrysch and Navascues, 2025). For every early readout, maximum temporal
+separation from the coupling support is $0.53$, below the minimum spatial
+separation $0.98$. All early induced effects, including the complete retained
+classical record, are scalar. Hence $\mathcal N_E=\mathbb C I$ even after
+averaging over any distribution supported in $I_E$.
+
+Causal permission alone is not a late-response proof. Here it can be supplied
+without dropping higher interaction terms. Let $G^-$ be the advanced Green
+operator of $P=\partial_t^2-\partial_x^2+1$, with $PG^-=I$, and
+$K=\operatorname{supp}\rho$. Its timelike 1+1 kernel is
+$\tfrac12J_0(\sqrt{\Delta t^2-\Delta x^2})$ with advanced support.
+Finster and Paganini (2023), equations 2.5 and 2.9, use the opposite sign
+because their Green equation has $-\delta$. For the late supports,
+
+$$
+2.8405\le\Delta t^2-\Delta x^2\le3.1605<4.
+$$
+
+The alternating Bessel series gives $1-z^2/4\le J_0(z)\le1$ on this range.
+Writing $H_h=\int h_T>0$, $v_T=(G^-h_T)|_K$ and
+$Au=(G^-(\rho u))|_K$,
+
+$$
+\gamma H_h\le v_T\le H_h/2,\qquad
+\gamma=0.1049375,\qquad \|A\|_{\infty\to\infty}\le1/5000.
+$$
+
+The coupled advanced solution obeys $u_T=-\lambda Aw_T$ and
+$w_T=v_T-\lambda Au_T$. It therefore has the exact restricted solution
+$w_T=(I-\lambda^2A^2)^{-1}v_T$. With $e=10^{-8}$,
+
+$$
+w_T\ge H_h\left(\gamma-\frac{e}{2(1-e)}\right)>0.
+$$
+
+This Neumann estimate bounds the existing smooth solution on $K$; the
+normally hyperbolic matrix principal part supplies its existence (Baer, 2015).
+The target scattering smearing is $f_T=-\lambda\rho w_T$. To show that it
+is nonzero modulo the field equation, take one compact-Cauchy-data target
+solution equal to $\cos t$ on $K$ and a compact test function $k$ with
+$E_Pk$ equal to that solution, where $E_P=G^- - G^+$. Uniformly on $I_L$,
+
+$$
+s_T=E_P(f_T,k)=\int f_T\cos t\,dt\,dx<0,\qquad
+0<|s_T|\le\frac4{99999999}<1.
+$$
+
+The supplement gives the positive uniform lower bound as well. For the
+fixed vacuum input $\omega_0$ and its finite-energy coherent displacement
+$\omega_1(C)=\omega_0(W(k)CW(k)^*)$, the induced response is
+$Z_T=\alpha_TW_\Phi(f_T)$, with $\alpha_T>0$, and
+$\beta_T=\omega_0(W_\Phi(f_T))>0$. The fourth outcome has effect
+$F_T=(I-\operatorname{Im}Z_T)/4$ and
+
+$$
+(\omega_1-\omega_0)(F_T)
+=-\tfrac14\alpha_T\beta_T\sin s_T>0.
+$$
+
+Continuity on the compact late interval gives a positive minimum $\delta$.
+Any timing law supported there retains this same state-pair/outcome witness.
+The averaged effect is nonscalar, so the generated readout algebras satisfy
+
+$$
+\mathcal N_E=\mathbb C I\subsetneq\mathcal N_L.
+$$
+
+This establishes a later induced effect absent from the scalar early
+interface, not implementation of every observable in a regional algebra.
+No operator-norm continuity of Weyl operators, useful signal size or
+finite-sample resource bound is inferred.
+
+### G.3 Physical and verification boundary
+
+The support premise is substantive. Our Erlang clock has positive probability
+past every finite deadline and cannot supply this early support bound.
+Arbitrarily weak contamination need not preserve exact exclusion: mixing
+an early effect $I/2$ with a late effect $(I+aZ)/2$, for a nonscalar
+self-adjoint unitary $Z$ and $0<a\le1$, gives $E_p=(I+paZ)/2$.
+For every $p>0$, $Z=(2E_p-I)/(pa)$, so the contaminated effect already
+generates the late algebra. This counterexample is not a theorem about every
+continuous clock distribution in the field model. Small tails can instead
+support approximate statistical bounds; they cannot be silently deleted.
+
+The two field comparisons are single-terminal-read experiments, not an
+autonomous sequence or a memory-retention mechanism. Their timing support,
+spatial supports, compact switching, probe preparation and terminal reader
+remain supplied. Coherent clock uncertainty and state-dependent schedules
+are not covered. The 1+1 illustration is distinct from the 3+1 detector and
+the finite carrier model; their results are not composed into one apparatus.
+It shows ordinary causal acquisition of information, not an aeonic transition.
+
+Exact rational diagnostics check scalar bounds and finite counterexamples;
+they do not machine-prove the continuum argument or material support. The
+new access results have no Lean coverage. Separate reviews are internal
+AI-assisted checks, not external expert validation. Neither result selects
+an ICC algebra, defines cosmological entropy or proves a general no-go.
+
 ## References
 
 - Aberg, J. (2014). [Catalytic Coherence](https://arxiv.org/abs/1304.1060v3).
@@ -3408,6 +3924,9 @@ physically relevant full observable algebras is a separate unresolved task.
 - Audenaert, K. M. R. (2007). [A sharp continuity estimate for the von Neumann
   entropy](https://doi.org/10.1088/1751-8113/40/28/S18). *Journal of Physics A:
   Mathematical and Theoretical* 40, 8127-8136.
+- Baer, C. (2015). [Green-hyperbolic operators on globally hyperbolic
+  spacetimes](https://arxiv.org/abs/1310.0738v2). *Communications in
+  Mathematical Physics* 333, 1585-1615.
 - Barnett, S. M., and Croke, S. (2008). [Quantum state
   discrimination](https://arxiv.org/abs/0810.1970). arXiv:0810.1970, Section 3.1.
 - Barnum, H., and Knill, E. (2002). [Reversing quantum dynamics with near-optimal
@@ -3462,12 +3981,22 @@ physically relevant full observable algebras is a separate unresolved task.
   Huber, M. (2017). [Autonomous quantum clocks: does thermodynamics limit
   our ability to measure time?](https://arxiv.org/abs/1609.06704v3).
   *Physical Review X* 7, 031022.
+- Fewster, C. J., and Verch, R. (2020). [Quantum fields and local
+  measurements](https://arxiv.org/abs/1810.06512v2). arXiv:1810.06512v2;
+  cited equations and theorem numbering refer to this version.
+- Finster, F., and Paganini, C. F. (2023). [Incompatibility of Frequency
+  Splitting and Spatial Localization: A Quantitative Analysis of Hegerfeldt's
+  Theorem](https://doi.org/10.1007/s00023-022-01215-8).
+  *Annales Henri Poincare* 24, 413-467. Published online in 2022.
 - Hackl, L., and Myers, R. C. (2018). [Circuit complexity for free
   fermions](https://arxiv.org/abs/1803.10638). *Journal of High Energy Physics*
   2018(07), 139.
 - Harshman, N. L., and Ranade, K. S. (2011). [Observables can be tailored to
   change the entanglement of any pure state](https://arxiv.org/abs/1102.0955).
   *Physical Review A* 84, 012303.
+- Jacob, S. L., Esposito, M., Parrondo, J. M. R., and Barra, F. (2022).
+  [Quantum scattering as a work source](https://arxiv.org/abs/2108.13369v3).
+  *Quantum* 6, 750.
 - Jow, D. L., and Scott, D. (2020). [Re-evaluating evidence for Hawking points in
   the CMB](https://arxiv.org/abs/1909.09672). *Journal of Cosmology and
   Astroparticle Physics* 2020(03), 021.
@@ -3488,6 +4017,9 @@ physically relevant full observable algebras is a separate unresolved task.
 - Maldacena, J. M. (1998). [The Large N Limit of Superconformal Field Theories
   and Supergravity](https://arxiv.org/abs/hep-th/9711200). *Advances in
   Theoretical and Mathematical Physics* 2, 231-252.
+- Mandrysch, J., and Navascues, M. (2025). [Quantum Field Measurements in
+  the Fewster-Verch Framework](https://arxiv.org/abs/2411.13605v2).
+  *Letters in Mathematical Physics* 115, 115.
 - Marcolli, M. (2008). [Bost-Connes, F1,
   3-manifolds](https://www.its.caltech.edu/~matilde/BCF1slides.pdf).
   Author-hosted lecture slides, slides 1-2.
@@ -3498,6 +4030,9 @@ physically relevant full observable algebras is a separate unresolved task.
   arXiv:1212.3378.
 - Meissner, K. A., and Penrose, R. (2025). [The Physics of Conformal Cyclic
   Cosmology](https://arxiv.org/abs/2503.24263). arXiv:2503.24263.
+- Miyadera, T. (2016). [Energy-Time Uncertainty Relations in Quantum
+  Measurements](https://arxiv.org/abs/1505.03707v2). *Foundations of Physics*
+  46, 1522.
 - Mohammady, M. H., Miyadera, T., and Loveridge, L. (2023). [Measurement
   disturbance and conservation laws in quantum mechanics](https://arxiv.org/abs/2110.11705v3).
   *Quantum* 7, 1033.
@@ -3595,7 +4130,10 @@ finite-access analyses, and the finite reference-resource and measurement-
 capability study; the conditional field-detector and outcome-bearing tick
 construction, its instrument counterexample and diagnostics; the finite
 shared-reference, countdown-clock and record-fault analyses; scoped Lean
-proof development and review;
+proof development and review; the carrier writer-reader construction,
+finite-window error and energy accounting, and their scoped formal checks;
+the timing-label algebra obstruction and conditional causal field-access
+example, their exact diagnostics and bounded reviews;
 literature discovery and
 comparison; code drafting and review; manuscript organization; English drafting
 and rewriting; and preparation of publication metadata. Much of the present

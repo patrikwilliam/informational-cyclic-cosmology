@@ -1,0 +1,58 @@
+{
+  "scope": "One analytic finite-window norm bound; not a scattering simulation or two-write/archive result.",
+  "reference_sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+  "check_sha256": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d",
+  "largest_matrix_dimension": 120,
+  "identity_residuals": {
+    "kraus_completeness": 0.0,
+    "generator_cubic": 1.0777531255173313e-15,
+    "bare_commutation": 0.0
+  },
+  "commutator_diagnostic": 0.3346700646044014,
+  "analytic_commutator_upper_bound": 0.91,
+  "analytic_internal_bandwidth_upper_bound": 12.71,
+  "parameters": {
+    "mass": 1.0,
+    "support_length": 1.0,
+    "velocity": 100000000.0,
+    "position_sd": 0.1,
+    "momentum_sd": 5.0,
+    "mean_momentum": 100000000.0,
+    "tail_sigmas": 12.0,
+    "initial_mean_position": -1.2000000000000002,
+    "coupling_peak": 314159265.3589793,
+    "pulse_area": 1.5707963267948963,
+    "write_end": 3.4000000000000007e-08,
+    "read_hold_duration": 1.0
+  },
+  "resources": {
+    "kinetic_mean": 5000000000000012.0,
+    "kinetic_sd": 500000000.0000003,
+    "reference_mean_energy": 4.4,
+    "relative_momentum_sd": 5e-08,
+    "fast_drift_ratio": 1.2710000000000002e-07,
+    "potential_to_central_kinetic_ratio": 6.283185307179586e-08,
+    "semiclassical_momentum_length": 31830988.618379068,
+    "pair_recoil_to_momentum_sd": 5.0840000000000004e-08,
+    "pulse_area_deviation_on_12sigma_momentum_band": 9.424783615639548e-07
+  },
+  "bounds": {
+    "gaussian_one_sided_tail": 1.7764821120777016e-33,
+    "mills_upper_bound": 1.7886531130525504e-33,
+    "curvature_constant": 104.32600992838795,
+    "drift": 1.65241490393516e-07,
+    "quadratic_kinetic_correction": 1.7735421687825955e-06,
+    "incomplete_transport_tail": 1.192134929302116e-16,
+    "write_isometry_error": 1.938783659295325e-06,
+    "additional_retention_isometry_error": 1.3241289843447502e-08,
+    "uniform_half_diamond_error": 1.9520249491387723e-06,
+    "rounded_analytic_certificate": 2e-06,
+    "blank_probability_upper_bound": 3.810401402060227e-12,
+    "assumed_copy_reader_record_change_joint_probability": 3.810401402060227e-12,
+    "writer_interaction_abs_energy_during_read_window": 0.00119707290524576,
+    "initial_interaction_mean_energy": 0.0,
+    "initial_interaction_state_norm_upper_bound": 1.3241289843447502e-08
+  },
+  "probability_scope": "General label TV error is <= isometry error, not its square. The squared change bound assumes the explicit M-to-L copy channel in report.md and concerns the zero-ideal-probability mismatch projector; conditional bound divides by actual first-label probability. Reader device and its energy are not supplied.",
+  "validation": "Floating-point evaluation only; report supplies a looser analytic inequality independent of matrix roundoff. No SciPy or time-grid solver used."
+}

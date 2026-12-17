@@ -1,0 +1,342 @@
+# Causal Access With Timing Uncertainty
+
+6 November 2026. Bounded, AI-assisted research packaged into the unpublished
+v0.3.1 access supplement with user authorization and no version bump.
+No novelty, external peer review, autonomous apparatus, entropy or
+ICC-transition claim. Only publication context and links have changed; see
+the [access index](../README.md) for provenance and historical review boundaries.
+
+## Decision
+
+**Physical locality can protect exact early exclusion with nonzero timing
+uncertainty, provided all possible early events remain causally excluded.**
+An explicit local two-field illustration below also gives a later nontrivial
+induced effect throughout a finite window, with one unchanged coupling and
+readout profile. This is stronger than assigning different causal diamonds:
+the calculation concerns actual induced probe effects.
+
+**The physically justified clock-support gate remains open.** The windows,
+compact coupling and terminal readout are supplied laboratory idealizations.
+A confidence interval is not a support guarantee. The existing Erlang clock
+does not supply the required finite upper bound. No result here upgrades the
+previous detector or selects an ICC algebra autonomously.
+
+This differs from the [label-error gate](../label-noise/README.md):
+errors among genuinely spacelike events preserve exclusion, while mixing in
+responsive late events need not. Locality constrains actual events, not names
+written on records.
+
+## 1. Exact Robustness Criterion
+
+Work in one represented ambient von Neumann algebra. Let B be a fixed bounded
+unitary and suppose every effect of the complete early record commutes with
+B for every admitted true timing realization. State-independent averaging
+preserves this commutation: the integral lies in the weakly closed commutant
+of B and B*. The generated early algebra N_E lies there too.
+
+For a later effect F_t, a sufficient condition immune to cancellation is one
+normal state omega and one fixed phase theta satisfying
+
+\[
+\operatorname{Re}\left(e^{-i\theta}\omega([F_t,B])\right)\ge c>0
+\]
+
+throughout the admitted late support. Its average F then satisfies
+
+\[
+\|[F,B]\|\ge c,\qquad
+\inf_{A\in\mathcal N_E}\|F-A\|\ge\frac{c}{2\|B\|}.
+\]
+
+This follows by linearity and \([F,B]=[F-A,B]\). Separate nonzero commutators
+at each time are insufficient: their average can cancel. Strong continuity
+can protect a fixed matrix element on a small interval, but does not establish
+operator-norm continuity of Weyl operators or validate an arbitrary calibrated
+window. A commutant witness separates embedded algebras; it is not a protocol
+for measuring B or all observables of the later algebra.
+
+The example below uses the simpler case N_E = C I and a fixed state-pair
+probability witness instead of this general commutator criterion.
+
+## 2. Fixed Local Model And Its Supplied Inputs
+
+Take two real massive scalar fields in 1+1 Minkowski spacetime, in units
+hbar=c=m_target=m_probe=1. Their fixed action is the free quadratic action plus
+
+\[
+S_{\rm int}=-\lambda\int \rho(t,x)\Phi(t,x)\Psi(t,x)\,dt\,dx,
+\qquad \lambda=1/2.
+\]
+
+Use one nonnegative smooth bump b(s)=exp[-1/(1-s^2)] for |s|<1 and zero
+otherwise. Fix r=1/100 and
+
+\[
+\rho(t,x)=b(t/r)b(x/r),\qquad
+h_T(t,x)=b((t-T)/r)b((x-1)/r).
+\]
+
+Both are bounded by one and have positive integrals. K=supp rho is contained
+in the square |t|,|x|<=r. The receiver stays at x=1; the readout profile is
+translated along that same worldline, without changing its shape or phase.
+The coupling is identical in both comparisons, not truncated at a chosen
+read time. It is a prescribed spacetime switch, not derived material dynamics.
+The matrix potential has eigenvalues 1 +/- lambda rho > 0.
+
+Prepare an initially product target/probe state; the probe is in its fixed
+centered massive vacuum. Probe preparation and the final probe measurement
+are supplied, as are the readout scheduling and spatial supports. In a regular
+Weyl representation fix the same four-effect rule at every endpoint:
+
+\[
+P_{1,2}(T)=\frac{I\pm\operatorname{Re}W_\Psi(h_T)}4,\qquad
+P_{3,4}(T)=\frac{I\pm\operatorname{Im}W_\Psi(h_T)}4.
+\]
+
+These are positive and sum to I. This is a declared probe POVM, not a
+microscopic implementation of its terminal reader. Each run has one terminal
+readout. Comparing early and late terminal experiments does not prove a
+sequential two-readout instrument or a persistent memory model.
+
+Assume actual readout centers have distributions supported in I_E=[0.49,0.51]
+or I_L=[1.99,2.01], respectively. The scheduling randomizer is independent of
+the target/probe preparation. Conditional on the actual center T, the
+measurement is exactly the stated four-effect POVM. The distributions' shapes
+need not be known. These intervals are illustrative supplied bounds, not
+measured clock accuracy.
+
+The ideal complete record retains the probe outcome J on every run. Additional
+timing or auxiliary records are generated by a fixed target-independent
+classical channel from T and J, without erasing J. No extra failure/erasure
+channel is modeled here. A material implementation must retain its failures
+and recheck its complete instrument and late witness. An externally available
+choice between both terminal experiments would have their combined access,
+not two successive ICC algebras.
+
+### Established Machinery
+
+[Fewster and Verch](https://arxiv.org/html/1810.06512v2), Theorem 3 and
+equations 5.1-5.7, supply local coupled scalar dynamics, the induced-observable
+map, scalar induced effects for spacelike probe readouts, and the linear
+scattering response. Their exponential equations are formal series in the
+polynomial presentation. We use the regular Weyl completion instead.
+[Mandrysch and Navascues](https://arxiv.org/html/2411.13605v2), section 2 and
+Appendix 7, specify that completion and the symplectic scattering action.
+Neither source derives the clock windows or material implementation here.
+
+Write the induced Weyl response as
+
+\[
+Z_T=\varepsilon_\sigma(W_\Psi(h_T))
+    =\alpha_T W_\Phi(f_T),\qquad \alpha_T>0.
+\]
+
+Here f_T is the target component of the exact backward scattering map;
+alpha_T is the centered Gaussian probe characteristic function of its probe
+component. It is continuous and positive on the compact late interval.
+
+## 3. Early Exclusion Is Exact Throughout The Window
+
+Between K and any early readout support the maximum time separation is
+0.51+2r=0.53, while the minimum spatial separation is 1-2r=0.98.
+Thus the entire early readout support is spacelike to all of K, with a
+strict margin 0.45. Every induced effect is scalar. This holds for any
+mixture over I_E and for independently recorded timing metadata:
+
+\[
+\mathcal N_E=\mathbb C I.
+\]
+
+The system input cannot change this complete terminal experiment's
+probabilities under the product-preparation assumptions. This is not absence
+of vacuum correlations within either field, nor absence of detector noise.
+Pre-existing target-probe correlations or additional target-bearing records
+would change the problem.
+
+## 4. A Later Response, Not Just Permission To Signal
+
+Let G^- be the advanced Green operator of P=partial_t^2-partial_x^2+1,
+normalized by P G^-=I. For z=(t,x), y=(s,y_x), its kernel is
+
+\[
+G^-(z,y)=\tfrac12\Theta(s-t-|y_x-x|)
+ J_0\!\left(\sqrt{(s-t)^2-(y_x-x)^2}\right).
+\]
+
+The argument is used only inside the cone. This standard 1+1 kernel is given
+in [Finster and Paganini](https://doi.org/10.1007/s00023-022-01215-8),
+equations 2.5 and 2.9, with opposite overall sign because their Green equation
+has -delta rather than +delta. Their Appendix A gives the Bessel series.
+No claim about positive-frequency localized particles is imported.
+
+For T in I_L all K-to-readout separations are future timelike, and
+
+\[
+2.8405\le (s-t)^2-(y_x-x)^2\le3.1605<4.
+\]
+
+The alternating series gives 1-z^2/4 <= J_0(z) <= 1 for 0<=z<2.
+Writing H=integral h_T (independent of T) and v_T=(G^- h_T)|_K,
+
+\[
+\gamma H\le v_T\le H/2,\qquad
+\gamma=\tfrac12(1-3.1605/4)=0.1049375.
+\]
+
+To control the interaction exactly, define A u=(G^-(rho u))|_K on L-infinity(K).
+The same kernel bound on K x K yields
+
+\[
+\|A\|\le a=\tfrac12(2r)^2=1/5000.
+\]
+
+The two components of the coupled advanced solution with source (0,h_T)
+obey on K
+
+\[
+u_T=-\lambda A w_T,\qquad
+w_T=v_T-\lambda A u_T=v_T+\lambda^2 A^2w_T.
+\]
+
+Therefore w_T=(I-lambda^2 A^2)^(-1)v_T by a convergent Neumann series.
+With e=lambda^2 a^2=10^-8,
+
+\[
+\|w_T-v_T\|_\infty\le\frac{e}{1-e}\frac H2,\qquad
+w_T\ge H\left(\gamma-\frac{e}{2(1-e)}\right)>0.
+\]
+
+The exact target scattering smearing is f_T=-lambda rho w_T. This proves
+its sign without replacing the full response by its first Born term.
+Restriction to K is legitimate because every interaction insertion contains
+rho. The coupled operator is normally hyperbolic with smooth bounded matrix
+potential; its advanced solution supplies the integral equations. The inverse
+bound is on the finite interaction region, not on all spacetime. Existence of
+the Green operators follows from the normally hyperbolic matrix principal
+part, not from guessing that lambda is weak; see
+[Baer, Example 3.3](https://arxiv.org/html/1310.0738v2#S3.SS1).
+
+### Nonzero Modulo The Field Equation
+
+A nonzero test function alone does not prove a nonzero field observable.
+Choose a fixed real homogeneous target solution v with smooth compact Cauchy
+data, equal to cos(t) on K. For example its initial field equals one near
+[-2r,2r], with smooth compact cutoff farther away, and its initial derivative
+vanishes. Finite propagation gives the claimed equality on K. The time-slice
+construction supplies a compact test function k with E_P k=v, where
+E_P=G^- - G^+.
+
+Let R=integral rho>0. Then, uniformly on I_L,
+
+\[
+s_T=E_P(f_T,k)=\int f_T\cos(t)\,dt\,dx<0,
+\]
+\[
+\lambda RH\cos(r)\left(\gamma-\frac e{2(1-e)}\right)
+\le |s_T|\le \frac{\lambda RH}{2(1-e)}<1.
+\]
+
+The last inequality uses R,H <=4r^2. Thus f_T is not zero in the target
+symplectic quotient. The witness is not an extra detector control. It defines
+two possible target inputs for testing an unchanged experiment.
+
+### Actual Fixed Outcome Witness
+
+Let omega_0 be the target vacuum, B=W_Phi(k), and
+omega_1(C)=omega_0(B C B*). These states have finite energy above the vacuum
+because the coherent displacement has smooth compact Cauchy data. With
+beta_T=omega_0(W_Phi(f_T))>0, the Weyl relations give
+
+\[
+\omega_1(Z_T)=\alpha_T\beta_T e^{i s_T},\qquad
+\omega_0(Z_T)=\alpha_T\beta_T.
+\]
+
+For the same fourth probe outcome at every endpoint, its induced effect is
+F_T=(I-Im Z_T)/4. Consequently
+
+\[
+\omega_1(F_T)-\omega_0(F_T)
+=-\tfrac14\alpha_T\beta_T\sin s_T>0.
+\]
+
+Continuity on I_L gives a strictly positive minimum delta. Any input-independent
+timing distribution supported in I_L retains at least delta for this single
+outcome. Its averaged effect is nonscalar, so
+
+\[
+\mathbb C I=\mathcal N_E\subsetneq\mathcal N_L.
+\]
+
+No operator-norm continuity of Weyl operators is assumed. No finite sample
+count, useful signal size, calibrated energy cost or feasibility of the
+terminal POVM is certified. Delta is not numerically evaluated; the small
+smearings make this an existence illustration, not an optimized experiment.
+The late generated algebra is not asserted to be the entire regional algebra.
+
+## 5. Tails And The Existing Clock
+
+Exact protection requires actual-event support, not just small variance.
+The [existing Erlang stopping clock](../../../v030/clock/README.md)
+has positive probability beyond every finite deadline. It cannot supply this
+early support bound. Simply excluding unfinished or late runs would change
+the experiment. Gaussian timing assumptions have the same support problem;
+events outside the scattering out-region also require a different readout
+description. None of this violates locality at the actual event.
+
+A minimal counterexample shows why small tails are not an exact-algebra
+guarantee. Let an early binary effect be I/2 and a late one be
+(I+aZ)/2, where 0<a<=1 and Z is a nonscalar self-adjoint unitary. Mixing a
+late event with probability p gives
+
+\[
+E_p=(I+paZ)/2,\qquad Z=(2E_p-I)/(pa).
+\]
+
+For any p>0, E_p generates the same algebra as the late effect. Its state-pair
+TV contrast is only pa. This is a counterexample to a general guarantee,
+not proof that every continuous timing tail collapses this field example's
+algebras. Exact commutant protection and full generated-algebra equality are
+different statements.
+
+For a timing law with probability eta outside a protected early set, but
+otherwise scalar records, a useful weaker statement survives. With the same
+input-independent law for both inputs, their early TV separation is at most
+eta. If a late state pair has separation at least delta_L, then its directed
+classical-simulation error is at least [delta_L-eta]_+/2. This is operational
+information, not a replacement exact algebra or an ICC entropy definition.
+
+A wrong timestamp on a genuinely spacelike event does not change its causal
+access. An early label sometimes assigned to a responsive late event does.
+Material event ordering might provide an alternative support guarantee, but
+ordering alone neither proves separation from all of K nor derives a clock,
+sampler or memory. No such mechanism has been constructed here.
+
+## 6. Gate Status And Verification
+
+| Claim | Status |
+| --- | --- |
+| One unchanged local interaction can yield scalar early and nonscalar late induced records | Conditional analytic illustration above. |
+| Nonzero bounded timing uncertainty automatically destroys exact exclusion | False when every actual event stays in the causally excluded set. |
+| A small calibrated standard deviation is enough | No. |
+| The project's Erlang clock supplies the needed bound | No. |
+| Realistic material support, scheduling and reader derived | Not supplied. |
+| Sequential retained access, entropy reset or ICC selector | Not established. |
+
+Run `python3 -B check.py --output results.json`. The standard-library diagnostic
+checks geometric and Neumann inequalities with exact fractions and the tail
+counterexample. It does not solve the PDE, construct field representations,
+verify physical timing support, or formalize the proof in Lean.
+
+Separate [mathematical](mathematical-review.md) and
+[physics/protocol](physics-review.md) readbacks are internal AI-assisted
+reviews, not independent human peer review.
+
+This is a new conditional 1+1 field example, not a replacement for the earlier
+3+1 detector or a v0.3.1 apparatus upgrade. It tests which physical assumption
+would protect a distinction. Stop before calling the example realistic or an
+ICC selector unless that assumption is independently supplied. No additional
+apparatus construction is authorized by this note. Its original no-release-
+change restriction described the research stage; this publication copy is
+authorized for the unpublished v0.3.1 supplement, not a certification of a
+manuscript, PDF or archive build.

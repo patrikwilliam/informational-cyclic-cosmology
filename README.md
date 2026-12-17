@@ -8,7 +8,7 @@ Author: Patrik William Pustejovsky
 DOI (all versions):
 [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416).
 
-This repository contains version 0.3.0 of a conceptual research note on emergent
+This repository contains version 0.3.1 of a conceptual research note on emergent
 time, informational conservation, entropy as local readability, and cyclic
 cosmology. It includes a minimal finite-dimensional illustration showing how the
 same global pure state can have different bipartite entanglement entropies under
@@ -24,12 +24,20 @@ instrument, but different generated algebras are not established. Version
 0.3.0 adds a finite shared reference, internally controlled stopping and a
 finite-window clock/record fault study. Both statistical witnesses survive
 specified small faults numerically. Lean checks the statistical implications,
-not the numerical margins, clock dynamics or physical implementation. No
-microscopic instrument or physical selection mechanism is derived.
+not the numerical margins, clock dynamics or physical implementation. Version
+0.3.1 adds a calibrated one-carrier writer-reader with finite-window
+instrument, record-disturbance and mean-energy bounds. Selected finite and
+scalar implications are separately formalized, not the full propagator or
+material apparatus. The same unpublished version now adds two separate
+access tests: timing-label noise can collapse a conditional algebra distinction,
+while local field coupling gives scalar early and nonscalar late readouts
+under supplied hard timing bounds. The latter concerns generated readout
+algebras, not full regional access or an autonomous clock. No ICC algebra
+selector is derived.
 
-Release date: 3 November 2026.
+Release date: 6 November 2026.
 
-This is version 0.3.0. Its purpose is to be broken.
+This is version 0.3.1. Its purpose is to be broken.
 
 The goal is not to defend this formulation, but to expose it to serious
 criticism, identify where it fails, and use those failure modes to build a
@@ -76,7 +84,41 @@ to every nonzero Hermitian translation-invariant onsite quartic contact in the
 declared four-cell class. This is a stop result for EC specificity, not a
 positive extension of the main ICC proposal.
 
-## What Changed in 0.3.0
+## What Changed in 0.3.1
+
+- Appendix F replaces the assumed intermediate copy with a coherent reader
+  coupled to the same moving carrier as one prescribed write. Both spatial
+  interactions belong to one fixed Hamiltonian.
+- The conditional full labelled-channel half-diamond bound is below
+  `6.33e-6` throughout the specified length-1 read interval. FDR backaction,
+  finite packet tails and unsuccessful outcomes are retained.
+- Nondegenerate reader levels, carrier depletion and residual interaction
+  energy are accounted for in ensemble mean. The terminal pointer channel
+  can change that residual energy and is not assumed energy-neutral.
+- The [supplement](./research/v031/README.md) separates analytic derivations,
+  exact scalar arithmetic, floating-point sector checks and
+  [scoped Lean verification](./research/v031/lean/README.md). The unbounded
+  propagation argument and physical realization are not Lean-certified.
+- Coupling calibration, preparation, fixed support and the terminal pointer
+  interface remain inputs. The reader is reversible, not a permanent latch.
+  No second carrier, second write, inherited archive margin, independently
+  selected algebra or cosmological mechanism is claimed.
+- Appendix G adds an exact Weyl-pair label-noise obstruction and a separate
+  1+1-dimensional local-field example with scalar early and nonscalar late
+  induced readout algebras. Its hard timing-support bounds are supplied;
+  the existing Erlang clock cannot provide them. No clock, carrier and field
+  results are composed into one apparatus.
+- The [access supplement](./research/v031/access/README.md) supplies the
+  analytic arguments, exact rational diagnostics and separate bounded
+  reviews. These additions have no Lean coverage and do not derive an
+  aeonic transition, cosmological entropy or general selector no-go.
+- Core postulates, Appendices A-E, author, license, ORCID and all-versions
+  DOI are retained. No new version-specific DOI is invented.
+
+See the [release notes](./RELEASE_NOTES-v0.3.1.md) and
+[release instructions](./RELEASE_INSTRUCTIONS-v0.3.1.md).
+
+## Historical Changes in 0.3.0
 
 - Appendix E distinguishes the original fixed-phase experiment from the
   co-rotating readout implemented with a reused twelve-level reference.
@@ -333,9 +375,16 @@ itself falsify the central aeonic boundary proposal.
 ## Main Document
 
 - [PAPER.md](./PAPER.md)
-- [Formatted PDF (v0.3.0)](./Informational-Cyclic-Cosmology-v0.3.0.pdf)
-- [Release notes for v0.3.0](./RELEASE_NOTES-v0.3.0.md)
-- [Release instructions](./RELEASE_INSTRUCTIONS-v0.3.0.md)
+- [Formatted PDF (v0.3.1)](./Informational-Cyclic-Cosmology-v0.3.1.pdf)
+- [Release notes for v0.3.1](./RELEASE_NOTES-v0.3.1.md)
+- [Release instructions](./RELEASE_INSTRUCTIONS-v0.3.1.md)
+- [v0.3.1 reproducibility supplement](./research/v031/README.md)
+- [v0.3.1 PDF mathematical review](./feedback/v0.3.1-pdf-mathematical-review.md)
+- [v0.3.1 PDF physics review](./feedback/v0.3.1-pdf-physics-review.md)
+- [v0.3.1 integration verification](./feedback/v0.3.1-integration-verification.md)
+- [Historical PDF (v0.3.0)](./Informational-Cyclic-Cosmology-v0.3.0.pdf)
+- [Historical release notes for v0.3.0](./RELEASE_NOTES-v0.3.0.md)
+- [Historical release instructions](./RELEASE_INSTRUCTIONS-v0.3.0.md)
 - [v0.3.0 reproducibility supplement](./research/v030/README.md)
 - [v0.3.0 PDF mathematical review](./feedback/v0.3.0-pdf-mathematical-review.md)
 - [v0.3.0 PDF physics review](./feedback/v0.3.0-pdf-physics-review.md)
@@ -398,7 +447,18 @@ itself falsify the central aeonic boundary proposal.
 
 ## Reproducing the Finite Calculations
 
-For the new finite reference, countdown, noisy archive and algebra diagnostics:
+For the new carrier, reader and energy-accounting checks, with NumPy:
+
+```bash
+python3 research/v031/run_checks.py --timeout 120
+```
+
+The [v0.3.1 Lean instructions](./research/v031/lean/README.md) describe the
+separate kernel recheck and exact proof boundary. Numeric execution does not
+run Lean or certify the unbounded dynamics. Keep the earlier published
+`research/v020/` and `research/v030/` source dependencies in place.
+
+For the earlier finite reference, countdown, noisy archive and algebra diagnostics:
 
 ```bash
 python3 research/v030/run_checks.py --timeout 120
@@ -537,7 +597,8 @@ entropy-stability, transport, and conditional arithmetic-reconstruction
 analyses; the finite reference-resource and capability study; the conditional
 field-detector and outcome-bearing tick construction, instrument counterexample
 and diagnostics; the finite shared-reference, countdown-clock and record-fault
-analyses; scoped Lean proof development and review; literature discovery and
+analyses; the carrier writer-reader construction and its finite-window
+disturbance and energy account; scoped Lean proof development and review; literature discovery and
 comparison; code drafting and review; manuscript organization; English drafting
 and rewriting; and preparation of publication metadata. Much of the present
 wording, formal presentation, and exploratory code was generated or revised

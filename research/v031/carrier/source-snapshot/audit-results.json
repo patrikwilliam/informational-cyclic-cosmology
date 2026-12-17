@@ -1,0 +1,63 @@
+{
+  "scope": "Dedicated carrier audit; no extension of the mechanism or release.",
+  "hashes": {
+    "research/v030/reference/check.py": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+    "research/v020/check.py": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+    "working-notes/writer-directions-2026-11-04/carrier/report.md": "6d481fd01290092250dbf75f3e8a699966d6be398798790f3289c47c9142c092",
+    "working-notes/writer-directions-2026-11-04/carrier/check.py": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d",
+    "working-notes/writer-directions-2026-11-04/carrier/audit_check.py": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41"
+  },
+  "exact_scalar_audit": {
+    "method": "Exact rational inequalities using pi < 22/7, pi > 25/8, sqrt(3) < 7/4 and Mills' inequality.",
+    "positive_exp72_taylor_terms": 181,
+    "mills_upper_float_display_only": 1.7933953866737128e-33,
+    "curvature_upper_float_display_only": 104.81122448979592,
+    "total_upper_exact_fraction": "343668900021/175000000000000000",
+    "total_upper_float_display_only": 1.9638222858342855e-06,
+    "below_two_per_million_exact": true,
+    "endpoint_interaction_energy_upper_float_display_only": 0.0012120736478740332,
+    "carrier_mean_kinetic_energy_exact": "10000000000000025/2",
+    "conditional_energy_transfer_probe": {
+      "preparation": "Field basis zero, detector zero, chi_8, blank memory; not a released witness preparation.",
+      "target_internal_energy_change_exact": "-7/150",
+      "carrier_energy_gain_lower_exact": "233735460949141651638621037927/5145000000000000000000000000000",
+      "carrier_energy_gain_upper_exact": "246464539050858348361378962073/5145000000000000000000000000000",
+      "carrier_energy_gain_lower_float_display_only": 0.04542963283753968,
+      "carrier_energy_gain_upper_float_display_only": 0.04790370049579366,
+      "assumptions": "Uninterrupted autonomous H evolution, the analytic channel estimate and bounded interaction energy; no inserted physical reader."
+    },
+    "scope": "Scalar certificate only; the analytic operator inequalities remain separately audited assumptions."
+  },
+  "matrix_and_scope_audit": {
+    "largest_matrix_dimension": 360,
+    "interior_sectors_checked": 11,
+    "edge_sectors_checked": 2,
+    "residuals": {
+      "gate_unitarity": 1.9386774314433988e-15,
+      "gate_equals_labelled_isometry_on_blank": 8.237975608428289e-16,
+      "all_interior_norms_equal_full_norm": 7.771561172376096e-16,
+      "edge_commutators_zero": 0.0
+    },
+    "full_commutator_norm": 0.3346700646044018,
+    "general_label_TV_counterexample": {
+      "isometry_distance": 0.0009999999583333004,
+      "label_TV": 0.0009999993333334178,
+      "squared_distance": 9.999999166666025e-07
+    },
+    "zero_ideal_probability_control": {
+      "event_probability": 9.99999666666711e-07,
+      "distance_squared": 9.999999166666694e-07
+    },
+    "holding_tail_condition_control": {
+      "valid_example_ratio_at_one": 19996001.439552154,
+      "invalid_velocity_ratio_at_one": 0.43991202639120314
+    },
+    "scope": "Floating-point matrix and counterexample diagnostics, not a propagation or interval calculation."
+  },
+  "not_checked_by_this_program": [
+    "Infinite-dimensional operator theorem",
+    "Physical coupling/reader",
+    "Full two-write archive",
+    "Lean proof"
+  ]
+}

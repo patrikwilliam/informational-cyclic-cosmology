@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "validated_utc": "2026-11-06T14:01:58.812432+00:00",
+  "scope": "Bounded supplement packaging only; writes under research/v031/access; no new science, Lean, paper/PDF or archive build",
+  "commands": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/v031/access",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 0.871402
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "research/v031/access/run_checks.py",
+        "--timeout",
+        "30",
+        "--record",
+        "verification-output/run-record.json"
+      ],
+      "cwd": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 0.371504
+    }
+  ],
+  "tests_passed": 18,
+  "tests_log": "verification-output/tests.stderr.log",
+  "diagnostic_run_record": "verification-output/run-record.json",
+  "source_hash_manifest": "source-sha256.json",
+  "independent_source_hash_method": "shasum -a 256 and hashlib agreement, before and after packaging",
+  "source_files_rechecked": 14,
+  "original_working_note_bytes_unchanged": true,
+  "check_py_bytes_unchanged": true,
+  "review_bodies_byte_identical_after_notice_removal": true,
+  "readme_edits_reversible_to_original_hashes": true,
+  "exact_original_and_packaged_result_comparisons": "passed; only label-noise.elapsed_seconds excluded and source hashes explicitly accounted",
+  "current_run_record_hash_validation": "passed",
+  "local_links_checked": 23,
+  "detached_package_execution": "passed in focused tests with only access files and the released v030 clock README",
+  "stdlib_imports": {
+    "run_checks.py": [
+      "argparse",
+      "datetime",
+      "hashlib",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "platform",
+      "re",
+      "signal",
+      "subprocess",
+      "sys",
+      "time"
+    ],
+    "test_run_checks.py": [
+      "contextlib",
+      "copy",
+      "importlib",
+      "io",
+      "json",
+      "pathlib",
+      "shutil",
+      "subprocess",
+      "sys",
+      "tempfile",
+      "time",
+      "unittest"
+    ],
+    "label-noise/check.py": [
+      "argparse",
+      "fractions",
+      "hashlib",
+      "json",
+      "pathlib",
+      "time"
+    ],
+    "causal/check.py": [
+      "argparse",
+      "fractions",
+      "hashlib",
+      "json",
+      "pathlib"
+    ]
+  },
+  "lean_executed": false,
+  "pdf_or_archive_built": false,
+  "validated_file_sha256": {
+    "README.md": "b334d9c9a87aa3942b862da2c613007e7726bfe27ca20a6a83a97a7b1bcb90ac",
+    "causal/README.md": "de4f02f7553661541db2c1fea9a9d1ecb002f632ea4f9c9b8b62664b8a3c8a03",
+    "causal/check.py": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645",
+    "causal/mathematical-review.md": "f7c95d10b3dbef1aa63057df097445b222a14f68545cc36db1cd7f243961d2f1",
+    "causal/physics-review.md": "9df2c1af645bb7021d8e6656c2a2cad8fe4bcfadcf27e6161f8d37a404073b32",
+    "causal/results.json": "900eb08f631a522ce04ca257f706f7eb8394f68991eb7d286f3e9ad413d8e626",
+    "causal/source-snapshot/results.json": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+    "label-noise/README.md": "54ebde45268e95688417710d05288839595f9787dcf5a8c23bfc4f14923ed689",
+    "label-noise/check.py": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+    "label-noise/mathematical-review.md": "1dbdf6fdd9c3b23528a711fa47a5e634c47cc433d51e8fb2239b5fca14ef5d23",
+    "label-noise/physics-review.md": "8f588d0be9b18028bf242f2c655a247607633b5ae08d17faa3e944c702a85c5b",
+    "label-noise/results.json": "0ff81f463dd3b6c87c69c6acf238b827fcab3dd9d0e9df243c5155b249369f46",
+    "label-noise/source-snapshot/results.json": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+    "provenance.json": "9178208ff7094396626f88a09461a143a4f6d19d42c546acb1fe6db999435fc8",
+    "run_checks.py": "a971d59e3eb8b75a1f58f5d25a32080037099fa74ef9f5b521ec286fc8a84830",
+    "source-sha256.json": "a0343fc1ab54ff22228c3baa5e72d2ae54658c83e84bd9bc09b843097287f48b",
+    "test_run_checks.py": "56e6a753f4d9218f696b13dbe6684f2e2f6a0b82df9af41569d6892d5a62513b",
+    "verification-output/run-record.json": "5b0b0e5a34b4acf33af352e7bfe1ed04baf84f5a4cd7ccc644366a61deb263a3",
+    "verification-output/tests.stderr.log": "76db050a00be6a9c8861ee9a3173558d0f3870a4357a332236403eeb11cccad0",
+    "verification-output/tests.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "version": "v0.3.1",
+  "publication_status": "unpublished",
+  "authorization": "User-authorized folding of two internally AI-reviewed notes without a version bump; writes confined to research/v031/access",
+  "source_manifest": "source-sha256.json",
+  "files": [
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/README.md",
+      "original_sha256": "16fba629f7ab8e1974ac9bbdf316b1857292ea34532b8f22893a6834caabc68d",
+      "destination": "label-noise/README.md",
+      "destination_sha256": "54ebde45268e95688417710d05288839595f9787dcf5a8c23bfc4f14923ed689",
+      "transformation": {
+        "kind": "readme_context_and_links",
+        "replacements": [
+          {
+            "old": "6 November 2026. Unreleased bounded research, AI-assisted. No novelty claim,\nexternal peer review, entropy calculation, Lean proof, or release change.\n",
+            "new": "6 November 2026. Bounded, AI-assisted research packaged into the unpublished\nv0.3.1 access supplement with user authorization and no version bump.\nNo novelty claim, external peer review, entropy calculation or Lean proof.\nOnly publication context and links have changed; see the\n[access index](../README.md) for provenance and historical review boundaries.\n"
+          },
+          {
+            "old": "[19 October](../clock-detector-followup-2026-10-19/induced-algebra.md).\n",
+            "new": "[19 October](../README.md#historical-context).\n"
+          },
+          {
+            "old": "[composition audit](../clock-detector-followup-2026-10-19/composition-audit.md).\n",
+            "new": "[composition audit](../README.md#historical-context).\n"
+          },
+          {
+            "old": "shown explicitly above. No exhaustive novelty search was undertaken. The\nv0.3.1 manuscript, PDF and archive are protected and remain unchanged.\n",
+            "new": "shown explicitly above. No exhaustive novelty search was undertaken.\nThe original working note's no-release-change restriction described that\nresearch stage. This publication copy is authorized for the unpublished\nv0.3.1 supplement; it does not certify a manuscript, PDF or archive build.\n"
+          }
+        ]
+      }
+    },
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/check.py",
+      "original_sha256": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+      "destination": "label-noise/check.py",
+      "destination_sha256": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+      "transformation": {
+        "kind": "identity"
+      }
+    },
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/results.json",
+      "original_sha256": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+      "destination": "label-noise/results.json",
+      "destination_sha256": "0ff81f463dd3b6c87c69c6acf238b827fcab3dd9d0e9df243c5155b249369f46",
+      "transformation": {
+        "kind": "result_refresh",
+        "source_hashes": "Checked against independently hashed original/current README.md and byte-identical check.py",
+        "ignored_fields": [
+          "elapsed_seconds"
+        ]
+      }
+    },
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/mathematical-review.md",
+      "original_sha256": "824f0791958368f53ac2ce30a856ee1f79eed723247e615a21b12d7a7bbb3ca0",
+      "destination": "label-noise/mathematical-review.md",
+      "destination_sha256": "1dbdf6fdd9c3b23528a711fa47a5e634c47cc433d51e8fb2239b5fca14ef5d23",
+      "transformation": {
+        "kind": "review_notice",
+        "prefix": "> Historical review retained for the unpublished v0.3.1 access supplement.\n> Dates, findings, line references and hashes below identify the original\n> working-note review, not these publication copies or a new release review.\n> Only this notice and any declared link rewrites are packaging changes.\n> See the [access index](../README.md#historical-context) and provenance record.\n\n"
+      }
+    },
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/physics-review.md",
+      "original_sha256": "4fcfe94c6a7741e659a686d11bdf209701c66eaaf46c4c2ffeef62608fa1fece",
+      "destination": "label-noise/physics-review.md",
+      "destination_sha256": "8f588d0be9b18028bf242f2c655a247607633b5ae08d17faa3e944c702a85c5b",
+      "transformation": {
+        "kind": "review_notice",
+        "prefix": "> Historical review retained for the unpublished v0.3.1 access supplement.\n> Dates, findings, line references and hashes below identify the original\n> working-note review, not these publication copies or a new release review.\n> Only this notice and any declared link rewrites are packaging changes.\n> See the [access index](../README.md#historical-context) and provenance record.\n\n"
+      }
+    },
+    {
+      "original_path": "working-notes/access-algebra-gate-2026-11-06/results.json",
+      "original_sha256": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+      "destination": "label-noise/source-snapshot/results.json",
+      "destination_sha256": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+      "transformation": {
+        "kind": "identity"
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/README.md",
+      "original_sha256": "75aed345a827b4cd5cc24823d84a9fcfc3a9103f766e80d3deb65f65805dc397",
+      "destination": "causal/README.md",
+      "destination_sha256": "de4f02f7553661541db2c1fea9a9d1ecb002f632ea4f9c9b8b62664b8a3c8a03",
+      "transformation": {
+        "kind": "readme_context_and_links",
+        "replacements": [
+          {
+            "old": "6 November 2026. Unreleased, bounded, AI-assisted research. No novelty,\nexternal peer review, autonomous apparatus, entropy or ICC-transition claim.\nThe v0.3.1 manuscript, PDF and archive are unchanged.\n",
+            "new": "6 November 2026. Bounded, AI-assisted research packaged into the unpublished\nv0.3.1 access supplement with user authorization and no version bump.\nNo novelty, external peer review, autonomous apparatus, entropy or\nICC-transition claim. Only publication context and links have changed; see\nthe [access index](../README.md) for provenance and historical review boundaries.\n"
+          },
+          {
+            "old": "This differs from the [label-error gate](../access-algebra-gate-2026-11-06/README.md):\n",
+            "new": "This differs from the [label-error gate](../label-noise/README.md):\n"
+          },
+          {
+            "old": "The [existing Erlang stopping clock](../autonomous-stop-clock-2026-11-03/README.md)\n",
+            "new": "The [existing Erlang stopping clock](../../../v030/clock/README.md)\n"
+          },
+          {
+            "old": "apparatus construction or release change is authorized by this note.\n",
+            "new": "apparatus construction is authorized by this note. Its original no-release-\nchange restriction described the research stage; this publication copy is\nauthorized for the unpublished v0.3.1 supplement, not a certification of a\nmanuscript, PDF or archive build.\n"
+          }
+        ]
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/check.py",
+      "original_sha256": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645",
+      "destination": "causal/check.py",
+      "destination_sha256": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645",
+      "transformation": {
+        "kind": "identity"
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/results.json",
+      "original_sha256": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+      "destination": "causal/results.json",
+      "destination_sha256": "900eb08f631a522ce04ca257f706f7eb8394f68991eb7d286f3e9ad413d8e626",
+      "transformation": {
+        "kind": "result_refresh",
+        "source_hashes": "Checked against independently hashed original/current README.md and byte-identical check.py",
+        "ignored_fields": []
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/mathematical-review.md",
+      "original_sha256": "d961093c37a616922ba6fe1054c79509a1a32f1a6d1e2b741823f33f00408bc3",
+      "destination": "causal/mathematical-review.md",
+      "destination_sha256": "f7c95d10b3dbef1aa63057df097445b222a14f68545cc36db1cd7f243961d2f1",
+      "transformation": {
+        "kind": "review_notice",
+        "prefix": "> Historical review retained for the unpublished v0.3.1 access supplement.\n> Dates, findings, line references and hashes below identify the original\n> working-note review, not these publication copies or a new release review.\n> Only this notice and any declared link rewrites are packaging changes.\n> See the [access index](../README.md#historical-context) and provenance record.\n\n"
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/physics-review.md",
+      "original_sha256": "8aecff5d53815307b965296ee3feb87535aef198c674dd945f2e3e54022f0249",
+      "destination": "causal/physics-review.md",
+      "destination_sha256": "9df2c1af645bb7021d8e6656c2a2cad8fe4bcfadcf27e6161f8d37a404073b32",
+      "transformation": {
+        "kind": "review_notice",
+        "prefix": "> Historical review retained for the unpublished v0.3.1 access supplement.\n> Dates, findings, line references and hashes below identify the original\n> working-note review, not these publication copies or a new release review.\n> Only this notice and any declared link rewrites are packaging changes.\n> See the [access index](../README.md#historical-context) and provenance record.\n\n"
+      }
+    },
+    {
+      "original_path": "working-notes/causal-access-gate-2026-11-06/results.json",
+      "original_sha256": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+      "destination": "causal/source-snapshot/results.json",
+      "destination_sha256": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+      "transformation": {
+        "kind": "identity"
+      }
+    }
+  ],
+  "historical_references": [
+    {
+      "original_path": "working-notes/clock-detector-followup-2026-10-19/induced-algebra.md",
+      "original_sha256": "ff9ed82974aec213ab2b904c7983498dcbb7c4aa44f62df6ab976d3d0f8f5d42",
+      "packaged_target": "README.md#historical-context",
+      "included": false
+    },
+    {
+      "original_path": "working-notes/clock-detector-followup-2026-10-19/composition-audit.md",
+      "original_sha256": "15847cbed4044a54c1de04e60b64022d019e5441c51e80327db41d59e9b22a58",
+      "packaged_target": "README.md#historical-context",
+      "included": false
+    },
+    {
+      "original_path": "working-notes/autonomous-stop-clock-2026-11-03/README.md",
+      "original_sha256": "e17942fca042e96512245cc5f2bcb2d008a872e48d83fc1cda7fa49aaf89900c",
+      "packaged_target": "../../v030/clock/README.md",
+      "included": false
+    }
+  ],
+  "published_dependencies": [
+    {
+      "path": "research/v030/clock/README.md",
+      "sha256": "d0d0535ef3a8364e08c72c58bd1e7967e64035558c49c79102697b870eed56e3",
+      "use": "Documentation link and hash validation only; no clock diagnostic execution",
+      "match": "Original/released diff contains only publication context, links and reproduction instructions; the Erlang stopping law is unchanged"
+    }
+  ],
+  "lean_executed": false,
+  "pdf_or_archive_built": false
+}

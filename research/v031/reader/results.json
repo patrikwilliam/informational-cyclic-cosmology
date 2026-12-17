@@ -1,0 +1,130 @@
+{
+  "scope": "Single carrier, one write, finite energy-bearing reader; unreleased research.",
+  "hashes": {
+    "research/v030/reference/check.py": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+    "research/v020/check.py": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+    "research/v031/reader/README.md": "79366cc4ed43bdf3780c0958996509d62986c6868b9ebdb3d96a43fbe893f5b3",
+    "research/v031/reader/check.py": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67"
+  },
+  "scalar_certificate": {
+    "method": "Exact rational inequalities; displayed decimals are not the certificate.",
+    "assumptions": "Analytic operator, channel and conservation bounds in README.md; fixed resource point only.",
+    "point": {
+      "mass": 1,
+      "profile_width": 1,
+      "gap": 1,
+      "reader_gap": 1,
+      "velocity": 100000000,
+      "position_sd": "1/10",
+      "tail_sigmas": 12,
+      "hold": 1
+    },
+    "write_and_read_end_exact": "27/500000000",
+    "kinetic_derivative_upper_display": 165.87244897959184,
+    "error_terms_display": {
+      "drift": 1.8329142857142856e-06,
+      "curvature": 4.482e-06,
+      "tails": 1.2e-16,
+      "holding": 1.3514285714285715e-08
+    },
+    "total_error_upper_exact": "1107475000021/175000000000000000",
+    "total_error_upper_display": 6.328428571548571e-06,
+    "below_6_33_per_million": true,
+    "zero_ideal_event_probability_upper_exact": "1226500875671513950000441/30625000000000000000000000000000000",
+    "zero_ideal_event_probability_upper_display": 4.0049008185192293e-11,
+    "interaction_energy_upper_exact": "21586415412111993498014320691/1715000000000000000000000000000",
+    "interaction_energy_upper_display": 0.012586831144088626,
+    "probe_reader_energy_interval_display": [
+      2.499974686285714,
+      2.500025313714286
+    ],
+    "probe_carrier_energy_change_interval_exact": [
+      "-12687703319909496297248042962073/5145000000000000000000000000000",
+      "-12557096680090503702751957037927/5145000000000000000000000000000"
+    ],
+    "probe_carrier_energy_change_interval_display": [
+      -2.4660259125188526,
+      -2.440640754147814
+    ],
+    "initial_kinetic_mean_exact": "10000000000000025/2",
+    "initial_reader_energy": 0,
+    "resource_scope": "No preparation, reset, support mechanics or terminal amplification cost is derived."
+  },
+  "matrix_checks": {
+    "interior_sectors": 11,
+    "edge_sectors": 2,
+    "largest_block": 150,
+    "full_internal_dimension_decomposed": 1800,
+    "residuals": {
+      "writer_cubic": 1.2585445054230354e-15,
+      "reader_cubic": 0.0,
+      "composite_unitarity": 1.872268244301515e-15,
+      "labelled_isometry": 4.712347097115646e-16,
+      "reader_preserves_source_labels": 0.0,
+      "reader_commutes_H0": 0.0,
+      "writer_commutes_HL": 0.0,
+      "writer_commutator_norm_agrees": 3.3306690738754696e-16,
+      "reader_commutator_norm_agrees": 0.0,
+      "terminal_pinching_fixes_H0_HL_G": 0.0,
+      "terminal_pinching_kills_J": 0.0,
+      "signed_terminal_energy_jump": 2.220446049250313e-16
+    },
+    "negative_controls": {
+      "wrong_spatial_order_isometry_error_min": 1.4142135623730951,
+      "writer_reader_noncommutation_norm_min": 1.0,
+      "instant_reader_not_bare_energy_conserving_norm_min": 4.0
+    }
+  },
+  "energy_probe": {
+    "preparation": "Additional F=0,D=0,chi_8,blank M,L probe; not released witness.",
+    "ideal_label_probabilities": [
+      0.0,
+      0.39433756729740643,
+      0.10566243270259358,
+      0.10566243270259358,
+      0.39433756729740643
+    ],
+    "ideal_internal_H0_change": -0.046666666666666856,
+    "ideal_reader_energy_gain": 2.5000000000000004,
+    "ideal_total_internal_energy_gain": 2.4533333333333336,
+    "scope": "Target gate check, not subtraction of physical propagated kinetic means."
+  },
+  "spatial_order_check": {
+    "scope": "Four spatial characteristic checks, not physical quadratic propagation.",
+    "checks": [
+      {
+        "x": -0.2,
+        "distance": 0.2,
+        "first_derivative_residual": 0.0,
+        "second_derivative_residual": 0.0
+      },
+      {
+        "x": 0.5,
+        "distance": 0.8,
+        "first_derivative_residual": 1.550311942301675e-07,
+        "second_derivative_residual": 7.392607776140632e-07
+      },
+      {
+        "x": 2.37,
+        "distance": 2.0,
+        "first_derivative_residual": 3.647516116191851e-07,
+        "second_derivative_residual": 1.9109067346191848e-06
+      },
+      {
+        "x": 3.4,
+        "distance": 4.0,
+        "first_derivative_residual": 0.0,
+        "second_derivative_residual": 0.0
+      }
+    ]
+  },
+  "not_established": [
+    "Continuum operator proof by code",
+    "Material coupling or support mechanics",
+    "Preparation and reset costs",
+    "Irreversible final amplification",
+    "Two-write archive",
+    "ICC selector",
+    "Lean proof"
+  ]
+}

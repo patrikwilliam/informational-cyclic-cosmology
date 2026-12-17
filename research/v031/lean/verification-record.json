@@ -1,0 +1,700 @@
+{
+  "analytic_reference_sha256": {
+    "research/v031/reader/README.md": "79366cc4ed43bdf3780c0958996509d62986c6868b9ebdb3d96a43fbe893f5b3",
+    "research/v031/reader/check.py": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67",
+    "research/v031/reader/mathematical-review.md": "208b6e8eecbc540cb94e4ace9170fe0f3095e5599b61939155db11764f0adc37"
+  },
+  "axioms": {
+    "IccReaderControls.nonzero_ideal_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderControls.old_error_cap_fails": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderControls.ordered_copy_minus_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderControls.rare_conditioning": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderControls.reader_offdiagonal_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderControls.residual_cannot_be_dropped": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.controlled_copy_phase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_apply": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_reader": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_writer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.pinch_writer_reader": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.reader_blank_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.reader_quarter_turn_blank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.terminal_observable_jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderMatrix.terminal_weighted_jump": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderNorm.conditional_zero_ideal_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderNorm.energy_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderNorm.energy_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderNorm.support_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderNorm.zero_ideal_event": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.b2_enclosure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.error_small": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.exact_energy_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.exact_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.interaction_enclosure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.negative_depletion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.reader_energy_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.resource_error_enclosure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.tail_enclosures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccReaderScalar.total_error_enclosure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "dependencies": {
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+  },
+  "development_started_utc": "2026-11-04T14:50:51+00:00",
+  "development_through_recheck_seconds": 2415.586,
+  "elapsed_seconds": 43.721,
+  "false_controls_rejected": 6,
+  "finished_utc": "2026-11-04T15:31:06.585684+00:00",
+  "lean_version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "scope": "Scoped conditional finite/norm/scalar proofs; no propagation proof",
+  "source_sha256": {
+    ".gitignore": "b36eb076d961be28860d3b129685c7365026b1647dfc547e74d1ab1176195ad5",
+    "Audit.lean": "fcc9b78a1546e08c69b9a77acc3a4ccc4c2dcf7de90fada333f4ea0a3c123dc1",
+    "IccReaderControls.lean": "0a62d868fc12aefbcfef33bcfb7fb9644281f4cb6930c7dd65d8aca501c14524",
+    "IccReaderMatrix.lean": "e405869a720932833b9408244c0feb4e8f720c81b0132e0e386068199bae3dbf",
+    "IccReaderNorm.lean": "2a3e4f716e546417391858e941547844478057cd735dd6f4204078534ff51f85",
+    "IccReaderScalar.lean": "6160264895b35ddfa21fe8ae9725902208aeb7add57b8835d84c895a5b83ef53",
+    "NegativeConditional.lean": "c8d244dc84961adae56db59aa2d3e0e299d3ed0bcbbea22b03fa42ee84ba0cd5",
+    "NegativePhase.lean": "28b29f0471cb8bbc7ebf73a6e40395db08a389a68279aa52747666d2deb35bda",
+    "NegativePinching.lean": "43c280d179f484912c0c0680a4343608d2c82ba45e1a75c631079cbb7d39fdfd",
+    "NegativeResidual.lean": "6d8619ed6c81895ace8b246440b0a6f817423206e8232d940c4f29f197e390ce",
+    "NegativeScalar.lean": "eb7bb4d031aef4ad7897c0c7e4ae371e0a56773fafd6a03b24757a43db29ce89",
+    "NegativeZeroIdeal.lean": "1b0964c33064b1e4e7acb0994488cfc99640a92cdc3acc16bfb23ab3b76ea146",
+    "README.md": "aa2f6aea20865a2187d3609de31764e85b1a108fdda520251325aa8f82ad3fcd",
+    "lake-manifest.json": "aaa55cd189edeb5928f1b5b3df019733adf964477af7ea6b1370b7ae48392b69",
+    "lakefile.toml": "d82aedd50d632911b2984e7a8ffcf9710194ca00a7637ecf5202ed7b6a2d3916",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "test_verify.py": "f42ee27232a9aaa424417536ca72104b4081a724b833ea02f4f196f78ca3b6db",
+    "verify.py": "8246a33e5b6d7de16e8f07ebf470adfceb68eef72d9902366598dca630b6cd56"
+  },
+  "started_utc": "2026-11-04T15:30:22.865085+00:00",
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/mathlib",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.018,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "cc49bfc965afbc1ef5877d1d1b12648323cb6d44f015d37593c63c2cd1d731c0",
+      "name": "revision-mathlib"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/mathlib",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.119,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-mathlib"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/plausible",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.017,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "5f4ae658966fdc18933fe008f0fa3170b7c00c9cbdb3dc61ae991accf4bab97f",
+      "name": "revision-plausible"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/plausible",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.019,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-plausible"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/LeanSearchClient",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.016,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ee39bdbdf92107dc88a4ecc2220d30f32902373c6f0739c8492be44a294847a4",
+      "name": "revision-LeanSearchClient"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/LeanSearchClient",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.017,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-LeanSearchClient"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/importGraph",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.016,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7f1b3a7459b33f77fb08847cc0be80357aa6fcfb8e846a3ffbdbb656fd08218b",
+      "name": "revision-importGraph"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/importGraph",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.02,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-importGraph"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/proofwidgets",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.016,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "a26e42b6270d4e50e6866efb9277ecf9d573be7d8f53baaac54b61c0a9e4c9b1",
+      "name": "revision-proofwidgets"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/proofwidgets",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.021,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-proofwidgets"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/aesop",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.016,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "2ca5dc9099966d8b4d75f068570c8382e9b1743eb524d29dfd9c31f1b0357e68",
+      "name": "revision-aesop"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/aesop",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.027,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-aesop"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/Qq",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.016,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "b5c55d876bdd5b8f9c8f5c80247fd9a311a44e6be1ca930dff8fdac32763b3ef",
+      "name": "revision-Qq"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/Qq",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.02,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Qq"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/batteries",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.017,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7a7d1966b230b609b900348919460f414800232a58d0caa685a23bf7a41c2e73",
+      "name": "revision-batteries"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/batteries",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.027,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-batteries"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/Cli",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.017,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "8c4dfa759e1faa2e44986cb2e0a7df5843e2e4ed9587cc8c6db5730c7a517f02",
+      "name": "revision-Cli"
+    },
+    {
+      "command": [
+        "git",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v031/lean/.lake/packages/Cli",
+        "diff",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.017,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Cli"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "elapsed_seconds": 0.968,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "dff5e8d9150e29e6cd2f9e63bc2fece06649b14c4adf43d7538c4afe1ad9036a",
+      "name": "version"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "build"
+      ],
+      "elapsed_seconds": 1.891,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ef658f54d57ead7f2b935e230986377b53e9db9e2660e648b5df1539d28b1b09",
+      "name": "build"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "IccReaderNorm.lean"
+      ],
+      "elapsed_seconds": 4.081,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccReaderNorm"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "IccReaderMatrix.lean"
+      ],
+      "elapsed_seconds": 3.974,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccReaderMatrix"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "IccReaderScalar.lean"
+      ],
+      "elapsed_seconds": 4.022,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccReaderScalar"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "IccReaderControls.lean"
+      ],
+      "elapsed_seconds": 3.142,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccReaderControls"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "elapsed_seconds": 7.251,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "1cfbb080e08b769e3795023b9358fc2ca4d923d236067e4ed9e471b161131449",
+      "name": "audit"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativeConditional.lean"
+      ],
+      "elapsed_seconds": 2.92,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "420888019f990edbe756a737a00d3a272a9f907117d9183640511e1512476747",
+      "name": "NegativeConditional"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativeZeroIdeal.lean"
+      ],
+      "elapsed_seconds": 2.986,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "f7e73c008a4a89383916dd5cba9e68881ed6ede47f7594af4980053507776bfe",
+      "name": "NegativeZeroIdeal"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativePinching.lean"
+      ],
+      "elapsed_seconds": 3.013,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "c94ce0db041664cb2947ec71da4155d40b7390c1d55fbd46e4df38a1f19b8ea3",
+      "name": "NegativePinching"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativeResidual.lean"
+      ],
+      "elapsed_seconds": 3.075,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "313588aa8e350ab015c52b56a3e6350a3a85a0890ff2f0d53914afc7686c886e",
+      "name": "NegativeResidual"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativeScalar.lean"
+      ],
+      "elapsed_seconds": 3.018,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "44e77b11031a5378e7e4a023fe7c9f61df346bce738798665527cdb1396a45d9",
+      "name": "NegativeScalar"
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/bin/lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "NegativePhase.lean"
+      ],
+      "elapsed_seconds": 2.932,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "0086069e6d799686cdc414f83bc4f3a8dc0d7a8bf321efb6d1350c9917fa5393",
+      "name": "NegativePhase"
+    }
+  ],
+  "theorem_count": 33,
+  "theorems_by_module": {
+    "IccReaderControls": [
+      "IccReaderControls.nonzero_ideal_counterexample",
+      "IccReaderControls.old_error_cap_fails",
+      "IccReaderControls.ordered_copy_minus_sign",
+      "IccReaderControls.rare_conditioning",
+      "IccReaderControls.reader_offdiagonal_entry",
+      "IccReaderControls.residual_cannot_be_dropped"
+    ],
+    "IccReaderMatrix": [
+      "IccReaderMatrix.controlled_copy_phase",
+      "IccReaderMatrix.pinch_add",
+      "IccReaderMatrix.pinch_apply",
+      "IccReaderMatrix.pinch_diagonal",
+      "IccReaderMatrix.pinch_reader",
+      "IccReaderMatrix.pinch_smul",
+      "IccReaderMatrix.pinch_writer",
+      "IccReaderMatrix.pinch_writer_reader",
+      "IccReaderMatrix.reader_blank_block",
+      "IccReaderMatrix.reader_quarter_turn_blank",
+      "IccReaderMatrix.terminal_observable_jump",
+      "IccReaderMatrix.terminal_weighted_jump"
+    ],
+    "IccReaderNorm": [
+      "IccReaderNorm.conditional_zero_ideal_event",
+      "IccReaderNorm.energy_balance",
+      "IccReaderNorm.energy_interval",
+      "IccReaderNorm.support_event",
+      "IccReaderNorm.zero_ideal_event"
+    ],
+    "IccReaderScalar": [
+      "IccReaderScalar.b2_enclosure",
+      "IccReaderScalar.error_small",
+      "IccReaderScalar.exact_energy_bounds",
+      "IccReaderScalar.exact_error",
+      "IccReaderScalar.interaction_enclosure",
+      "IccReaderScalar.negative_depletion",
+      "IccReaderScalar.reader_energy_interval",
+      "IccReaderScalar.resource_error_enclosure",
+      "IccReaderScalar.tail_enclosures",
+      "IccReaderScalar.total_error_enclosure"
+    ]
+  },
+  "timeout_seconds": 300.0
+}

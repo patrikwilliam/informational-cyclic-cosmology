@@ -1,0 +1,90 @@
+{
+  "started_utc": "2026-11-06T14:03:23.941989+00:00",
+  "timeout_seconds": 120.0,
+  "assertions_enabled": true,
+  "python_executable": "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "python_version": "3.12.14",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "output_directory": "carrier/verification-output/run-ft8_pp71",
+  "comparison": {
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "ignored_fields": []
+  },
+  "lean_executed": false,
+  "working_note_files_read": false,
+  "scope": "Three diagnostics only: exact scalar inequalities conditional on analytic bounds, plus finite NumPy checks. Not an operator proof, archive, paper/PDF or release certification.",
+  "suites": {
+    "carrier": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "carrier/check.py"
+      ],
+      "cwd": "research/v031",
+      "exit_code": 0,
+      "elapsed_seconds": 0.093961,
+      "output": "carrier/verification-output/run-ft8_pp71/carrier.json",
+      "output_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "baseline_comparison": "passed"
+    },
+    "carrier-audit": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "carrier/audit_check.py"
+      ],
+      "cwd": "research/v031",
+      "exit_code": 0,
+      "elapsed_seconds": 0.091419,
+      "output": "carrier/verification-output/run-ft8_pp71/carrier-audit.json",
+      "output_sha256": "07a233eb18934674f4b0b8bd54313646f05195a7bd6bef72c734544853c593af",
+      "baseline_comparison": "passed"
+    },
+    "reader": {
+      "status": "passed",
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "reader/check.py"
+      ],
+      "cwd": "research/v031",
+      "exit_code": 0,
+      "elapsed_seconds": 0.162898,
+      "output": "carrier/verification-output/run-ft8_pp71/reader.json",
+      "output_sha256": "d69a49a58613d8d5a2865ba7407759923d95a0518d492d39060321d52a9ae513",
+      "baseline_comparison": "passed"
+    }
+  },
+  "numerical_thread_limit": 1,
+  "numpy_version": "2.3.5",
+  "source_sha256": {
+    "../v020/check.py": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+    "../v030/reference/check.py": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+    "README.md": "55278742203ab7111fab289f4b42355beb5657c62762b1f3a790d2bb367ed423",
+    "carrier/audit-results.json": "07a233eb18934674f4b0b8bd54313646f05195a7bd6bef72c734544853c593af",
+    "carrier/audit_check.py": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41",
+    "carrier/check.py": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d",
+    "carrier/mathematical-review.md": "ab6bb82dec91bd8c111b62d9b849aa9eb74b54fa6079537bd8824c3df074614b",
+    "carrier/physics-review.md": "47a359777cb60baec33526fcf20226c4495130fd7a5f91f6391eca9811b86135",
+    "carrier/report.md": "a58f9973c70b20d942f1776429b402071d52209af82576f4537aff8f85596f24",
+    "carrier/results.json": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+    "carrier/source-snapshot/audit-results.json": "08979dc68a4d0ad4d02550abe8a9a58ac48f5df8bc54ed0d13d8c1298b26cc57",
+    "carrier/source-snapshot/results.json": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+    "carrier/test_run_checks.py": "d52e0062abadc53636f67d93eb5d6766bce971655c4710192deed97196aec861",
+    "reader/README.md": "79366cc4ed43bdf3780c0958996509d62986c6868b9ebdb3d96a43fbe893f5b3",
+    "reader/check.py": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67",
+    "reader/mathematical-review.md": "208b6e8eecbc540cb94e4ace9170fe0f3095e5599b61939155db11764f0adc37",
+    "reader/physics-review.md": "d06f5a1c23144add41d552fa7790bd5d8a66b06be2071f8d29c9a24fb3329e77",
+    "reader/results.json": "d69a49a58613d8d5a2865ba7407759923d95a0518d492d39060321d52a9ae513",
+    "reader/source-snapshot/results.json": "3cc38fe83131c18ea05c6eb91e050f73045a2313533c2904907975ddb673e683",
+    "run_checks.py": "a677ad29487e326256e2441176ab38d09b439ae328de6a91965ab25f1234148f",
+    "source-provenance.json": "a2f516cf18752fd31002ff3b8217ccf3411038b0f6bfa40b58f6e492c1e7be3b"
+  },
+  "status": "passed",
+  "elapsed_seconds": 0.407206,
+  "finished_utc": "2026-11-06T14:03:24.349057+00:00",
+  "saved_record": "release-check-record.json"
+}

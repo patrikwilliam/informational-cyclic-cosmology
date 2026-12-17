@@ -2,6 +2,26 @@
 
 Initial audit date: 2026-07-01
 
+## Version 0.3.1 Access Additions
+
+Date: 2026-11-06. Four Appendix G sources were checked for primary-record
+identity and bounded applicability. This is not a repeat audit of the older
+bibliography and is not external peer review. The original working-note
+reviews and their cited source locations are retained in the
+[access supplement](../research/v031/access/README.md).
+
+| Source | Use and boundary |
+| --- | --- |
+| [Fewster and Verch (2020), v2](https://arxiv.org/abs/1810.06512v2) | Local system-probe coupling, scattering-induced observables and scalar effects for spacelike-separated readouts. Version v2 fixes the equation numbering used by the derivation; a later v3 exists. It does not derive the chosen apparatus or timing support. |
+| [Mandrysch and Navascues (2025), v2](https://arxiv.org/abs/2411.13605v2), *Letters in Mathematical Physics* 115, 115 | Regular Weyl realization of field-measurement constructions. It supplies framework context, not the present explicit positive late-window witness or an ICC selector. |
+| [Baer (2015), v2](https://arxiv.org/abs/1310.0738v2), *Communications in Mathematical Physics* 333, 1585-1615 | Normally hyperbolic matrix operators with smooth lower-order coupling have the required Green operators. The norm bound and chosen parameters remain this note's analytic calculation. |
+| [Finster and Paganini (2023)](https://doi.org/10.1007/s00023-022-01215-8), *Annales Henri Poincare* 24, 413-467; online 2022 | Equations 2.5 and 2.9 fix the massive 1+1 Green kernel and its sign convention. Their Green equation has minus delta; Appendix G uses plus delta and explicitly reverses the sign. No compact positive-frequency packet or clock-support theorem is imported. |
+
+All four are included in the manuscript references. None establishes a
+cosmological transition, a physically derived hard timing window or external
+confirmation of ICC. The v0.3.1 carrier/reader sources and their scope are
+recorded separately in the integration report.
+
 ## Version 0.3.0 Targeted Additions
 
 Date: 2026-11-03. The four new Appendix E references were checked against

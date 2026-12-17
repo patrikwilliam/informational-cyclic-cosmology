@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "package": "v0.3.1 carrier/reader research supplement",
+  "created_utc": "2026-11-04T15:23:01.728Z",
+  "scope": "Relocation and finite diagnostic verification, not a release archive, new review endorsement or Lean execution.",
+  "source_directory": "working-notes/writer-directions-2026-11-04",
+  "destination_directory": "research/v031",
+  "runtime_dependency_policy": "Only published research/v030/reference/check.py and research/v020/check.py; historical working-note paths are provenance strings only.",
+  "files": [
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/audit-results.json",
+      "destination": "research/v031/carrier/source-snapshot/audit-results.json",
+      "source_sha256": "08979dc68a4d0ad4d02550abe8a9a58ac48f5df8bc54ed0d13d8c1298b26cc57",
+      "treatment": "Byte-identical historical result snapshot; current results are regenerated separately.",
+      "destination_sha256": "08979dc68a4d0ad4d02550abe8a9a58ac48f5df8bc54ed0d13d8c1298b26cc57"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/audit_check.py",
+      "destination": "research/v031/carrier/audit_check.py",
+      "source_sha256": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41",
+      "treatment": "Byte-identical source relocation; folder depth and published imports unchanged.",
+      "destination_sha256": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/check.py",
+      "destination": "research/v031/carrier/check.py",
+      "source_sha256": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d",
+      "treatment": "Byte-identical source relocation; folder depth and published imports unchanged.",
+      "destination_sha256": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/mathematical-review.md",
+      "destination": "research/v031/carrier/mathematical-review.md",
+      "source_sha256": "defa23e1fc54aff265fd6143e7976aa4c7e0ccf2763bcad7b8afe70bd67cc6c5",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "ab6bb82dec91bd8c111b62d9b849aa9eb74b54fa6079537bd8824c3df074614b"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/physics-review.md",
+      "destination": "research/v031/carrier/physics-review.md",
+      "source_sha256": "70228bcc709f6c62c5a1b5611cd7bb0ebebc30c0bf82da55c2340b3d596b0919",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "47a359777cb60baec33526fcf20226c4495130fd7a5f91f6391eca9811b86135"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/report.md",
+      "destination": "research/v031/carrier/report.md",
+      "source_sha256": "6d481fd01290092250dbf75f3e8a699966d6be398798790f3289c47c9142c092",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "a58f9973c70b20d942f1776429b402071d52209af82576f4537aff8f85596f24"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/carrier/results.json",
+      "destination": "research/v031/carrier/source-snapshot/results.json",
+      "source_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "treatment": "Byte-identical historical result snapshot; current results are regenerated separately.",
+      "destination_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/reader/README.md",
+      "destination": "research/v031/reader/README.md",
+      "source_sha256": "70a9cf4023fc099ac747aa3c6445e5172fac2350cf544ce02a4b72e7e4050c89",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "79366cc4ed43bdf3780c0958996509d62986c6868b9ebdb3d96a43fbe893f5b3"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/reader/check.py",
+      "destination": "research/v031/reader/check.py",
+      "source_sha256": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67",
+      "treatment": "Byte-identical source relocation; folder depth and published imports unchanged.",
+      "destination_sha256": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/reader/mathematical-review.md",
+      "destination": "research/v031/reader/mathematical-review.md",
+      "source_sha256": "27fe5aa283fb56b49eb671f48676adc9ad7b55cf9dbac75757500c9170b4cf5e",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "208b6e8eecbc540cb94e4ace9170fe0f3095e5599b61939155db11764f0adc37"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/reader/physics-review.md",
+      "destination": "research/v031/reader/physics-review.md",
+      "source_sha256": "838e3a12342ac715203807e79c425d430ebb228a09933cb3c48b6d8886990c24",
+      "treatment": "Marked link-token destination normalization, followed by explicitly documented publication-context edits.",
+      "destination_sha256": "d06f5a1c23144add41d552fa7790bd5d8a66b06be2071f8d29c9a24fb3329e77"
+    },
+    {
+      "source": "working-notes/writer-directions-2026-11-04/reader/results.json",
+      "destination": "research/v031/reader/source-snapshot/results.json",
+      "source_sha256": "3cc38fe83131c18ea05c6eb91e050f73045a2313533c2904907975ddb673e683",
+      "treatment": "Byte-identical historical result snapshot; current results are regenerated separately.",
+      "destination_sha256": "3cc38fe83131c18ea05c6eb91e050f73045a2313533c2904907975ddb673e683"
+    },
+    {
+      "destination": "research/v031/carrier/results.json",
+      "source": "working-notes/writer-directions-2026-11-04/carrier/results.json",
+      "source_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "destination_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "treatment": "Fresh relocation run; original JSON retained under source-snapshot/."
+    },
+    {
+      "destination": "research/v031/carrier/audit-results.json",
+      "source": "working-notes/writer-directions-2026-11-04/carrier/audit-results.json",
+      "source_sha256": "08979dc68a4d0ad4d02550abe8a9a58ac48f5df8bc54ed0d13d8c1298b26cc57",
+      "destination_sha256": "07a233eb18934674f4b0b8bd54313646f05195a7bd6bef72c734544853c593af",
+      "treatment": "Fresh relocation run; original JSON retained under source-snapshot/."
+    },
+    {
+      "destination": "research/v031/reader/results.json",
+      "source": "working-notes/writer-directions-2026-11-04/reader/results.json",
+      "source_sha256": "3cc38fe83131c18ea05c6eb91e050f73045a2313533c2904907975ddb673e683",
+      "destination_sha256": "d69a49a58613d8d5a2865ba7407759923d95a0518d492d39060321d52a9ae513",
+      "treatment": "Fresh relocation run; original JSON retained under source-snapshot/."
+    }
+  ],
+  "published_dependencies": [
+    {
+      "path": "research/v030/reference/check.py",
+      "sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2"
+    },
+    {
+      "path": "research/v020/check.py",
+      "sha256": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e"
+    }
+  ],
+  "historical_context": {
+    "source": "working-notes/writer-directions-2026-11-04/README.md",
+    "source_sha256": "655fbfee4b56fdd757a48bc350859ff3acc4b11f8e6365fda6c1c9c35f856c40",
+    "navigation_replacement": "research/v031/README.md#historical-integration-context",
+    "note": "Scoped summary only; not an identical copy or an endorsement transfer. Other working directions not imported."
+  },
+  "publication_context_edits": {
+    "carrier/report.md": [
+      "Replace unreleased/integration-contract opening with supplement provenance notice.",
+      "Replace workstation run command with repository-relative python3 command."
+    ],
+    "reader/README.md": [
+      "Replace unreleased opening with supplement provenance notice.",
+      "Replace workstation run command with repository-relative python3 command.",
+      "Replace final pending-publication wording with final-package-review and no-archive-inheritance wording."
+    ],
+    "four_review_files": [
+      "Insert historical bounded AI source-snapshot notice after title; retain original body, hashes, findings and addenda."
+    ]
+  },
+  "markdown_normalization": {
+    "method": "marked lexer/walkTokens; only parsed local link destinations rewritten. Code fences, source-path strings and hash trails retained.",
+    "line_policy": "Remove workstation :line suffix from destination; preserve original label/quoted line number as historical, not a current anchor.",
+    "transformations": [
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:29",
+        "packaged_destination": "report.md",
+        "historical_line": 29
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:37",
+        "packaged_destination": "report.md",
+        "historical_line": 37
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:97",
+        "packaged_destination": "report.md",
+        "historical_line": 97
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "research/v030/reference/README.md:126",
+        "packaged_destination": "../../v030/reference/README.md",
+        "historical_line": 126
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "research/v030/reference/check.py:72",
+        "packaged_destination": "../../v030/reference/check.py",
+        "historical_line": 72
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "research/v030/reference/check.py:23",
+        "packaged_destination": "../../v030/reference/check.py",
+        "historical_line": 23
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:28",
+        "packaged_destination": "report.md",
+        "historical_line": 28
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:38",
+        "packaged_destination": "report.md",
+        "historical_line": 38
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:54",
+        "packaged_destination": "report.md",
+        "historical_line": 54
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:59",
+        "packaged_destination": "report.md",
+        "historical_line": 59
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:75",
+        "packaged_destination": "report.md",
+        "historical_line": 75
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:100",
+        "packaged_destination": "report.md",
+        "historical_line": 100
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "research/v020/check.py:9",
+        "packaged_destination": "../../v020/check.py",
+        "historical_line": 9
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/results.json:39",
+        "packaged_destination": "results.json",
+        "historical_line": 39
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/audit-results.json:9",
+        "packaged_destination": "audit-results.json",
+        "historical_line": 9
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:8",
+        "packaged_destination": "report.md",
+        "historical_line": 8
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:36",
+        "packaged_destination": "report.md",
+        "historical_line": 36
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:54",
+        "packaged_destination": "report.md",
+        "historical_line": 54
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:97",
+        "packaged_destination": "report.md",
+        "historical_line": 97
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/audit_check.py:152",
+        "packaged_destination": "audit_check.py",
+        "historical_line": 152
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:111",
+        "packaged_destination": "report.md",
+        "historical_line": 111
+      },
+      {
+        "document": "research/v031/carrier/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/audit_check.py:54",
+        "packaged_destination": "audit_check.py",
+        "historical_line": 54
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:55",
+        "packaged_destination": "report.md",
+        "historical_line": 55
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:21",
+        "packaged_destination": "report.md",
+        "historical_line": 21
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:97",
+        "packaged_destination": "report.md",
+        "historical_line": 97
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:8",
+        "packaged_destination": "report.md",
+        "historical_line": 8
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:13",
+        "packaged_destination": "report.md",
+        "historical_line": 13
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v020/check.py:13",
+        "packaged_destination": "../../v020/check.py",
+        "historical_line": 13
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v030/reference/check.py:72",
+        "packaged_destination": "../../v030/reference/check.py",
+        "historical_line": 72
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/check.py:24",
+        "packaged_destination": "check.py",
+        "historical_line": 24
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:91",
+        "packaged_destination": "report.md",
+        "historical_line": 91
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v020/check.py:98",
+        "packaged_destination": "../../v020/check.py",
+        "historical_line": 98
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v030/reference/README.md:126",
+        "packaged_destination": "../../v030/reference/README.md",
+        "historical_line": 126
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/audit_check.py:38",
+        "packaged_destination": "audit_check.py",
+        "historical_line": 38
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/audit-results.json:15",
+        "packaged_destination": "audit-results.json",
+        "historical_line": 15
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:75",
+        "packaged_destination": "report.md",
+        "historical_line": 75
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:17",
+        "packaged_destination": "report.md",
+        "historical_line": 17
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:80",
+        "packaged_destination": "report.md",
+        "historical_line": 80
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:97",
+        "packaged_destination": "report.md",
+        "historical_line": 97
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:102",
+        "packaged_destination": "report.md",
+        "historical_line": 102
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:59",
+        "packaged_destination": "report.md",
+        "historical_line": 59
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:22",
+        "packaged_destination": "report.md",
+        "historical_line": 22
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:109",
+        "packaged_destination": "report.md",
+        "historical_line": 109
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v030/reference/README.md:78",
+        "packaged_destination": "../../v030/reference/README.md",
+        "historical_line": 78
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "research/v030/reference/README.md:182",
+        "packaged_destination": "../../v030/reference/README.md",
+        "historical_line": 182
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:9",
+        "packaged_destination": "report.md",
+        "historical_line": 9
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/results.json:3",
+        "packaged_destination": "results.json",
+        "historical_line": 3
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:55",
+        "packaged_destination": "report.md",
+        "historical_line": 55
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:97",
+        "packaged_destination": "report.md",
+        "historical_line": 97
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:22",
+        "packaged_destination": "report.md",
+        "historical_line": 22
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:36",
+        "packaged_destination": "report.md",
+        "historical_line": 36
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:54",
+        "packaged_destination": "report.md",
+        "historical_line": 54
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:111",
+        "packaged_destination": "report.md",
+        "historical_line": 111
+      },
+      {
+        "document": "research/v031/carrier/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md:110",
+        "packaged_destination": "report.md",
+        "historical_line": 110
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "../README.md",
+        "packaged_destination": "../README.md#historical-integration-context",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "audit_check.py",
+        "packaged_destination": "audit_check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "mathematical-review.md",
+        "packaged_destination": "mathematical-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "physics-review.md",
+        "packaged_destination": "physics-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/carrier/report.md",
+        "original_destination": "audit-results.json",
+        "packaged_destination": "audit-results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "../carrier/report.md",
+        "packaged_destination": "../carrier/report.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "mathematical-review.md",
+        "packaged_destination": "mathematical-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/README.md",
+        "original_destination": "physics-review.md",
+        "packaged_destination": "physics-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:24",
+        "packaged_destination": "README.md",
+        "historical_line": 24
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:85",
+        "packaged_destination": "README.md",
+        "historical_line": 85
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:99",
+        "packaged_destination": "README.md",
+        "historical_line": 99
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:140",
+        "packaged_destination": "README.md",
+        "historical_line": 140
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:182",
+        "packaged_destination": "README.md",
+        "historical_line": 182
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md",
+        "packaged_destination": "README.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/report.md",
+        "packaged_destination": "../carrier/report.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/mathematical-review.md",
+        "packaged_destination": "../carrier/mathematical-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/carrier/check.py",
+        "packaged_destination": "../carrier/check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "research/v030/reference/check.py",
+        "packaged_destination": "../../v030/reference/check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "research/v020/check.py",
+        "packaged_destination": "../../v020/check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:227",
+        "packaged_destination": "README.md",
+        "historical_line": 227
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:352",
+        "packaged_destination": "README.md",
+        "historical_line": 352
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py:126",
+        "packaged_destination": "check.py",
+        "historical_line": 126
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md",
+        "packaged_destination": "README.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py",
+        "packaged_destination": "check.py",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/mathematical-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/physics-review.md",
+        "packaged_destination": "physics-review.md",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:263",
+        "packaged_destination": "README.md",
+        "historical_line": 263
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:51",
+        "packaged_destination": "README.md",
+        "historical_line": 51
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:180",
+        "packaged_destination": "README.md",
+        "historical_line": 180
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py:107",
+        "packaged_destination": "check.py",
+        "historical_line": 107
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/results.json",
+        "packaged_destination": "results.json",
+        "historical_line": null
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:159",
+        "packaged_destination": "README.md",
+        "historical_line": 159
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "research/v020/check.py:13",
+        "packaged_destination": "../../v020/check.py",
+        "historical_line": 13
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "research/v030/reference/check.py:72",
+        "packaged_destination": "../../v030/reference/check.py",
+        "historical_line": 72
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py:157",
+        "packaged_destination": "check.py",
+        "historical_line": 157
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:227",
+        "packaged_destination": "README.md",
+        "historical_line": 227
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/check.py:126",
+        "packaged_destination": "check.py",
+        "historical_line": 126
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/reader/README.md:352",
+        "packaged_destination": "README.md",
+        "historical_line": 352
+      },
+      {
+        "document": "research/v031/reader/physics-review.md",
+        "original_destination": "working-notes/writer-directions-2026-11-04/README.md:147",
+        "packaged_destination": "../README.md#historical-integration-context",
+        "historical_line": 147
+      }
+    ]
+  },
+  "relocation_runs": [
+    {
+      "script": "research/v031/carrier/check.py",
+      "destination": "research/v031/carrier/results.json",
+      "source": "working-notes/writer-directions-2026-11-04/carrier/results.json",
+      "source_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "destination_sha256": "2b71901c102505fe85a1f8e68808c6f0dfd41035503acf00049ae6691aa96218",
+      "status": "passed",
+      "non_hash_fields_comparison": "All fields matched; numeric rel_tol=1e-10, abs_tol=1e-12; exact strings unchanged.",
+      "hash_relocations": []
+    },
+    {
+      "script": "research/v031/carrier/audit_check.py",
+      "destination": "research/v031/carrier/audit-results.json",
+      "source": "working-notes/writer-directions-2026-11-04/carrier/audit-results.json",
+      "source_sha256": "08979dc68a4d0ad4d02550abe8a9a58ac48f5df8bc54ed0d13d8c1298b26cc57",
+      "destination_sha256": "07a233eb18934674f4b0b8bd54313646f05195a7bd6bef72c734544853c593af",
+      "status": "passed",
+      "non_hash_fields_comparison": "All fields matched; numeric rel_tol=1e-10, abs_tol=1e-12; exact strings unchanged.",
+      "hash_relocations": [
+        {
+          "old_path": "research/v030/reference/check.py",
+          "old_sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+          "new_path": "research/v030/reference/check.py",
+          "new_sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2"
+        },
+        {
+          "old_path": "research/v020/check.py",
+          "old_sha256": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+          "new_path": "research/v020/check.py",
+          "new_sha256": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e"
+        },
+        {
+          "old_path": "working-notes/writer-directions-2026-11-04/carrier/report.md",
+          "old_sha256": "6d481fd01290092250dbf75f3e8a699966d6be398798790f3289c47c9142c092",
+          "new_path": "research/v031/carrier/report.md",
+          "new_sha256": "a58f9973c70b20d942f1776429b402071d52209af82576f4537aff8f85596f24"
+        },
+        {
+          "old_path": "working-notes/writer-directions-2026-11-04/carrier/check.py",
+          "old_sha256": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d",
+          "new_path": "research/v031/carrier/check.py",
+          "new_sha256": "b84f17c56af87fa38bae266c6cdc66fe4b55fcfeb4b7c13de3cae7751162fd0d"
+        },
+        {
+          "old_path": "working-notes/writer-directions-2026-11-04/carrier/audit_check.py",
+          "old_sha256": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41",
+          "new_path": "research/v031/carrier/audit_check.py",
+          "new_sha256": "4edfca691418f2d081ab7b27a38fc9e78687435069b539591e54ecbf435fbf41"
+        }
+      ]
+    },
+    {
+      "script": "research/v031/reader/check.py",
+      "destination": "research/v031/reader/results.json",
+      "source": "working-notes/writer-directions-2026-11-04/reader/results.json",
+      "source_sha256": "3cc38fe83131c18ea05c6eb91e050f73045a2313533c2904907975ddb673e683",
+      "destination_sha256": "d69a49a58613d8d5a2865ba7407759923d95a0518d492d39060321d52a9ae513",
+      "status": "passed",
+      "non_hash_fields_comparison": "All fields matched; numeric rel_tol=1e-10, abs_tol=1e-12; exact strings unchanged.",
+      "hash_relocations": [
+        {
+          "old_path": "research/v030/reference/check.py",
+          "old_sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2",
+          "new_path": "research/v030/reference/check.py",
+          "new_sha256": "45cb14037d1e48e9428a76930ae2a56ce04ccc16ef644d8603e33a86971d6de2"
+        },
+        {
+          "old_path": "research/v020/check.py",
+          "old_sha256": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e",
+          "new_path": "research/v020/check.py",
+          "new_sha256": "7866cabaa9473c75d1714190a23dd6e005998b3e1c999d7d59c2d32d113c921e"
+        },
+        {
+          "old_path": "working-notes/writer-directions-2026-11-04/reader/README.md",
+          "old_sha256": "70a9cf4023fc099ac747aa3c6445e5172fac2350cf544ce02a4b72e7e4050c89",
+          "new_path": "research/v031/reader/README.md",
+          "new_sha256": "79366cc4ed43bdf3780c0958996509d62986c6868b9ebdb3d96a43fbe893f5b3"
+        },
+        {
+          "old_path": "working-notes/writer-directions-2026-11-04/reader/check.py",
+          "old_sha256": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67",
+          "new_path": "research/v031/reader/check.py",
+          "new_sha256": "334637329c478956b4ed0166e66cb6fb58a16b5b4c19f3e42d6844f041eeac67"
+        }
+      ]
+    }
+  ],
+  "preserved_review_policy": "Historical AI source snapshots and addenda only. Modified publication context and package remain subject to parent review.",
+  "working_sources_unchanged_at_packaging": true,
+  "lean_executed": false
+}

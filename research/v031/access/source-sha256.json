@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "algorithm": "SHA-256",
+  "method": "shasum -a 256; independently cross-checked with hashlib, not copied from diagnostic reports",
+  "command": [
+    "shasum",
+    "-a",
+    "256",
+    "working-notes/access-algebra-gate-2026-11-06/README.md",
+    "working-notes/access-algebra-gate-2026-11-06/check.py",
+    "working-notes/access-algebra-gate-2026-11-06/results.json",
+    "working-notes/access-algebra-gate-2026-11-06/mathematical-review.md",
+    "working-notes/access-algebra-gate-2026-11-06/physics-review.md",
+    "working-notes/causal-access-gate-2026-11-06/README.md",
+    "working-notes/causal-access-gate-2026-11-06/check.py",
+    "working-notes/causal-access-gate-2026-11-06/results.json",
+    "working-notes/causal-access-gate-2026-11-06/mathematical-review.md",
+    "working-notes/causal-access-gate-2026-11-06/physics-review.md",
+    "working-notes/clock-detector-followup-2026-10-19/induced-algebra.md",
+    "working-notes/clock-detector-followup-2026-10-19/composition-audit.md",
+    "working-notes/autonomous-stop-clock-2026-11-03/README.md",
+    "research/v030/clock/README.md"
+  ],
+  "captured_utc": "2026-11-06T14:00:31.587902+00:00",
+  "files": {
+    "working-notes/access-algebra-gate-2026-11-06/README.md": "16fba629f7ab8e1974ac9bbdf316b1857292ea34532b8f22893a6834caabc68d",
+    "working-notes/access-algebra-gate-2026-11-06/check.py": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+    "working-notes/access-algebra-gate-2026-11-06/results.json": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+    "working-notes/access-algebra-gate-2026-11-06/mathematical-review.md": "824f0791958368f53ac2ce30a856ee1f79eed723247e615a21b12d7a7bbb3ca0",
+    "working-notes/access-algebra-gate-2026-11-06/physics-review.md": "4fcfe94c6a7741e659a686d11bdf209701c66eaaf46c4c2ffeef62608fa1fece",
+    "working-notes/causal-access-gate-2026-11-06/README.md": "75aed345a827b4cd5cc24823d84a9fcfc3a9103f766e80d3deb65f65805dc397",
+    "working-notes/causal-access-gate-2026-11-06/check.py": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645",
+    "working-notes/causal-access-gate-2026-11-06/results.json": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+    "working-notes/causal-access-gate-2026-11-06/mathematical-review.md": "d961093c37a616922ba6fe1054c79509a1a32f1a6d1e2b741823f33f00408bc3",
+    "working-notes/causal-access-gate-2026-11-06/physics-review.md": "8aecff5d53815307b965296ee3feb87535aef198c674dd945f2e3e54022f0249",
+    "working-notes/clock-detector-followup-2026-10-19/induced-algebra.md": "ff9ed82974aec213ab2b904c7983498dcbb7c4aa44f62df6ab976d3d0f8f5d42",
+    "working-notes/clock-detector-followup-2026-10-19/composition-audit.md": "15847cbed4044a54c1de04e60b64022d019e5441c51e80327db41d59e9b22a58",
+    "working-notes/autonomous-stop-clock-2026-11-03/README.md": "e17942fca042e96512245cc5f2bcb2d008a872e48d83fc1cda7fa49aaf89900c",
+    "research/v030/clock/README.md": "d0d0535ef3a8364e08c72c58bd1e7967e64035558c49c79102697b870eed56e3"
+  }
+}

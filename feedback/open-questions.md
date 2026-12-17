@@ -1,6 +1,6 @@
 # Open Questions
 
-This document accompanies version 0.3.0 (3 November 2026). Its purpose is to
+This document accompanies version 0.3.1 (6 November 2026). Its purpose is to
 identify what remains unresolved.
 
 The first selection-rule issue is isolated as a finite-dimensional
@@ -94,6 +94,20 @@ missing. The Lean statistical bounds do not derive these physical inputs.
 Applying gravitational observer-entropy constructions additionally requires
 the appropriate constraints, regions, clock representation and trace
 calibration; the finite countdown does not supply them.
+
+The v0.3.1 [carrier and reader](../research/v031/README.md) replaces the
+inserted ideal copy within one calibrated one-write model, with finite-window
+disturbance and mean-energy bounds. It does not supply a persistent latch,
+second write or the preceding archive's statistical margins.
+The separate [access branch](../research/v031/access/README.md) now gives a
+conditional scalar-to-nonscalar readout-algebra change under hard timing
+support, while the Weyl-pair label-noise example obstructs a different exact
+algebra distinction. What physical clock and switching resources justify
+the required support without postselection? If only small tail probabilities
+are available, which finite-resource statistical access criterion should
+replace exact algebra exclusion? Can the late signal be bounded usefully
+with explicit preparation, energy, readout and sample costs? Neither example
+derives a full regional algebra, autonomous selector or cosmological transition.
 
 ## Main failure points
 

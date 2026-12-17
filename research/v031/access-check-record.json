@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-11-06T14:07:09.347470+00:00",
+  "timeout_seconds": 30.0,
+  "python_version": "3.12.14",
+  "assertions_enabled": true,
+  "stdlib_only": true,
+  "working_note_files_read": false,
+  "lean_executed": false,
+  "pdf_or_archive_built": false,
+  "scope": "Two exact finite diagnostics and packaging integrity only; no continuum, physical or release certification.",
+  "comparison": {
+    "exact_types_and_values": true,
+    "numerical_tolerance": null,
+    "ignored_fields": [
+      "label-noise.elapsed_seconds"
+    ],
+    "source_sha256": "Validated separately against original and packaged bytes"
+  },
+  "suites": {
+    "label-noise": {
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "label-noise/check.py"
+      ],
+      "cwd": "research/v031/access",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout_sha256": "1961300eb2a4acf96d5d346e88c6b5aee2dbdd48f58d80cd51d67f9dd60bca6c",
+      "stderr": "",
+      "packaged_comparison": "passed",
+      "original_comparison": "passed",
+      "result": {
+        "status": "passed",
+        "arithmetic": "exact Fraction realification of Q(i) matrices",
+        "finite_dimension": 4,
+        "weyl_phase": "i",
+        "mixture_checks": [
+          {
+            "label_error": "1/10",
+            "both_recover_same_U_V": true,
+            "generated_complex_matrix_algebra_dimension": 16
+          },
+          {
+            "label_error": "1/1000",
+            "both_recover_same_U_V": true,
+            "generated_complex_matrix_algebra_dimension": 16
+          },
+          {
+            "label_error": "1/1000000000",
+            "both_recover_same_U_V": true,
+            "generated_complex_matrix_algebra_dimension": 16
+          }
+        ],
+        "matrix_units_checked": 16,
+        "zero_weight_rejected": true,
+        "real_phase_exception_checked": true,
+        "equal_weight_identity_checked": true,
+        "statistical_scaling_and_full_record_bound_checked": true,
+        "source_sha256": {
+          "check.py": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+          "README.md": "54ebde45268e95688417710d05288839595f9787dcf5a8c23bfc4f14923ed689"
+        },
+        "elapsed_seconds": 0.054266,
+        "scope": "Finite exact diagnostics only; continuum and physical assumptions are not machine-proved."
+      }
+    },
+    "causal": {
+      "command": [
+        "/Users/pwp/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-S",
+        "-B",
+        "causal/check.py"
+      ],
+      "cwd": "research/v031/access",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout_sha256": "900eb08f631a522ce04ca257f706f7eb8394f68991eb7d286f3e9ad413d8e626",
+      "stderr": "",
+      "packaged_comparison": "passed",
+      "original_comparison": "passed",
+      "result": {
+        "status": "passed",
+        "arithmetic": "exact rational scalar inequalities",
+        "early_spacelike_gap": "9/20",
+        "late_timelike_gap": "19/20",
+        "proper_time_squared_interval": [
+          "5681/2000",
+          "6321/2000"
+        ],
+        "advanced_kernel_lower_bound": "1679/16000",
+        "neumann_ratio": "1/100000000",
+        "response_lower_per_probe_integral": "167899990321/1599999984000",
+        "pairing_lower_per_smearing_integrals": "3357831906429679/63999999360000000",
+        "pairing_upper_bound": "4/99999999",
+        "tail_checks": [
+          {
+            "p": "1/10",
+            "same_nonscalar_algebra": true,
+            "paired_input_TV": "1/20"
+          },
+          {
+            "p": "1/1000",
+            "same_nonscalar_algebra": true,
+            "paired_input_TV": "1/2000"
+          },
+          {
+            "p": "1/1000000000",
+            "same_nonscalar_algebra": true,
+            "paired_input_TV": "1/2000000000"
+          }
+        ],
+        "source_sha256": {
+          "README.md": "de4f02f7553661541db2c1fea9a9d1ecb002f632ea4f9c9b8b62664b8a3c8a03",
+          "check.py": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645"
+        },
+        "scope": "Checks scalar bounds and a matrix counterexample only; not a machine proof of QFT, Green kernels, Weyl operators, clock support or implementation."
+      }
+    }
+  },
+  "input_sha256": {
+    "README.md": "25ed0712923abb4d24230be00a6a24d6b6a6d87655632b580ff5e56935f01c15",
+    "run_checks.py": "ee16eec9bbbf3c14f5ac9f61cd4acee0c69890030f3695e549bcff9a82fcafcd",
+    "test_run_checks.py": "066270afb196dbc44b650494a2c07a86101cef8ef1c6d90bbd73941a2767eda9",
+    "provenance.json": "9178208ff7094396626f88a09461a143a4f6d19d42c546acb1fe6db999435fc8",
+    "source-sha256.json": "a0343fc1ab54ff22228c3baa5e72d2ae54658c83e84bd9bc09b843097287f48b",
+    "label-noise/README.md": "54ebde45268e95688417710d05288839595f9787dcf5a8c23bfc4f14923ed689",
+    "label-noise/check.py": "4f117df88d7cd0acf82707f9f2d12377648f3da69593b72dc889c20c5b432485",
+    "label-noise/results.json": "0ff81f463dd3b6c87c69c6acf238b827fcab3dd9d0e9df243c5155b249369f46",
+    "label-noise/mathematical-review.md": "1dbdf6fdd9c3b23528a711fa47a5e634c47cc433d51e8fb2239b5fca14ef5d23",
+    "label-noise/physics-review.md": "8f588d0be9b18028bf242f2c655a247607633b5ae08d17faa3e944c702a85c5b",
+    "label-noise/source-snapshot/results.json": "40db869ec9fa09f2e9669a2b78c0c49806433d3da9f3ef3a6d4dfd8d16807b7d",
+    "causal/README.md": "de4f02f7553661541db2c1fea9a9d1ecb002f632ea4f9c9b8b62664b8a3c8a03",
+    "causal/check.py": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645",
+    "causal/results.json": "900eb08f631a522ce04ca257f706f7eb8394f68991eb7d286f3e9ad413d8e626",
+    "causal/mathematical-review.md": "f7c95d10b3dbef1aa63057df097445b222a14f68545cc36db1cd7f243961d2f1",
+    "causal/physics-review.md": "9df2c1af645bb7021d8e6656c2a2cad8fe4bcfadcf27e6161f8d37a404073b32",
+    "causal/source-snapshot/results.json": "6e2e1c011cbb625f7a4c01ee2f7e1ad9087f58455afdb0e8f8bb3203e50d7031",
+    "../../v030/clock/README.md": "d0d0535ef3a8364e08c72c58bd1e7967e64035558c49c79102697b870eed56e3"
+  },
+  "provenance": "passed",
+  "local_links_checked": 23,
+  "status": "passed",
+  "elapsed_seconds": 0.149928,
+  "finished_utc": "2026-11-06T14:07:09.497405+00:00"
+}

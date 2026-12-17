@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational scalar inequalities",
+  "early_spacelike_gap": "9/20",
+  "late_timelike_gap": "19/20",
+  "proper_time_squared_interval": [
+    "5681/2000",
+    "6321/2000"
+  ],
+  "advanced_kernel_lower_bound": "1679/16000",
+  "neumann_ratio": "1/100000000",
+  "response_lower_per_probe_integral": "167899990321/1599999984000",
+  "pairing_lower_per_smearing_integrals": "3357831906429679/63999999360000000",
+  "pairing_upper_bound": "4/99999999",
+  "tail_checks": [
+    {
+      "p": "1/10",
+      "same_nonscalar_algebra": true,
+      "paired_input_TV": "1/20"
+    },
+    {
+      "p": "1/1000",
+      "same_nonscalar_algebra": true,
+      "paired_input_TV": "1/2000"
+    },
+    {
+      "p": "1/1000000000",
+      "same_nonscalar_algebra": true,
+      "paired_input_TV": "1/2000000000"
+    }
+  ],
+  "source_sha256": {
+    "README.md": "75aed345a827b4cd5cc24823d84a9fcfc3a9103f766e80d3deb65f65805dc397",
+    "check.py": "3f9b41a2d1e1b2ab544a1e3217473b1d934c29eb1515b6efecf8fb3a96c46645"
+  },
+  "scope": "Checks scalar bounds and a matrix counterexample only; not a machine proof of QFT, Green kernels, Weyl operators, clock support or implementation."
+}
