@@ -1,6 +1,6 @@
 # Open Questions
 
-This document accompanies version 0.3.1 (6 November 2026). Its purpose is to
+This document accompanies version 0.3.2 (11 November 2026). Its purpose is to
 identify what remains unresolved.
 
 The first selection-rule issue is isolated as a finite-dimensional
@@ -8,8 +8,10 @@ construction-or-no-go question in the
 [main mathematical problem](./main-mathematical-problem.md). The tested
 interaction-projection selector now has a preliminary negative answer in
 [the general no-go analysis](./general-no-go-analysis.md). Independent checking
-of that argument, especially its purity-based quotient-separation lemma, is the
-immediate question; a confirmed result would obstruct the stated
+of that historical argument remains useful. The more decisive current question
+is whether the block-rotation proof in Section 3 of [the manuscript](../PAPER.md)
+forces the Hamiltonian to be scalar on each block of its local projection at
+*every* unrestricted local minimum. A confirmed result would obstruct the stated
 entanglement-contrast target on the same unrestricted domain.
 
 The subsequent restricted EC/CAR calculation has now been tested at two,
@@ -108,6 +110,24 @@ are available, which finite-resource statistical access criterion should
 replace exact algebra exclusion? Can the late signal be bounded usefully
 with explicit preparation, energy, readout and sample costs? Neither example
 derives a full regional algebra, autonomous selector or cosmological transition.
+
+The v0.3.2 [one-way capture branch](../research/v032/README.md) gives a
+conditional complete-record distinction, not a selected change of access.
+The tested uncensored clock tails and common-mode finite-reservoir proposal
+do not protect the first interface. A strictly one-way network does, under
+its stated causal-dilation and local-port assumptions. Can those conditions
+be derived from a physically justified model that includes capture latency,
+storage, terminal inspection and reservoirs? Which reverse channels or
+finite-band corrections preserve a useful operational bound, and which
+destroy exact scalar access? Can an observer's access to the two ports be
+derived without supplying the desired sequence? The analytic margin at
+`T=8` does not generate that read time or close preparation and energy costs.
+
+For the next physical test, fix one observer, its operations and retained
+records before selecting any event or calculating entropy. Can the complete
+measurement set change for a reason other than choosing a different port?
+Distinguish exact exclusion from a predeclared error threshold, and compare
+against simple acquisition of a record of the conserved observable.
 
 ## Main failure points
 

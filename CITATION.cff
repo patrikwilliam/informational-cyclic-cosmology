@@ -6,27 +6,25 @@ authors:
     given-names: "Patrik William"
     orcid: "https://orcid.org/0009-0008-1618-6619"
 doi: "10.5281/zenodo.21115416"
-version: "0.3.1"
-date-released: "2026-11-06"
+version: "0.3.2"
+date-released: "2026-11-11"
 license: "CC-BY-4.0"
 url: "https://github.com/patrikwilliam/informational-cyclic-cosmology"
 abstract: >-
   A speculative hypothesis treating the universe as a globally conserved
   informational structure, where cosmological cycles correspond to changes in
-  local information readability rather than temporal restarts. Version 0.3.1
-  adds a conditional one-carrier writer-reader model with a finite-time
-  labelled-instrument bound, record disturbance and ensemble-mean energy
-  accounting. Selected finite and scalar implications are separately
-  formalized, not the unbounded propagation argument or physical realization.
-  Calibrated couplings, prepared resources and terminal pointer access remain
-  inputs. This one-write construction does not inherit the preceding
-  two-write archive's statistical margins. A separate access branch shows
-  timing-label instability of a conditional algebra distinction and scalar
-  early versus nonscalar late field-readout algebras under supplied hard
-  timing-support bounds. Those analytic results have no Lean coverage;
-  they do not establish full regional access or an autonomous timing source.
-  Earlier results and core postulates are retained. No physical algebra
-  selector, cosmological entropy functional, transition dynamics, or prediction
+  local information readability rather than temporal restarts. Version 0.3.2
+  adds scoped clock-tail and reservoir-feedback obstructions, followed by
+  conditional one-way capture with complete retained records. Under an
+  established cascaded-network law, the first target-record algebra is scalar
+  and the second nonscalar. An analytic finite-time margin survives flagged
+  erasure without discarding unsuccessful runs. Directionality, preparations,
+  output interfaces and inspection time remain supplied inputs; microscopic
+  capture and full energy accounting are unresolved. Scoped Lean proofs check
+  finite generator closure and conditional statistical margins; capture-tail
+  and physical premises remain analytic. Numerical diagnostics are separate.
+  Earlier results and core postulates are retained. No physical ICC algebra
+  selector, cosmological entropy functional, transition dynamics or prediction
   is derived. Reviews and diagnostic checks are internal and AI-assisted.
 preferred-citation:
   type: unpublished
@@ -38,7 +36,7 @@ preferred-citation:
       given-names: "Patrik William"
       orcid: "https://orcid.org/0009-0008-1618-6619"
   doi: "10.5281/zenodo.21115416"
-  version: "0.3.1"
+  version: "0.3.2"
   year: 2026
   status: preprint
   url: "https://doi.org/10.5281/zenodo.21115416"

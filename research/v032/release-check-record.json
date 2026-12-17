@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-11-11T13:51:57.892720+00:00",
+  "timeout_seconds": 120.0,
+  "python_executable_name": "python3",
+  "python_version": "3.12.14",
+  "platform": "macOS-26.7.2-arm64-arm-64bit",
+  "assertions_enabled": true,
+  "numerical_thread_limit": 1,
+  "output_directory": "verification-output/run-zqo1f0sa",
+  "comparison": {
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "ignored_fields": []
+  },
+  "working_note_files_read": false,
+  "lean_executed": false,
+  "new_human_review": false,
+  "clock_tail_diagnostic_executed": false,
+  "scope": "Two packaged diagnostics only. Exact scalar arithmetic supports written model arguments; NumPy checks are not an operator proof, microscopic physics, a physical reader, or paper/PDF/release certification.",
+  "suites": {
+    "semicausal": {
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "semicausal/check.py"
+      ],
+      "command_interpreter": "same interpreter as this runner",
+      "cwd": "research/v032",
+      "script_sha256": "5937b9352a79af9317f634d2267e09bc596cc4f4736862c564a762e871b51086",
+      "baseline": "semicausal/results.json",
+      "baseline_sha256": "56129fac03d12f5a8b43855da32f9fd60d4775b654953dd73ef71e097bda7920",
+      "exit_code": 0,
+      "output": "verification-output/run-zqo1f0sa/semicausal.json",
+      "output_sha256": "56129fac03d12f5a8b43855da32f9fd60d4775b654953dd73ef71e097bda7920",
+      "result_bytes_changed": false,
+      "differences": {
+        "float_fields_changed": 0,
+        "max_absolute_difference": 0.0,
+        "example_paths": []
+      },
+      "baseline_comparison": "passed",
+      "elapsed_seconds": 0.264667
+    },
+    "event-ordered": {
+      "status": "passed",
+      "command": [
+        "python3",
+        "-B",
+        "event-ordered/check.py"
+      ],
+      "command_interpreter": "same interpreter as this runner",
+      "cwd": "research/v032",
+      "script_sha256": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+      "baseline": "event-ordered/results.json",
+      "baseline_sha256": "93a08cc052166045b4827f79545ae1d80f941fda8e09584c1469d36409c28bd5",
+      "exit_code": 0,
+      "output": "verification-output/run-zqo1f0sa/event-ordered.json",
+      "output_sha256": "93a08cc052166045b4827f79545ae1d80f941fda8e09584c1469d36409c28bd5",
+      "result_bytes_changed": false,
+      "differences": {
+        "float_fields_changed": 0,
+        "max_absolute_difference": 0.0,
+        "example_paths": []
+      },
+      "baseline_comparison": "passed",
+      "elapsed_seconds": 0.111079
+    }
+  },
+  "numpy_version": "2.3.5",
+  "source_sha256": {
+    "README.md": "16b5c743509e6fd989914ba3353f5c44330dfdf7d9052fe14c4370508a393d95",
+    "clock-tail/README.md": "cd86571f11a9bca828029fdded7613a24347447e2bae5134c8a878603d985bf1",
+    "event-ordered/README.md": "3db61cccbac69fad55e748ae3c01d352de66233139740101d92b45c216a9cfff",
+    "event-ordered/check.py": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+    "event-ordered/derivation.md": "3cb4364a2b5260f337991ee2cd0d834a926a0eaa0f59d9eff45698882d28f463",
+    "event-ordered/mathematical-review.md": "990f9cd7fea0425d98cb17335bb73b9872380031d9eecf8efd03fb7155ca5d2d",
+    "event-ordered/physics-review.md": "fea167754281c2ced7415b6632a83cc0196b905103b49ea13c772975bb8c3fcd",
+    "event-ordered/results.json": "93a08cc052166045b4827f79545ae1d80f941fda8e09584c1469d36409c28bd5",
+    "run_checks.py": "4d915d061796ef4684d33b29c4d97690430a67803a6ee64cb61f99c9fd5e3e98",
+    "semicausal/README.md": "033b63197b5f86d1469dd2e0a18ad99c0dabf38a64bdf34f2dfc0922e9e417fd",
+    "semicausal/check.py": "5937b9352a79af9317f634d2267e09bc596cc4f4736862c564a762e871b51086",
+    "semicausal/derivation.md": "f98e84efe2ecc7b694cfd5d2c6da17235c501be2e1740931700ddda24bcbc172",
+    "semicausal/mathematical-review.md": "0f9236ed7e560d4067556e35e2b9017451c8e9fcfda4a0e8058655bb4eab9af6",
+    "semicausal/physics-review.md": "7380b0629d470d2c7dfefb65e4c1d47bf166cdd7adfc3caa28b1c32d6c7e2b0f",
+    "semicausal/results.json": "56129fac03d12f5a8b43855da32f9fd60d4775b654953dd73ef71e097bda7920",
+    "source-provenance.json": "ff8665877072fa9decfd805d4980f0167d48fdf94fb93a0ca301500cf644407d",
+    "test_run_checks.py": "6123c1f0bf8125dae42b6a29a2f23addf778d99a5ebe4eb22079ec097d2bbe4a"
+  },
+  "status": "passed",
+  "elapsed_seconds": 0.423127,
+  "finished_utc": "2026-11-11T13:51:58.315708+00:00",
+  "saved_record": "release-check-record.json"
+}

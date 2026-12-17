@@ -344,7 +344,7 @@ Sources inspected on 10 October 2026:
   its application to half-sided modular inclusions*, Rev. Math. Phys. 17,
   491-543 (2005): [arXiv:math/0412061](https://arxiv.org/abs/math/0412061).
   Checked abstract and the explicit inclusion hypotheses reproduced in
-  [Tanimoto's author-hosted notes, section 2.3](https://www.mat.uniroma2.it/~tanimoto/smc18.pdf).
+  [Morinelli and Tanimoto's author-hosted paper, section 2.3](https://yoh-tanimoto.github.io/smc18.pdf).
   A pre-existing inclusion/common vector or weight is essential to this route;
   its full theorem was not re-proved here.
 - **[S6]** Albrecht and Iglesias, *The clock ambiguity and the emergence of

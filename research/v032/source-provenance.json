@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "package": "v0.3.2 semicausal, event-ordered and clock-tail research supplements",
+  "prepared_date": "2026-11-11",
+  "historical_source_date": "2026-11-10",
+  "scope": "Source relocation and bounded diagnostics only. No new research, human review, Lean, microscopic apparatus or release certification.",
+  "path_base": "Repository root; all paths are relative.",
+  "destination_directory": "research/v032",
+  "runtime_dependency_policy": "Python standard library and NumPy only. Original working-note paths below are provenance strings and are never read by the packaged diagnostics.",
+  "files": [
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/README.md",
+      "destination": "research/v032/semicausal/README.md",
+      "source_sha256": "3c81ab66649970ac4e1b78333b9cfbeae33d609c1741bde8f6f5e1f34bc262b3",
+      "destination_sha256": "033b63197b5f86d1469dd2e0a18ad99c0dabf38a64bdf34f2dfc0922e9e417fd",
+      "treatment": "Historical README with packaging notice, reproduction path repair and explicitly dated 11 November release clarifications."
+    },
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/check.py",
+      "destination": "research/v032/semicausal/check.py",
+      "source_sha256": "5937b9352a79af9317f634d2267e09bc596cc4f4736862c564a762e871b51086",
+      "destination_sha256": "5937b9352a79af9317f634d2267e09bc596cc4f4736862c564a762e871b51086",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/derivation.md",
+      "destination": "research/v032/semicausal/derivation.md",
+      "source_sha256": "9045e602b66a219bac4d8e742001fd46ccf56c91dcd29043b5948cb70e01d1fb",
+      "destination_sha256": "f98e84efe2ecc7b694cfd5d2c6da17235c501be2e1740931700ddda24bcbc172",
+      "treatment": "Original derivation with explicitly dated 11 November release clarifications; exact prose changes recorded below. No code or historical reviews changed."
+    },
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/mathematical-review.md",
+      "destination": "research/v032/semicausal/mathematical-review.md",
+      "source_sha256": "0f9236ed7e560d4067556e35e2b9017451c8e9fcfda4a0e8058655bb4eab9af6",
+      "destination_sha256": "0f9236ed7e560d4067556e35e2b9017451c8e9fcfda4a0e8058655bb4eab9af6",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/physics-review.md",
+      "destination": "research/v032/semicausal/physics-review.md",
+      "source_sha256": "7380b0629d470d2c7dfefb65e4c1d47bf166cdd7adfc3caa28b1c32d6c7e2b0f",
+      "destination_sha256": "7380b0629d470d2c7dfefb65e4c1d47bf166cdd7adfc3caa28b1c32d6c7e2b0f",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/semicausal-capture-2026-11-10/results.json",
+      "destination": "research/v032/semicausal/results.json",
+      "source_sha256": "56129fac03d12f5a8b43855da32f9fd60d4775b654953dd73ef71e097bda7920",
+      "destination_sha256": "56129fac03d12f5a8b43855da32f9fd60d4775b654953dd73ef71e097bda7920",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/README.md",
+      "destination": "research/v032/event-ordered/README.md",
+      "source_sha256": "2e3b0da52d5dedade92fd017d0a83560511f1a385677b4ce8482224a2f23a1e6",
+      "destination_sha256": "3db61cccbac69fad55e748ae3c01d352de66233139740101d92b45c216a9cfff",
+      "treatment": "Historical text retained with a packaging notice and the documented path correction."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/check.py",
+      "destination": "research/v032/event-ordered/check.py",
+      "source_sha256": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+      "destination_sha256": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/derivation.md",
+      "destination": "research/v032/event-ordered/derivation.md",
+      "source_sha256": "3cb4364a2b5260f337991ee2cd0d834a926a0eaa0f59d9eff45698882d28f463",
+      "destination_sha256": "3cb4364a2b5260f337991ee2cd0d834a926a0eaa0f59d9eff45698882d28f463",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/mathematical-review.md",
+      "destination": "research/v032/event-ordered/mathematical-review.md",
+      "source_sha256": "990f9cd7fea0425d98cb17335bb73b9872380031d9eecf8efd03fb7155ca5d2d",
+      "destination_sha256": "990f9cd7fea0425d98cb17335bb73b9872380031d9eecf8efd03fb7155ca5d2d",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/physics-review.md",
+      "destination": "research/v032/event-ordered/physics-review.md",
+      "source_sha256": "fea167754281c2ced7415b6632a83cc0196b905103b49ea13c772975bb8c3fcd",
+      "destination_sha256": "fea167754281c2ced7415b6632a83cc0196b905103b49ea13c772975bb8c3fcd",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/event-ordered-access-2026-11-10/results.json",
+      "destination": "research/v032/event-ordered/results.json",
+      "source_sha256": "93a08cc052166045b4827f79545ae1d80f941fda8e09584c1469d36409c28bd5",
+      "destination_sha256": "93a08cc052166045b4827f79545ae1d80f941fda8e09584c1469d36409c28bd5",
+      "treatment": "Byte-identical historical source copy; not a new review or fresh result."
+    },
+    {
+      "source": "working-notes/physical-trigger-gate-2026-11-10/README.md",
+      "destination": "research/v032/clock-tail/README.md",
+      "source_sha256": "fa89ddd1f623169844eeb351f16ea18a3fb27801b73f31f5dfcd4f68cc6d29ca",
+      "destination_sha256": "cd86571f11a9bca828029fdded7613a24347447e2bae5134c8a878603d985bf1",
+      "treatment": "Historical text retained with a packaging notice and the documented path correction."
+    }
+  ],
+  "published_dependencies": [],
+  "published_references": [
+    {
+      "path": "research/v031/access/causal/README.md",
+      "sha256": "de4f02f7553661541db2c1fea9a9d1ecb002f632ea4f9c9b8b62664b8a3c8a03",
+      "purpose": "Existing published model linked from the clock-tail note; documentation only, not a runtime dependency."
+    }
+  ],
+  "packaging_changes": [
+    {
+      "file": "research/v032/semicausal/README.md",
+      "notice": "Added packaging notice and dated Release Clarifications section; clarified preparation/protocol, vacuum input, zero delay, H_A=0 and the single-branch closure diagnostic; historical reviews unchanged.",
+      "text_replacements": [
+        {
+          "from": "python3 -B working-notes/semicausal-capture-2026-11-10/check.py",
+          "to": "python3 -B research/v032/semicausal/check.py",
+          "kind": "Reproduction command now uses the packaged source."
+        }
+      ]
+    },
+    {
+      "file": "research/v032/event-ordered/README.md",
+      "notice": "Added blockquote after the title: identifies historical context and links to ../README.md; no findings or historical review claims rewritten.",
+      "text_replacements": [
+        {
+          "from": "python3 -B working-notes/event-ordered-access-2026-11-10/check.py",
+          "to": "python3 -B research/v032/event-ordered/check.py",
+          "kind": "Reproduction command now uses the packaged source."
+        }
+      ]
+    },
+    {
+      "file": "research/v032/clock-tail/README.md",
+      "notice": "Added blockquote after the title: identifies historical context and links to ../README.md; no findings or historical review claims rewritten.",
+      "text_replacements": [
+        {
+          "from": "../../research/v031/access/causal/README.md",
+          "to": "../../v031/access/causal/README.md",
+          "kind": "Existing Markdown link destination repaired for the new depth."
+        }
+      ]
+    }
+  ],
+  "historical_results_policy": "Both results.json files are unchanged historical baselines. Fresh results and byte hashes are retained separately under verification-output and in release-check-record.json.",
+  "review_provenance": "Original bounded AI-assisted source reviews retained byte-for-byte, including execution limitations. They are not new reviews of this package and not human peer review. Literature was not rechecked during packaging.",
+  "new_files": [
+    "research/v032/README.md",
+    "research/v032/run_checks.py",
+    "research/v032/test_run_checks.py",
+    "research/v032/source-provenance.json"
+  ],
+  "retained_run_record": "research/v032/release-check-record.json",
+  "release_clarifications": {
+    "date": "2026-11-11",
+    "origin": "Clarifications requested from the release physics review during packaging; not attributed to the historical reviews.",
+    "files": [
+      "research/v032/semicausal/README.md",
+      "research/v032/semicausal/derivation.md"
+    ],
+    "changes": [
+      "Upstream records compare the same initial rho_A and same upstream protocol; reference-correlated records require the same joint rho_AR, not only its marginal.",
+      "Capture probabilities and certificate assume vacuum Markov input, zero propagation delay, H_A=0 in the rotating frame and the undriven receiver. One-way protection alone does not transfer the numbers to finite delay.",
+      "closure_check hardcodes Delta=1.5, q=+1, including the downstream-drive control. The analytic identity gives all-q closure; capture calculations separately evaluate both detunings."
+    ]
+  },
+  "exact_text_changes": [
+    {
+      "destination": "research/v032/semicausal/README.md",
+      "format": "Unified diff with relative paths and no filesystem timestamps",
+      "diff": "--- working-notes/semicausal-capture-2026-11-10/README.md\n+++ research/v032/semicausal/README.md\n@@ -1,5 +1,32 @@\n # Conditional Semicausal Capture and Storage\n \n+> v0.3.2 packaging note: the dated text and AI reviews below retain their\n+> historical scope, including statements about the then-unchanged release.\n+> This notice, the reproduction path and the explicitly dated release\n+> clarifications below are packaging changes; the historical reviews are unchanged.\n+> Code and retained results are byte-identical to the source; fresh diagnostic\n+> records and provenance are described in the [supplement index](../README.md).\n+\n+## Release Clarifications: 11 November 2026\n+\n+These clarifications follow the release physics review and are not attributed\n+retroactively to the historical AI reviews.\n+\n+- Upstream record independence compares the same initial reduced state rho_A\n+  and the same upstream protocol. Independence including correlations with an\n+  untouched upstream reference R requires the same initial joint state rho_AR,\n+  not merely the same rho_A.\n+- The specific capture probabilities and T=8 certificate assume vacuum Markov\n+  input, zero propagation delay and H_A=0 in the rotating frame, with the\n+  undriven receiver used in the archive calculation. One-way protection alone\n+  does not transfer these numerical values or the certificate to finite delay.\n+- The matrix-unit closure diagnostic hardcodes Delta=1.5, the q=+1 branch,\n+  including its downstream-drive control. It does not test both q branches.\n+  All-q closure follows from the analytic identity; the separate capture\n+  calculation evaluates both detunings 0.5 and 1.5.\n+\n+## Historical Note\n+\n 10 November 2026. Working notes only; v0.3.1 is unchanged. This is a bounded\n application of established cascaded quantum-network machinery, not a novel\n no-signalling theorem, a microscopic apparatus, or an ICC selector.\n@@ -63,13 +90,16 @@\n \\]\n \n The numerical check tests all 81 upstream matrix units on the 54-dimensional\n-apparatus, including local erasures. The residual was zero at reported machine\n+apparatus at the hardcoded detuning Delta=1.5 (q=+1), including local erasures;\n+the all-q statement comes from the analytic identity, not this matrix test.\n+The residual was zero at reported machine\n precision, also after adding a downstream drive. Breaking the prescribed\n cascade relation by 0.1 percent produced a nonzero residual; this is a structural\n diagnostic, not a hardware error estimate.\n \n-For r=gamma=kappa=eta=1, target detunings 0.5 and 1.5, and register erasure rates\n-mu1=mu2=0.02, the finite-time complete archive gives:\n+For vacuum Markov input, zero propagation delay, H_A=0 in the rotating frame,\n+the undriven receiver, r=gamma=kappa=eta=1, target detunings 0.5 and 1.5, and\n+register erasure rates mu1=mu2=0.02, the finite-time complete archive gives:\n \n | Analysis time | First-register TV | Second-register TV |\n | --- | --- | --- |\n@@ -122,7 +152,7 @@\n - [Checks](check.py) and [retained results](results.json)\n \n ```sh\n-python3 -B working-notes/semicausal-capture-2026-11-10/check.py\n+python3 -B research/v032/semicausal/check.py\n ```\n \n Requires NumPy. No new dependency was installed; analytic amplitudes and Gaussian\n"
+    },
+    {
+      "destination": "research/v032/semicausal/derivation.md",
+      "format": "Unified diff with relative paths and no filesystem timestamps",
+      "diff": "--- working-notes/semicausal-capture-2026-11-10/derivation.md\n+++ research/v032/semicausal/derivation.md\n@@ -1,5 +1,12 @@\n # Derivation and Resource Boundary\n \n+> Release clarifications, 11 November 2026: this packaged copy makes explicit\n+> the fixed joint preparation needed for reference-correlated claims, the\n+> vacuum/zero-delay/rotating-frame assumptions of the capture calculation,\n+> and the single-branch scope of the matrix diagnostic. These clarifications\n+> follow the release physics review; the historical AI reviews are unchanged\n+> and are not presented as having assessed these edits. No code was changed.\n+\n ## 1. Conserved Total Charge: A Restricted Dead End\n \n Suppose the full dilation obeys H_q=H_0+q chi C with [H_0,C]=0, and its initial\n@@ -20,7 +27,7 @@\n \n Let A be the whole upstream source and its local register and B the downstream\n target, receiver and local register. Write a=A_op tensor I and b=I tensor B_op.\n-Use\n+Use the zero-propagation-delay cascaded Markov generator\n \n \\[\n H_{\\rm cas}=\\frac{b^\\dagger a-a^\\dagger b}{2i},\\qquad\n@@ -52,9 +59,18 @@\n For any upstream CP instrument K_x,\n Tr_B[(K_x tensor id)(rho)]=K_x[Tr_B rho]. Composing this with the reduced\n semigroup proves the independence of arbitrary finite chains of local upstream\n-records, including their correlations with an upstream reference. Downstream\n-interventions must be trace preserving when their outcomes are summed. A\n-conditioned B outcome is not covered.\n+records when the initial reduced state rho_A and upstream protocol are the\n+same in the compared experiments. For records including correlations with an\n+untouched upstream reference R, the initial joint state rho_AR and upstream\n+protocol must be the same; fixing rho_A alone does not fix those correlations.\n+Downstream interventions must be trace preserving when their outcomes are\n+summed. A conditioned B outcome is not covered.\n+\n+Diagnostic clarification (11 November 2026): `closure_check` tests all upstream\n+matrix units at hardcoded Delta=1.5, hence q=+1, also for its downstream-drive\n+control. It does not repeat that basis test for q=-1. The analytic identity\n+above is the all-q statement; the separate capture calculation evaluates both\n+detunings.\n \n For complete optical outputs, also specify a causal dilation: fresh fields\n encounter A before B and never return; all other reservoirs are local. The\n@@ -65,7 +81,12 @@\n ## 3. Capture and Memory in the Effective Model\n \n The source states u,a,g start in u. The receiver starts in ground state 0.\n-Both registers start blank. Set\n+Both registers start blank. For the specific capture probabilities and T=8\n+certificate below, assume vacuum Markov input, zero propagation delay, H_A=0\n+in the rotating frame and an undriven receiver. These assumptions are made\n+explicit by the 11 November 2026 release clarification. Causal one-way\n+protection alone does not transfer the displayed probabilities or certificate\n+to a finite-delay model. Set\n \n \\[\n A_{\\rm op}=\\sqrt\\gamma |g\\rangle\\langle a|,\\qquad\n"
+    },
+    {
+      "destination": "research/v032/event-ordered/README.md",
+      "format": "Unified diff with relative paths and no filesystem timestamps",
+      "diff": "--- working-notes/event-ordered-access-2026-11-10/README.md\n+++ research/v032/event-ordered/README.md\n@@ -1,5 +1,11 @@\n # Event-Ordered Access: Common-Mode Cascade Gate\n \n+> v0.3.2 packaging note: the dated text and AI reviews below retain their\n+> historical scope, including statements about the then-unchanged release.\n+> Only this notice and the reproduction path were added or adjusted here.\n+> Code and retained results are byte-identical to the source; fresh diagnostic\n+> records and provenance are described in the [supplement index](../README.md).\n+\n 10 November 2026. Working research only; v0.3.1 is unchanged. This is a new\n finite analogue, not an implementation of Appendix G's scalar field experiment.\n No novelty, independent human review, physical reader, or ICC-selector claim.\n@@ -126,7 +132,7 @@\n Run from the repository root with Python and NumPy:\n \n ```sh\n-python3 -B working-notes/event-ordered-access-2026-11-10/check.py\n+python3 -B research/v032/event-ordered/check.py\n ```\n \n The script prints a report and writes nothing unless `--output PATH` is supplied.\n"
+    },
+    {
+      "destination": "research/v032/clock-tail/README.md",
+      "format": "Unified diff with relative paths and no filesystem timestamps",
+      "diff": "--- working-notes/physical-trigger-gate-2026-11-10/README.md\n+++ research/v032/clock-tail/README.md\n@@ -1,5 +1,11 @@\n # Quick Physical-Trigger Gate: A Noncancelling Clock-Tail Witness\n \n+> v0.3.2 packaging note: this preceding obstruction is retained as historical\n+> context. Only this notice and the local model link were adjusted; the dated\n+> review/execution statements below are not new checks or release claims.\n+> There is no new clock-tail program. See the [supplement index](../README.md)\n+> for the two diagnostics actually rerun and their provenance.\n+\n 10 November 2026. Working note, not a release amendment. AI-assisted analytical\n screen with a separate mathematical readback; not human peer review, a Lean\n proof, an apparatus construction, or a new universal no-go theorem.\n@@ -19,7 +25,7 @@\n \n ## Candidate Screened, Not Built\n \n-Keep the [existing local two-field model](../../research/v031/access/causal/README.md),\n+Keep the [existing local two-field model](../../v031/access/causal/README.md),\n fixed product preparation, centered probe vacuum, coherent target witness and\n all four probe effects. Consider a receiver-side ladder initially in level N,\n with fixed effective jump operators and clock Hamiltonian\n"
+    }
+  ]
+}

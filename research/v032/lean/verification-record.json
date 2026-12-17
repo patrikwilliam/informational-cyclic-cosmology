@@ -1,0 +1,2000 @@
+{
+  "analytic_reference_sha256": {
+    "research/v032/event-ordered/README.md": "3db61cccbac69fad55e748ae3c01d352de66233139740101d92b45c216a9cfff",
+    "research/v032/event-ordered/check.py": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+    "research/v032/event-ordered/derivation.md": "3cb4364a2b5260f337991ee2cd0d834a926a0eaa0f59d9eff45698882d28f463",
+    "research/v032/event-ordered/mathematical-review.md": "990f9cd7fea0425d98cb17335bb73b9872380031d9eecf8efd03fb7155ca5d2d",
+    "research/v032/semicausal/README.md": "033b63197b5f86d1469dd2e0a18ad99c0dabf38a64bdf34f2dfc0922e9e417fd",
+    "research/v032/semicausal/check.py": "5937b9352a79af9317f634d2267e09bc596cc4f4736862c564a762e871b51086",
+    "research/v032/semicausal/derivation.md": "f98e84efe2ecc7b694cfd5d2c6da17235c501be2e1740931700ddda24bcbc172",
+    "research/v032/semicausal/mathematical-review.md": "0f9236ed7e560d4067556e35e2b9017451c8e9fcfda4a0e8058655bb4eab9af6"
+  },
+  "axioms": {
+    "IccCaptureBounds.binaryLaw_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.capture_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.constant_first_half_tv_le_max_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.constant_first_max_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.erased_binaryLaw_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.exp_four_partial_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.exp_neg_four_lt_one_fiftieth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.fifty_lt_exp_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.full_tv_error_bound_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.no_margin_without_survival": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.normalized_constant_first_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.normalized_retained_binary_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.retained_binary_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.retained_binary_margin_at_eight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.survival_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.survival_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.tv_binaryLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.tv_erased_binaryLaw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCaptureBounds.zero_survival_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.cascade_cancellation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.cascade_ham": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.cascade_numerator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.diss_commuting_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.dissipator_standard_form": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.down_diss_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.down_ham_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.down_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.ham_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.local_cascade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.removed_cascade_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.reversed_cascade_entry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_diss": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_down_commute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_ham": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_smul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_star": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.up_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccCascadeMatrix.upstream_generator_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.archive_witness_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.deficiency_le_worst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.deficiency_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.erase_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.error_le_worst": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.error_range_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.kernel_exists": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.post_isProb": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_post_contract": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_symm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.tv_triangle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_erase": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_le_deficiency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_le_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.witness_stability_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_range_bdd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "IccStatistical.worst_stability": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "copied_modules": {
+    "IccStatistical": {
+      "byte_identical": true,
+      "copied_from": "research/v030/lean/IccStatistical.lean",
+      "copy_sha256": "085bcf0ecc6c961f5e6a882378796b2f0df68123b9142f929a7d1cb5ad0b42d2",
+      "original_sha256": "085bcf0ecc6c961f5e6a882378796b2f0df68123b9142f929a7d1cb5ad0b42d2"
+    }
+  },
+  "deadline_utc": "2026-11-11T14:04:07.053080+00:00",
+  "dependencies": {
+    "Cli": {
+      "cached_library_present": false,
+      "revision": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+      "tracked_file_count": 12,
+      "tracked_source_sha256": "d348da7b7c40a39fec974b946279a2fff4dc86ae5b7ab76d5b5aecc1882c43fb"
+    },
+    "LeanSearchClient": {
+      "cached_library_present": true,
+      "revision": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+      "tracked_file_count": 16,
+      "tracked_source_sha256": "0a7932acb5bb10e0522f7eeeeeaaa75c198032bf1c0c868d366fdb56c84511a7"
+    },
+    "Qq": {
+      "cached_library_present": true,
+      "revision": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+      "tracked_file_count": 36,
+      "tracked_source_sha256": "aa9b3e41efe152d5972a001297dba09f3ea547964c56d0b14e37e824f37ebc36"
+    },
+    "aesop": {
+      "cached_library_present": true,
+      "revision": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+      "tracked_file_count": 251,
+      "tracked_source_sha256": "456806a61068c3a708bb27c5e0145e09d514d0ef8ab113e5fc870a537ad6abb7"
+    },
+    "batteries": {
+      "cached_library_present": true,
+      "revision": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+      "tracked_file_count": 258,
+      "tracked_source_sha256": "566b96fb3e9bb519a300b7391208a0da22d497f04f2e88a8f36697ee1c07e6cc"
+    },
+    "importGraph": {
+      "cached_library_present": true,
+      "revision": "d768126816be17600904726ca7976b185786e6b9",
+      "tracked_file_count": 35,
+      "tracked_source_sha256": "eba0af53e093b5489a564f528f096fc06dd545988b7bcbeee376610b42c2d252"
+    },
+    "mathlib": {
+      "cached_library_present": true,
+      "revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+      "tracked_file_count": 7575,
+      "tracked_source_sha256": "e97d2ab8a1012f19c54f55d5df2db3673c3c07081ba14c448b092f50c0a70bca"
+    },
+    "plausible": {
+      "cached_library_present": true,
+      "revision": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+      "tracked_file_count": 19,
+      "tracked_source_sha256": "3d6931f9b4f10653c4553318d6a0ad1f354ef3c254102d4ed9c9c527b4be2fd5"
+    },
+    "proofwidgets": {
+      "cached_library_present": true,
+      "revision": "556caed0eadb7901e068131d1be208dd907d07a2",
+      "tracked_file_count": 74,
+      "tracked_source_sha256": "c55353ab0cafcbaafce72bb56326c8c29f2026afe0fda5027b5473b33442a42a"
+    }
+  },
+  "dependency_trust": "Pinned clean source checkouts and pre-existing compiled libraries; dependencies not rebuilt",
+  "development_started_utc": "2026-11-11T13:41:32+00:00",
+  "development_through_recheck_seconds": 1087.42,
+  "elapsed_seconds": 32.367,
+  "false_controls_rejected": 2,
+  "finished_utc": "2026-11-11T13:59:39.420500+00:00",
+  "global_cap_seconds": 7200,
+  "lean_executable_sha256": "9544be237d91099efe1db8cb97d0c359fa13aa94f565e9972bfb8b63abbcb437",
+  "lean_version": "Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "module_inventory": {
+    "IccCaptureBounds": {
+      "origin": "v0.3.2 source",
+      "theorems": [
+        "IccCaptureBounds.exp_four_partial_sum",
+        "IccCaptureBounds.fifty_lt_exp_four",
+        "IccCaptureBounds.exp_neg_four_lt_one_fiftieth",
+        "IccCaptureBounds.survival_lower",
+        "IccCaptureBounds.survival_bounds",
+        "IccCaptureBounds.capture_gap",
+        "IccCaptureBounds.binaryLaw_isProb",
+        "IccCaptureBounds.tv_binaryLaw",
+        "IccCaptureBounds.erased_binaryLaw_isProb",
+        "IccCaptureBounds.tv_erased_binaryLaw",
+        "IccCaptureBounds.retained_binary_margin",
+        "IccCaptureBounds.retained_binary_margin_at_eight",
+        "IccCaptureBounds.normalized_retained_binary_margin",
+        "IccCaptureBounds.constant_first_half_tv_le_max_error",
+        "IccCaptureBounds.constant_first_max_error",
+        "IccCaptureBounds.normalized_constant_first_certificate",
+        "IccCaptureBounds.full_tv_error_bound_counterexample",
+        "IccCaptureBounds.zero_survival_counterexample",
+        "IccCaptureBounds.no_margin_without_survival"
+      ]
+    },
+    "IccCascadeMatrix": {
+      "origin": "v0.3.2 source",
+      "theorems": [
+        "IccCascadeMatrix.up_mul",
+        "IccCascadeMatrix.up_star",
+        "IccCascadeMatrix.down_star",
+        "IccCascadeMatrix.up_down_commute",
+        "IccCascadeMatrix.cascade_ham",
+        "IccCascadeMatrix.cascade_numerator",
+        "IccCascadeMatrix.diss_commuting_zero",
+        "IccCascadeMatrix.cascade_cancellation",
+        "IccCascadeMatrix.up_add",
+        "IccCascadeMatrix.up_sub",
+        "IccCascadeMatrix.up_smul",
+        "IccCascadeMatrix.up_diss",
+        "IccCascadeMatrix.up_ham",
+        "IccCascadeMatrix.ham_add",
+        "IccCascadeMatrix.down_ham_zero",
+        "IccCascadeMatrix.down_diss_zero",
+        "IccCascadeMatrix.local_cascade",
+        "IccCascadeMatrix.up_sum",
+        "IccCascadeMatrix.upstream_generator_closed",
+        "IccCascadeMatrix.dissipator_standard_form",
+        "IccCascadeMatrix.removed_cascade_entry",
+        "IccCascadeMatrix.reversed_cascade_entry"
+      ]
+    },
+    "IccStatistical": {
+      "origin": "byte-identical copy",
+      "theorems": [
+        "IccStatistical.tv_nonneg",
+        "IccStatistical.tv_self",
+        "IccStatistical.tv_symm",
+        "IccStatistical.tv_triangle",
+        "IccStatistical.tv_le_one",
+        "IccStatistical.post_isProb",
+        "IccStatistical.tv_post_contract",
+        "IccStatistical.witness_nonneg",
+        "IccStatistical.witness_le_error",
+        "IccStatistical.witness_stability",
+        "IccStatistical.witness_stability_uniform",
+        "IccStatistical.archive_witness_stability",
+        "IccStatistical.erase_isProb",
+        "IccStatistical.tv_erase",
+        "IccStatistical.witness_erase",
+        "IccStatistical.kernel_exists",
+        "IccStatistical.error_range_bdd",
+        "IccStatistical.error_le_worst",
+        "IccStatistical.worst_nonneg",
+        "IccStatistical.worst_range_bdd",
+        "IccStatistical.deficiency_le_worst",
+        "IccStatistical.witness_le_deficiency",
+        "IccStatistical.worst_stability",
+        "IccStatistical.deficiency_stability"
+      ]
+    }
+  },
+  "scope": "Source recheck and axiom audit of the enumerated finite conditional theorems only",
+  "source_sha256": {
+    ".gitignore": "b36eb076d961be28860d3b129685c7365026b1647dfc547e74d1ab1176195ad5",
+    "Audit.lean": "e47c8891cc6a9df83b8e1278a4ff04d2bba0c67fe63ced0436f77123f182716b",
+    "IccCaptureBounds.lean": "4a42a874a9064d84db32c4c0cea4f3d260c5a5dc02ab9a84591555a23ab4755d",
+    "IccCascadeMatrix.lean": "bf9e3be8883868f61f4e1d1c51191eea2bd0dc0fcf844a9fd305e343e74068fb",
+    "IccStatistical.lean": "085bcf0ecc6c961f5e6a882378796b2f0df68123b9142f929a7d1cb5ad0b42d2",
+    "NegativeCascade.lean": "4c33b1cec8ba87f18061425f325570c7fd6474c315fbb407470802e5df014ef1",
+    "NegativeMargin.lean": "af19ea170aa8c1090cb56c5dccfe7d338d8466c542a32f8ed07cfcd2fea54b09",
+    "README.md": "71dfbdee1ee7d948bf756a9750ce35b65b33ea9ea253a746cfb3e82a261cb9bc",
+    "lake-manifest.json": "aaa55cd189edeb5928f1b5b3df019733adf964477af7ea6b1370b7ae48392b69",
+    "lakefile.toml": "65cbe6c7fb0788049c7bc346469e250a753c20361c52cf488c88439935dbb7ef",
+    "lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "test_verify.py": "a1f1cdff7a6db637357e25eaa0c1d4b95d00abac1ed22470bd3ead3e0663d0a9",
+    "verify.py": "1d172885cb8094b0ea71c1decb9ed19397aa6c005347c81e3bae576f7c34aec2"
+  },
+  "started_utc": "2026-11-11T13:59:07.053080+00:00",
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "cc49bfc965afbc1ef5877d1d1b12648323cb6d44f015d37593c63c2cd1d731c0",
+      "name": "revision-mathlib-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.159,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-mathlib-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.111,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-mathlib-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.046,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "10846b8a4bc6342e94eeaade49912758c40fee221a1ac5b021777fa6bd2cd398",
+      "name": "files-mathlib-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.044,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "5f4ae658966fdc18933fe008f0fa3170b7c00c9cbdb3dc61ae991accf4bab97f",
+      "name": "revision-plausible-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.048,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-plausible-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-plausible-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "3554eca60922f2dad9853d3333f04aad8ac2e6985246538aec85574d26c18e8a",
+      "name": "files-plausible-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.044,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ee39bdbdf92107dc88a4ecc2220d30f32902373c6f0739c8492be44a294847a4",
+      "name": "revision-LeanSearchClient-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-LeanSearchClient-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-LeanSearchClient-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "5d068843ce0f821372ff176d33c33e19ab5f9f3f7fc9925c0788f5bea1ae3742",
+      "name": "files-LeanSearchClient-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7f1b3a7459b33f77fb08847cc0be80357aa6fcfb8e846a3ffbdbb656fd08218b",
+      "name": "revision-importGraph-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-importGraph-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-importGraph-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "67fb8093a1cdfaf8e24092bfebd4fdf4505d8e03878a3e71fee996dc2d2f91cf",
+      "name": "files-importGraph-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.044,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "a26e42b6270d4e50e6866efb9277ecf9d573be7d8f53baaac54b61c0a9e4c9b1",
+      "name": "revision-proofwidgets-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-proofwidgets-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-proofwidgets-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "3eff3427e56e74fe07f0dec0a473321655d2d0ac6abdc3163c5596408dd8abd6",
+      "name": "files-proofwidgets-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "2ca5dc9099966d8b4d75f068570c8382e9b1743eb524d29dfd9c31f1b0357e68",
+      "name": "revision-aesop-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.056,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-aesop-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-aesop-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.046,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "684227596e5f5420082643f6e30188d75dbd1696af176bee4acf423667a6c58c",
+      "name": "files-aesop-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "b5c55d876bdd5b8f9c8f5c80247fd9a311a44e6be1ca930dff8fdac32763b3ef",
+      "name": "revision-Qq-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.048,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Qq-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-Qq-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.055,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "a5d80b74fcfd3037a51d9df1e8a27c27a90cecd299db1aebfcbce386bbb9b753",
+      "name": "files-Qq-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.047,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7a7d1966b230b609b900348919460f414800232a58d0caa685a23bf7a41c2e73",
+      "name": "revision-batteries-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.07,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-batteries-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.046,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-batteries-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ef22f3669d29ae55dc2dd2e48b02f162ec28adbf84d0206f54643fd493b36630",
+      "name": "files-batteries-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.04,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "8c4dfa759e1faa2e44986cb2e0a7df5843e2e4ed9587cc8c6db5730c7a517f02",
+      "name": "revision-Cli-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Cli-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-Cli-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "343fa28c3a8acd6bf7d01a855d036262b7f4e26d853edc42aa875692d6f54424",
+      "name": "files-Cli-before",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "--version"
+      ],
+      "elapsed_seconds": 0.18,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "dff5e8d9150e29e6cd2f9e63bc2fece06649b14c4adf43d7538c4afe1ad9036a",
+      "name": "version",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "-o",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/verification-output/source-recheck-_ogeda67/IccStatistical.olean",
+        "IccStatistical.lean"
+      ],
+      "elapsed_seconds": 3.793,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccStatistical",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "-o",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/verification-output/source-recheck-_ogeda67/IccCascadeMatrix.olean",
+        "IccCascadeMatrix.lean"
+      ],
+      "elapsed_seconds": 3.469,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccCascadeMatrix",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "-o",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/verification-output/source-recheck-_ogeda67/IccCaptureBounds.olean",
+        "IccCaptureBounds.lean"
+      ],
+      "elapsed_seconds": 2.782,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "source-IccCaptureBounds",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "elapsed_seconds": 11.473,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "90b0f2de56e283bb647d00ad8b5494b31b0f2a18fea0a1ed9d829db3360fe9fc",
+      "name": "audit",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "NegativeCascade.lean"
+      ],
+      "elapsed_seconds": 2.287,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "c78c94774c45468cde42ff49a80684503366272cbaec750d33241a9ddf2aae91",
+      "name": "NegativeCascade",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/tmp/lean-feasibility-v017/elan/toolchains/leanprover--lean4---v4.24.0/bin/lean",
+        "-DwarningAsError=true",
+        "NegativeMargin.lean"
+      ],
+      "elapsed_seconds": 2.371,
+      "exit_code": 1,
+      "expected_failure": true,
+      "log_sha256": "45487e6036715b234680e4023cea247f26fdf2ae20521c0c31894e41eeedb5ac",
+      "name": "NegativeMargin",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.067,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "cc49bfc965afbc1ef5877d1d1b12648323cb6d44f015d37593c63c2cd1d731c0",
+      "name": "revision-mathlib-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.246,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-mathlib-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.11,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-mathlib-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/mathlib",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "10846b8a4bc6342e94eeaade49912758c40fee221a1ac5b021777fa6bd2cd398",
+      "name": "files-mathlib-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "5f4ae658966fdc18933fe008f0fa3170b7c00c9cbdb3dc61ae991accf4bab97f",
+      "name": "revision-plausible-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.044,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-plausible-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-plausible-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/plausible",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "3554eca60922f2dad9853d3333f04aad8ac2e6985246538aec85574d26c18e8a",
+      "name": "files-plausible-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ee39bdbdf92107dc88a4ecc2220d30f32902373c6f0739c8492be44a294847a4",
+      "name": "revision-LeanSearchClient-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-LeanSearchClient-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-LeanSearchClient-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/LeanSearchClient",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.04,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "5d068843ce0f821372ff176d33c33e19ab5f9f3f7fc9925c0788f5bea1ae3742",
+      "name": "files-LeanSearchClient-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7f1b3a7459b33f77fb08847cc0be80357aa6fcfb8e846a3ffbdbb656fd08218b",
+      "name": "revision-importGraph-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.051,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-importGraph-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-importGraph-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/importGraph",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "67fb8093a1cdfaf8e24092bfebd4fdf4505d8e03878a3e71fee996dc2d2f91cf",
+      "name": "files-importGraph-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "a26e42b6270d4e50e6866efb9277ecf9d573be7d8f53baaac54b61c0a9e4c9b1",
+      "name": "revision-proofwidgets-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.053,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-proofwidgets-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-proofwidgets-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/proofwidgets",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "3eff3427e56e74fe07f0dec0a473321655d2d0ac6abdc3163c5596408dd8abd6",
+      "name": "files-proofwidgets-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "2ca5dc9099966d8b4d75f068570c8382e9b1743eb524d29dfd9c31f1b0357e68",
+      "name": "revision-aesop-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.064,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-aesop-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-aesop-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/aesop",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.04,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "684227596e5f5420082643f6e30188d75dbd1696af176bee4acf423667a6c58c",
+      "name": "files-aesop-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "b5c55d876bdd5b8f9c8f5c80247fd9a311a44e6be1ca930dff8fdac32763b3ef",
+      "name": "revision-Qq-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Qq-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.042,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-Qq-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Qq",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.049,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "a5d80b74fcfd3037a51d9df1e8a27c27a90cecd299db1aebfcbce386bbb9b753",
+      "name": "files-Qq-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.046,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "7a7d1966b230b609b900348919460f414800232a58d0caa685a23bf7a41c2e73",
+      "name": "revision-batteries-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.09,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-batteries-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.045,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-batteries-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/batteries",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.04,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "ef22f3669d29ae55dc2dd2e48b02f162ec28adbf84d0206f54643fd493b36630",
+      "name": "files-batteries-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "rev-parse",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "8c4dfa759e1faa2e44986cb2e0a7df5843e2e4ed9587cc8c6db5730c7a517f02",
+      "name": "revision-Cli-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--exit-code",
+        "HEAD"
+      ],
+      "elapsed_seconds": 0.043,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "clean-Cli-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "ls-files",
+        "--others",
+        "--exclude-standard",
+        "-z"
+      ],
+      "elapsed_seconds": 0.041,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "untracked-Cli-after",
+      "timed_out": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "-C",
+        "/Users/pwp/oadev/devtools/informational-cyclic-cosmology/research/v032/lean/.lake/packages/Cli",
+        "ls-files",
+        "-z"
+      ],
+      "elapsed_seconds": 0.039,
+      "exit_code": 0,
+      "expected_failure": false,
+      "log_sha256": "343fa28c3a8acd6bf7d01a855d036262b7f4e26d853edc42aa875692d6f54424",
+      "name": "files-Cli-after",
+      "timed_out": false
+    }
+  ],
+  "theorem_count": 65,
+  "theorems_by_module": {
+    "IccCaptureBounds": [
+      "IccCaptureBounds.exp_four_partial_sum",
+      "IccCaptureBounds.fifty_lt_exp_four",
+      "IccCaptureBounds.exp_neg_four_lt_one_fiftieth",
+      "IccCaptureBounds.survival_lower",
+      "IccCaptureBounds.survival_bounds",
+      "IccCaptureBounds.capture_gap",
+      "IccCaptureBounds.binaryLaw_isProb",
+      "IccCaptureBounds.tv_binaryLaw",
+      "IccCaptureBounds.erased_binaryLaw_isProb",
+      "IccCaptureBounds.tv_erased_binaryLaw",
+      "IccCaptureBounds.retained_binary_margin",
+      "IccCaptureBounds.retained_binary_margin_at_eight",
+      "IccCaptureBounds.normalized_retained_binary_margin",
+      "IccCaptureBounds.constant_first_half_tv_le_max_error",
+      "IccCaptureBounds.constant_first_max_error",
+      "IccCaptureBounds.normalized_constant_first_certificate",
+      "IccCaptureBounds.full_tv_error_bound_counterexample",
+      "IccCaptureBounds.zero_survival_counterexample",
+      "IccCaptureBounds.no_margin_without_survival"
+    ],
+    "IccCascadeMatrix": [
+      "IccCascadeMatrix.up_mul",
+      "IccCascadeMatrix.up_star",
+      "IccCascadeMatrix.down_star",
+      "IccCascadeMatrix.up_down_commute",
+      "IccCascadeMatrix.cascade_ham",
+      "IccCascadeMatrix.cascade_numerator",
+      "IccCascadeMatrix.diss_commuting_zero",
+      "IccCascadeMatrix.cascade_cancellation",
+      "IccCascadeMatrix.up_add",
+      "IccCascadeMatrix.up_sub",
+      "IccCascadeMatrix.up_smul",
+      "IccCascadeMatrix.up_diss",
+      "IccCascadeMatrix.up_ham",
+      "IccCascadeMatrix.ham_add",
+      "IccCascadeMatrix.down_ham_zero",
+      "IccCascadeMatrix.down_diss_zero",
+      "IccCascadeMatrix.local_cascade",
+      "IccCascadeMatrix.up_sum",
+      "IccCascadeMatrix.upstream_generator_closed",
+      "IccCascadeMatrix.dissipator_standard_form",
+      "IccCascadeMatrix.removed_cascade_entry",
+      "IccCascadeMatrix.reversed_cascade_entry"
+    ],
+    "IccStatistical": [
+      "IccStatistical.tv_nonneg",
+      "IccStatistical.tv_self",
+      "IccStatistical.tv_symm",
+      "IccStatistical.tv_triangle",
+      "IccStatistical.tv_le_one",
+      "IccStatistical.post_isProb",
+      "IccStatistical.tv_post_contract",
+      "IccStatistical.witness_nonneg",
+      "IccStatistical.witness_le_error",
+      "IccStatistical.witness_stability",
+      "IccStatistical.witness_stability_uniform",
+      "IccStatistical.archive_witness_stability",
+      "IccStatistical.erase_isProb",
+      "IccStatistical.tv_erase",
+      "IccStatistical.witness_erase",
+      "IccStatistical.kernel_exists",
+      "IccStatistical.error_range_bdd",
+      "IccStatistical.error_le_worst",
+      "IccStatistical.worst_nonneg",
+      "IccStatistical.worst_range_bdd",
+      "IccStatistical.deficiency_le_worst",
+      "IccStatistical.witness_le_deficiency",
+      "IccStatistical.worst_stability",
+      "IccStatistical.deficiency_stability"
+    ]
+  },
+  "timeout_seconds": 300.0
+}

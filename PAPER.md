@@ -8,18 +8,19 @@ ORCID: [0009-0008-1618-6619](https://orcid.org/0009-0008-1618-6619)
 
 DOI (all versions): [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416)
 
-Version: 0.3.1
+Version: 0.3.2
 
-Release date: 6 November 2026
+Release date: 11 November 2026
 
 Status: speculative hypothesis, not a completed physical theory.
 
-Revision note: the unpublished version 0.3.1 retains the carrier writer-reader
-model and adds a timing-label robustness obstruction and a conditional local
-field-access example. Selected carrier proof components are formalized; the
-new algebra-access arguments are analytic, with scoped exact diagnostics, not
-Lean proofs. Core postulates and Appendices A-F are retained. No autonomous
-algebra selector, two-write implementation or aeonic transition is derived.
+Revision note: version 0.3.2 adds Appendix H: clock-tail and finite-reservoir
+obstructions, followed by conditional one-way capture with retained records.
+The analytic margin does not depend on floating-point estimates. Scoped Lean
+proofs check finite generator closure and conditional statistical bounds, not
+the full dynamics or physical assumptions. The 20 November revision also
+examines non-strict selector minima and the limits of fixed-port readouts.
+No microscopic one-way apparatus, ICC algebra selector or aeonic transition is derived.
 
 ## Abstract
 
@@ -29,43 +30,39 @@ time. No physical selector, quantitative cosmological prediction or new general
 factorization theorem is supplied.
 
 Earlier finite studies constrain the proposal: tested selectors encounter
-obstructions or fail robustness and specificity tests. Refactorization and
-measurement examples clarify algebra-relative entropy and access without
-deriving an entropy reset. Reference redistribution changes attainable effects
-under specified restrictions, not their generated algebra. A continuum
-detector yields distinct marginal operator systems under a supplied labelled
-instrument; a same-POVM alternative removes that distinction.
+obstructions or fail robustness and specificity tests. Subsequent conditional
+examples distinguish factorization-relative entropy, measurement capability,
+statistical separation and generated algebras. Finite-reference, countdown
+and carrier studies retain unsuccessful outcomes and identify apparatus
+resource gaps. A local field example gives scalar early and nonscalar late
+readouts only under supplied hard timing-support bounds. None derives a
+physical selector or cosmological entropy reset.
 
-The preceding finite study combines a shared quantum reference, a dissipative
-countdown and retained outcome records. In a co-rotating readout distinct from
-the original fixed-phase experiment, numerical paired-input witnesses exclude
-classical simulation of either marginal from the other at stated parameters.
-Both witnesses survive specified small clock and flagged-record faults over a
-finite inspection window. All failure outcomes are retained. Scoped Lean proofs
-verify statistical contraction, witness lower bounds, perturbation stability
-and flagged-erasure scaling, not the numerical margins or full dynamics.
+The present increment tests alternatives to those timing bounds. A
+noncancelling field witness obstructs the unchanged early interface for
+clocks with responsive tails. An explicit finite-reservoir counterexample
+shows that a shared transition shift alone does not protect the first output.
+A stronger, established cascaded-network condition protects the complete
+upstream local channel against downstream influence. Claims about optical
+outputs additionally require a specified causal dilation.
 
-The present increment specifies one quadratic-kinetic carrier passing two
-fixed interaction regions, implementing one prescribed write and a coherent
-reader without an intermediate ideal copy. An analytic finite-window bound
-controls the full labelled instrument and record errors. Energy conservation,
-including residual interaction energy, bounds reader uptake and actual mean
-carrier depletion for a fixed probe. This calibrated model does not implement
-the earlier two-write archive or transfer its statistical margins.
+Within a zero-delay vacuum Markov model, effective capture and flagged
+storage give scalar first-record and nonscalar second-record target
+algebras. At a stated finite inspection time, a conservative analytic
+paired-input total-variation margin exceeds $7/125$, without discarding
+unfinished or erased runs. The second record cannot be simulated from the
+constant first record with worst-case error at most $7/250$ on that pair.
+These are nested algebras of supplied interfaces, not a derived change of
+an observer's access. Directionality, preparation, local ports and inspection
+time remain inputs; microscopic capture and complete energy accounting
+remain unresolved.
 
-Two separate access tests sharpen the remaining problem. For a specified Weyl
-pair, arbitrarily weak timing-label corruption makes the conditional generated
-algebras coincide. Conversely, one fixed local two-field model has scalar early
-and nonscalar late induced records throughout supplied timing windows. The
-latter establishes different generated readout algebras, not full regional
-measurement access. Hard bounds on actual readout events, switching and the
-terminal probe measurement remain inputs; the existing Erlang clock does not
-provide those bounds. Neither construction derives an autonomous selector.
-
-These are conditional model results, not a complete material apparatus or a
-gravitational clock. Physical selection, cosmological entropy, relational transition dynamics,
-repeatability and empirical tests remain unresolved.
-Reported reviews are LLM-assisted, not independent expert review.
+The new arguments combine analytic proofs, scoped Lean checks of finite
+generator closure and conditional margins, and separate floating-point
+diagnostics. Physical assumptions and capture-tail premises are not formally
+derived. Earlier proofs retain their narrower scopes. Physical selection, cosmological
+entropy, relational transition dynamics, repeatability and empirical tests
+remain open. Reported reviews are LLM-assisted, not independent expert review.
 
 ## Scope and Claimed Contribution
 
@@ -127,6 +124,15 @@ spacetime switching and readout supports are not derived from the carrier or
 countdown models, and its analytic proof is not Lean-certified. This is neither
 a new general locality principle nor a claim of mathematical priority.
 
+Version 0.3.2 adds Appendix H. It retains two scoped obstructions and uses
+established cascaded quantum input-output theory to state a stronger sufficient
+condition for first-record protection. Its capture and memory example has an
+analytic finite-time margin and separate exact-scalar and floating-point
+diagnostics. Neither the cascaded-network principle nor its directionality is
+new or derived from ICC. Selected finite-matrix and conditional statistical
+steps have Lean coverage; the full dynamics do not. These results are not
+composed with Appendices E-G into a single apparatus.
+
 The narrower claim explored here is that these ingredients may admit a distinct
 cosmological application. In this interpretation, successive aeons are not
 fundamentally successive global states. They are different locally readable
@@ -149,7 +155,7 @@ limited to the proposed synthesis and research question.
 
 | Study | Result within its stated domain | What does not follow |
 |---|---|---|
-| Interaction-projection selector | Preliminary unrestricted strict-minimum obstruction | A no-go theorem for all selectors or ICC |
+| Interaction-projection selector | Preliminary obstruction at any unrestricted local minimum for simple energy eigenstates | A no-go theorem for all selectors or ICC |
 | Restricted EC/CAR examples | Finite competing minima; robustness and specificity failures | An EC-specific or scalable selector |
 | Finite-time scrambling | Entangled strict local minimum, outperformed by a product competitor | Global preference or physical selection |
 | Fixed measurement entropy | 2 versus 5/3 bits under declared measurements | Thermodynamic or cosmological entropy reset |
@@ -163,6 +169,8 @@ limited to the proposed synthesis and research question.
 | One-carrier writer-reader | Conditional finite-window instrument, record-error and mean-energy bounds under one fixed calibrated Hamiltonian | A complete material reader, a two-write archive, a selected algebra, or an ICC transition |
 | Timing-label robustness | Conditional generated-algebra distinction collapses for the stated nonreal Weyl phase and binary label error | A no-go for all timing noise, physical selectors or ICC |
 | Causal field access | Scalar early and nonscalar late induced records under one fixed local coupling and supplied support-bounded timing laws | A derived clock-support guarantee, full regional access, autonomous selector or aeonic transition |
+| Clock tails and reservoir feedback | Responsive timing tails spoil the tested scalar interface; a common-mode shift alone fails in an explicit finite reservoir | A no-go for all clocks, causal dilations or ICC |
+| One-way capture and storage | Under a stipulated cascade, a constant first-record channel and nonscalar second record survive flagged erasure with an analytic finite-time margin | Microscopic directionality, generated inspection time, selected observer access, closed energy ledger or cosmological dynamics |
 
 The [v0.1.5 reproducibility supplement](./research/v015/README.md) separates
 analytic identities, exact-arithmetic certificates, numerical checks and
@@ -189,6 +197,12 @@ of verification are not interchangeable.
 Its separate [algebra-access supplement](./research/v031/access/README.md)
 contains the two analytic arguments, exact diagnostic checks and historical
 review provenance. These checks do not certify material timing support.
+
+The [v0.3.2 supplement](./research/v032/README.md) packages the clock-tail
+argument, finite-reservoir counterexample, conditional semicausal capture,
+source provenance and bounded diagnostics. Its [Lean supplement](./research/v032/lean/README.md)
+checks finite generator closure and consequences of supplied capture bounds,
+not an end-to-end apparatus. Reviews are internal AI-assisted checks.
 
 ## 1. Core Postulates
 
@@ -657,7 +671,33 @@ exceeds its value at $t=0$, while $Q_\rho(UR(t))$ is a nonconstant real-analytic
 function changing from a value below one to one. Consequently every
 neighborhood of $[U]$ contains a quotient-inequivalent point of no greater cost,
 which excludes a strict local minimum. This purity-based quotient argument is
-the step for which independent mathematical review is most important.
+the key step in the original strict-minimum argument.
+
+**Strengthening proposed for independent review.** On the same unrestricted
+finite unitary orbit, strictness appears unnecessary. Write
+$P=P_{\mathrm{loc}}$, $K=K_U$, $L=PK$, and $J=K-L$. A local minimum on the
+stated quotient lifts to a local minimum on the unitary group because the
+cost is invariant and the quotient map is continuous. Stationarity gives
+$[K,L]=0$, so every eigenspace $E$ of $L$ reduces both $K$ and $J$.
+
+For a unitary $R$ on $E$, extended by the identity elsewhere, the cost
+identity above subtracts $\|P(R^\dagger J R)\|_2^2$ from $\|J\|_2^2$.
+At a local minimum this subtracted quantity vanishes near the identity.
+It is real analytic on the connected group $U(E)$, hence vanishes on all
+of $U(E)$. Choose the product eigenbasis of the two local summands of $L$.
+If $J$ had two distinct eigenvalues on $E$, rotate its eigenvectors onto
+those product-basis cells and then exchange the two assignments. A projector
+onto a local index that distinguishes the two cells, tensored with the
+other identity, lies in the range of $P$. Its trace pairing with the two
+rotated residuals differs by the nonzero eigenvalue gap. Yet both pairings
+must vanish. Thus $K$ is scalar on every eigenspace of $L$.
+
+This gives the necessary condition $K=f(L)$ on the finite spectrum of $L$,
+not a sufficient test for a minimum. Every simple energy eigenvector must
+therefore be product, even at a non-strict local minimum. A degenerate energy
+can still contain entangled superpositions. The block rotations need not be
+admissible on the restricted CAR manifold. This argument is analytic, not
+Lean-verified or independently confirmed.
 
 Exact two-qubit calculations, explicit degenerate and resonant examples, and
 numerical $2\times3$ searches support the argument. The tested degenerate
@@ -858,8 +898,8 @@ construction, exact rank certificate, controls, and limitations.
 A four-cell periodic ring then tests the full
 $U(4)/(U(1)^4\rtimes S_4)$ cell-mixing family in the half-filled $N=8$ sector.
 Both periodic endpoints are numerically strict. An explicit gauge-transported
-branch stays stationary and strict at the prescribed small twists $\pi/16$ and
-$\pi/8$, but loses positive curvature at $\pi/2$. This removes the narrow
+branch passes the gradient and curvature tests at the sampled twists $\pi/16$
+and $\pi/8$, but has negative computed curvature at $\pi/2$. This removes the narrow
 objection that the three-cell periodic observation was purely an odd-size
 effect, while still failing full periodic-to-antiperiodic persistence.
 
@@ -1652,9 +1692,10 @@ the same algebra and no aeonic change occurs.
 Over the unrestricted finite bipartite factorization space, the simple
 interaction-projection selector tested in Section 3 appears to fail the
 entanglement-contrast test: under the stated assumptions, its strict local
-minima cannot support an entangled isolated stationary eigenstate. This result
-should be independently checked, especially its quotient-space step based on
-reduced-state purity. The restricted EC/CAR calculation does not refute it; it
+minima cannot support an entangled nondegenerate stationary eigenstate.
+Section 3 proposes a stronger necessary condition at all local minima; its
+block-rotation argument warrants independent review.
+The restricted EC/CAR calculation does not refute it; it
 removes the relevant descent directions by limiting the admissible manifold.
 That finite construction passes the full-Fock and fixed-$N=4$ tests, but its
 physical relevance now depends on deriving the restriction independently in a
@@ -1827,6 +1868,17 @@ readout algebra. This works for every timing law supported in the declared
 windows, not for arbitrary timing tails. The physical origin of those support
 bounds, compact switching and terminal readout is still supplied. Ordinary
 causal acquisition of information is not an aeonic boundary or entropy reset.
+
+Appendix H tests how to protect the entire first output rather than only its
+arrival counts. Responsive clock tails and reservoir feedback obstruct two
+weaker proposals. A strictly one-way network supplies a stronger sufficient
+condition: downstream dynamics cannot change upstream local records. In its
+effective capture model the first target algebra is scalar and the second is
+not, even with retained erasure flags. This distinction depends on specified
+ports, preparation, directionality and an inspection time. It neither selects
+an observer's accessible interface nor makes that interface change
+autonomously. Microscopic capture, terminal readout and complete resource
+accounting remain open; no entropy reset follows.
 
 To become a physical theory, the hypothesis needs:
 
@@ -2323,9 +2375,11 @@ U_\phi=G(\phi)U_0,
 G_{xx}(\phi)=e^{ix\phi/4},
 $$
 
-is stationary across the 17-point grid. It remains strict at $\pi/16$ and
-$\pi/8$, then first fails the grid at $\pi/2$ with minimum Hessian
-$-0.010441$. Thus the small-twist gate passes while the complete
+meets the gradient tolerance at all 17 sampled twists. The computed minimum
+Hessian eigenvalues pass the curvature threshold at $\pi/16$ and $\pi/8$;
+the first sampled failure is at $\pi/2$ (minimum eigenvalue $-0.010441$).
+These are pointwise numerical tests, not exact stationarity or an
+interval-wide stability proof. Thus the small-twist gate passes while the complete
 periodic-to-antiperiodic gate fails.
 
 The prospectively selected comparison replaces the axial contact by the
@@ -2337,8 +2391,8 @@ retains relative residual 0.9772697579 after the best axial rescaling, so it is
 not an affine copy under the selector.
 
 At its equal-endpoint coupling $g_0=1.2984286349$, the density control passes the
-same periodic, $\pi/16$, and $\pi/8$ tests. It remains strict at $\pi/2$ and
-first loses positive curvature at $9\pi/16$. For both interactions the audited
+same periodic, $\pi/16$, and $\pi/8$ tests. It passes the curvature test at
+$\pi/2$; the first sampled negative curvature is at $9\pi/16$. For both interactions the audited
 residuals satisfy
 
 $$
@@ -3903,6 +3957,318 @@ new access results have no Lean coverage. Separate reviews are internal
 AI-assisted checks, not external expert validation. Neither result selects
 an ICC algebra, defines cosmological entropy or proves a general no-go.
 
+## Appendix H. Conditional One-Way Capture and Retained Records
+
+### H.1 Two obstructions to weaker protection
+
+This appendix is a separate effective-network branch, not a microscopic
+completion of the carrier or field models. It asks for protection of the
+whole first-output channel, including reservoir feedback, before treating a
+later informative record as a different accessible algebra.
+
+First, the fixed four-effect field reader of Appendix G has a noncancelling
+paired-input witness. For its vacuum/coherent input pair, write the complex
+response as $\alpha_T W(f_T)$ with vacuum factor $\beta_T>0$ and coherent
+phase $s_T$. The difference of outcome-2 probabilities is
+
+$$
+d_2(T)=\frac{\alpha_T\beta_T}{4}(1-\cos s_T)\ge0.
+$$
+
+It is strictly positive on the responsive interval established there. Thus
+every input-independent timing distribution that puts positive mass on that
+interval gives a nonscalar averaged effect. In particular, an uncensored
+finite Erlang timing law cannot retain the exact scalar early interface under
+this unchanged reader. This proves neither equality of the early/late
+algebras nor a no-go for other readers. A physically derived abort mechanism
+with its abort flag retained would be a different experiment, not forbidden
+postselection. See the [clock-tail argument](./research/v032/clock-tail/README.md).
+
+Second, a common shift of both upper source levels can protect first-photon
+statistics in an ideal Markov cascade without protecting a finite reservoir.
+An explicit one-mode-per-channel counterexample has, in its reachable sector
+and after subtracting a target-dependent scalar energy,
+
+$$
+H_q=\begin{pmatrix}0&1&0\\1&0&1\\0&1&1-q/2\end{pmatrix},
+\qquad q\in\{-1,+1\}.
+$$
+
+Starting in the first basis vector, let $p_1$ and $p_2$ be first- and
+second-mode occupation probabilities. They are not irreversible click
+histories. Exact Taylor coefficients give
+
+$$
+p_1^+(t)-p_1^-(t)=-\frac{t^6}{180}+O(t^8),\qquad
+p_2^+(t)-p_2^-(t)=\frac{t^6}{36}+O(t^8).
+$$
+
+The [finite-reservoir derivation](./research/v032/event-ordered/derivation.md)
+bounds the remainder, proving both differences nonzero for
+$0<t\le1/200$. Both occupation readouts then generate
+$\operatorname{span}\{I,Q\}$ for the QND target $Q=Z$, rather than distinct
+target algebras. Shared transition gaps alone are insufficient. This is one
+explicit feedback counterexample, not a theorem against every physical bath.
+
+A different overprotection also fails: if the full dilation has
+$H_q=H_0+q\chi C$, $[H_0,C]=0$ and a charge-diagonal initial state, the
+target-dependent phase cancels in every target-independent output channel.
+It removes the late signal as well as the early signal. A coherent charge
+reference or a charge-changing intervention would change these premises.
+
+### H.2 Whole upstream-channel protection
+
+Let $A$ denote the source and its local memory, and $B$ the target, receiver
+and second memory. Operators $a$ and $b$ act only on $A$ and $B$, respectively.
+Use $\mathcal D[L]\rho=L\rho L^\dagger-\{L^\dagger L,\rho\}/2$ and
+
+$$
+H_{\rm cas}=\frac{b^\dagger a-a^\dagger b}{2i},
+$$
+
+$$
+\mathcal G\rho=-i[H_A+H_B+H_{\rm cas},\rho]
+ +\mathcal D[a+b]\rho+\mathcal D_A\rho+\mathcal D_B\rho.
+$$
+
+Here $\mathcal D_A,\mathcal D_B$ are local trace-preserving Lindblad
+generators. The matched Hamiltonian and dissipation are the established
+one-way series product, not coefficients fitted to the desired input pair
+(Combes, Kerckhoff and Sarovar, 2017, Section V.2, Eq. (85)). Strict cascaded
+limits and upstream reduced closure are also discussed by Pichler et al.
+(2015, Sections II.2.2 and IV.1). Asymmetric but bidirectional coupling is
+not the same premise.
+
+The cross terms are $[a\rho,b^\dagger]+[b,\rho a^\dagger]$. Partial trace
+over $B$ annihilates each, so for every operator, including correlated states,
+
+$$
+\operatorname{Tr}_B\mathcal G\rho
+ =\mathcal G_A(\operatorname{Tr}_B\rho).
+$$
+
+Composing the reduced semigroup with the same upstream local CP-instrument
+protocol protects its complete finite record sequences for a fixed initial
+upstream marginal $\rho_A$. When correlations with a retained reference $R$
+are included, the joint initial marginal $\rho_{AR}$ must be fixed instead.
+Downstream-local interventions must be trace preserving when their outcomes are summed.
+Downstream postselection or feedback to $A$ is outside this statement.
+
+For a claim about entire optical outputs, additionally specify a causal
+dilation: fresh fields encounter $A$ before $B$ and never return, with all
+other baths local. A generator alone does not identify a unique environment
+output. The protected first output is the upstream local port or memory,
+not the common bus after it has interacted with $B$. No duplicate of an
+unmeasured travelling quantum state is assumed.
+
+### H.3 Effective capture and complete archive
+
+Prepare a source in $|u\rangle$, a two-level receiver in its ground state,
+and two blank memories. Source levels are $u,a,g$. The QND target $Q=Z$
+belongs to $B$. Suppressing identity factors, choose
+
+$$
+a=\sqrt\gamma|g\rangle\langle a|,\quad b=\sqrt\kappa\sigma_-,
+\quad H_B(q)=\Delta_q|1\rangle\langle1|,\quad
+\Delta_q=\delta_0+\chi q.
+$$
+
+The symbol $|a\rangle$ names the intermediate source level; the operator
+$a$ is the source coupling. Local capture jumps initially use binary records:
+
+$$
+J_1=\sqrt r|a\rangle\langle u|\otimes|1\rangle\langle0|_{M1},
+\qquad
+J_2=\sqrt\eta\sigma_-\otimes|1\rangle\langle0|_{M2}.
+$$
+
+The first event records the source transition and enables bus emission.
+The second records receiver capture. These simultaneous transition/write
+jumps are effective ingredients, not a finite-response absorption model.
+No separately selected early and late time windows are used.
+
+The capture formulas below use vacuum Markov input fields, $H_A=0$ in the
+rotating frame and zero propagation delay. A finite-delay one-way dilation
+can preserve upstream protection without preserving these finite-time
+capture probabilities or the certificate at $T=8$.
+
+After the first write, put $K=\kappa+\eta$, $S=\gamma+K$ and
+$d=(K-\gamma)/2+i\Delta$. No-jump amplitudes are
+
+$$
+c_s(t)=e^{-\gamma t/2},\qquad
+c_d(t)=-\sqrt{\gamma\kappa}
+\frac{e^{-\gamma t/2}-e^{-(K/2+i\Delta)t}}{d},
+$$
+
+with the continuous limit at $d=0$. The receiver capture probability is
+$F_\Delta(t)=\eta\int_0^t|c_d(s)|^2ds$, and
+
+$$
+F_\Delta(\infty)=\frac{4\eta\kappa S}{K(S^2+4\Delta^2)}.
+$$
+
+For $r=\gamma=\kappa=\eta=1$, $\delta_0=1$ and $\chi=1/2$, the eventual
+probabilities are $3/5$ for $q=-1$ and $1/3$ for $q=+1$. Symmetric detunings
+$\pm\Delta$ give identical counts: the offset is a declared receiver setting,
+not an inferred or universally successful parameter.
+
+At a stipulated analysis time $T$, all four ideal record labels are retained:
+
+$$
+\begin{aligned}
+p_{00}&=e^{-rT},& p_{01}&=0,\\
+p_{11}^q&=\int_0^T r e^{-r\tau}F_{\Delta_q}(T-\tau)d\tau,
+&p_{10}^q&=1-p_{00}-p_{11}^q.
+\end{aligned}
+$$
+
+The $10$ outcome includes missed and unfinished downstream capture. There is
+no conditioning on successful writes. For finite retention, give each memory
+three states: blank $0$, written $1$ and erased $E$. Replace its write operator
+by $W=|1\rangle\langle0|+|E\rangle\langle E|$ and add local erasure jumps
+$\sqrt{\mu_i}|E\rangle\langle0|$ and $\sqrt{\mu_i}|E\rangle\langle1|$.
+Erasure can precede a write without suppressing the physical transition.
+
+In the reachable once-written classical-memory process, the resulting archive
+is the ideal archive followed by independent flagged erasures, with survival
+$s_i=e^{-\mu_i T}$. This is not asserted for arbitrary memory coherences or
+repeated writes. The two marginal distributions, ordered as $0,1,E$, are
+
+$$
+P_{M1}=(s_1p_{00},s_1(1-p_{00}),1-s_1),
+$$
+
+$$
+P_{M2}^q=(s_2(1-p_{11}^q),s_2p_{11}^q,1-s_2).
+$$
+
+Thus $\operatorname{TV}(P_{M2}^+,P_{M2}^-)=s_2|p_{11}^+-p_{11}^-|$.
+The complete nine-label archive has the same TV in this model. Storage is
+not permanent: at long times both registers become erased.
+
+### H.4 Analytic finite-time margin and algebra distinction
+
+Take $T=8$ and $\mu_1=\mu_2=1/50$ in model units. For the $q=-1$ branch,
+$|c_s(v)|^2+|c_d(v)|^2\le9e^{-v}$. An eventual capture still absent at $8$
+requires either a first-write delay exceeding $4$, or surviving excitation
+at least $4$ after an earlier write. Consequently,
+
+$$
+p_{11}^-(8)-p_{11}^+(8)\ge\frac4{15}-10e^{-4}>\frac1{15}.
+$$
+
+The strict scalar step uses
+$e^4>\sum_{n=0}^7 4^n/n!=16319/315>50$.
+Since $s_2=e^{-4/25}\ge21/25$, the retained record obeys
+
+$$
+\operatorname{TV}(P_{M2}^+,P_{M2}^-)>\frac7{125}.
+$$
+
+For any classical postprocessing $K$ of the first record, the triangle
+inequality gives the conservative worst-case simulation bound
+
+$$
+\max_{q\in\{-1,+1\}}
+\operatorname{TV}(KP_{M1}^q,P_{M2}^q)>\frac7{250}.
+$$
+
+This is one directional obstruction, not the two mutually nonsimulable
+readouts of Appendix E. The first channel is constant on every target input.
+The QND symmetry makes all second-record effects diagonal, and the positive
+contrast supplies a nonscalar one. Therefore their generated target algebras
+at this inspection point are
+
+$$
+\mathcal A_{M1}=\mathbb C I,\qquad
+\mathcal A_{M2}=\operatorname{span}\{I,Q\}.
+$$
+
+These are nested algebras for two specified output interfaces, not a selected
+change of an observer's full accessible algebra. In particular, having both
+records provides their join. Scalar first-record effects also do not imply
+an identity conditional state-update map on the target.
+
+The optimal classical simulation error can also be identified. Write
+$p_+,p_-$ for the two second-record distributions. A simulator using the
+constant first record produces one fixed distribution. Returning
+$(p_++p_-)/2$ attains half their TV distance on each endpoint. Every other
+target input yields a convex mixture of the endpoints because the effects
+are diagonal in $Q$. Together with the triangle lower bound this proves
+optimality on all target-qubit states. The reverse error is zero. At $T=8$
+the optimal forward error is approximately $0.111878$; the exact half-TV
+identity does not certify this decimal. More generally, all nine joint
+record effects are diagonal: the dynamics preserves the target sectors and
+only the memories are read. Measuring $Q$ once and sampling the conditional
+joint archive therefore reproduces the record probabilities, not the
+instrument's backaction or its physical implementation.
+
+There is also a limit on interpreting these as successive states of one
+port. For fixed finite-dimensional, time-independent generator $\mathcal L$,
+linear preparation $\mathcal I$, and terminal effect $F$, the response
+difference $\operatorname{Tr}[F e^{t\mathcal L}\mathcal I(\rho-\sigma)]$
+is analytic in $t$. If a fixed port is input-independent throughout an
+open early interval, each such difference vanishes identically. This does
+not exclude isolated zeros, small early signals, different ports or a
+continuum causal buffer. In H.3 the second port illustrates the distinction:
+at the stated rates the difference of capture intensities
+$\eta(|c_{d,-}(v)|^2-|c_{d,+}(v)|^2)$ starts at $v^4/6+O(v^5)$.
+Integrating with the first-write factor $1-e^{-(T-v)}$ and multiplying by
+the common survival $s_2$ gives a second-write probability difference
+$T^6/180+O(T^7)$, nonzero for sufficiently small positive $T$. The first
+port remains scalar. These fixed-port and midpoint arguments are analytic
+additions, not part of the Lean certificate.
+
+### H.5 Verification and physical boundary
+
+The [supplement](./research/v032/README.md) separates written analytic proofs,
+exact rational scalar checks and floating-point matrix/quadrature diagnostics.
+At $T=8$ the diagnostics give retained second-record TV approximately
+$0.223755$. The weaker strict rational bound above does not depend on that estimate.
+Matrix checks cover all 81 upstream matrix units in the 54-dimensional
+apparatus at $q=+1$, including a downstream-drive control. The analytic
+identity covers both branches and target coherences; the capture numbers
+for both detunings use the undriven model. The apparatus dimension is 108 with
+the target included and does not count the Markov reservoirs. Mismatched
+cascade coefficients and removed cascade Hamiltonian are negative controls.
+
+The [Lean supplement](./research/v032/lean/README.md) checks the Heisenberg
+generator identity $\mathcal G^*(X\otimes I)=\mathcal G_A^*(X)\otimes I$
+for arbitrary finite matrix sizes and finite families of local jumps, with
+the matched cascade generator specified in H.2. Exact counterexamples show
+that omitting or reversing its coherent term can break this closure.
+From the supplied capture-tail bounds and common independent flagged-erasure
+law, Lean also proves the strict $7/125$ TV and $7/250$ classical simulation
+bounds, including the exponential inequalities and probability normalization.
+The 65 checked declarations comprise 24 reused statistical lemmas, 22 matrix
+lemmas and 19 capture-bound lemmas, including helpers and counterexamples;
+they are not 65 new results. Both deliberately false controls are rejected,
+and the dependency audit permits only standard classical Lean/mathlib axioms.
+
+This does not formalize the passage from generator closure to complete
+instrument histories, trace duality, a causal dilation, the capture solution
+or excitation-tail bound, the physical erasure representation, or the
+generated target-algebra identification. Those remain analytic arguments
+under the stated assumptions. The formal matrix identity and conditional
+margin proofs are not yet connected by a formal dynamical derivation.
+No external peer review or physical validation is claimed.
+
+Strict directionality, the upstream/downstream split, local ports, prepared
+source, blank memories and bath states are physical inputs. Reverse ports,
+recirculation or feedback can invalidate protection. Finite bandwidth can
+invalidate the adopted Markov approximation; it does not itself prove reverse
+influence when an independent exact causal dilation is available. Rotating-frame
+detunings and degenerate memory levels do not close the energy ledger or make
+preparation and erasure free. Physical carrier energies, bath heat, pumps if
+used, finite capture latency and a terminal reader remain unmodelled.
+
+The value $T=8$ is an analysis time, not an autonomously generated inspection
+event. No rule determines why a material observer has only $M1$ and later
+gains $M2$. The result is a sufficient conditional access example under a
+fixed effective law, not the missing ICC selector, a closed finite apparatus,
+a cosmological entropy functional or an aeonic transition.
+
 ## References
 
 - Aberg, J. (2014). [Catalytic Coherence](https://arxiv.org/abs/1304.1060v3).
@@ -3964,6 +4330,9 @@ an ICC algebra, defines cosmological entropy or proves a general no-go.
   direct evidence for the existence of dark
   matter](https://arxiv.org/abs/astro-ph/0611496). *Nuclear Physics B -
   Proceedings Supplements* 173, 28-31.
+- Combes, J., Kerckhoff, J., and Sarovar, M. (2017). [The SLH framework for
+  modeling quantum input-output networks](https://arxiv.org/abs/1611.00375v2).
+  *Advances in Physics: X* 2(3), 784-888. Section V.2, Eq. (85).
 - DESI Collaboration (2025). [DESI DR2 Results II: Measurements of Baryon
   Acoustic Oscillations and Cosmological
   Constraints](https://arxiv.org/abs/2503.14738). *Physical Review D* 112, 083515.
@@ -4044,6 +4413,9 @@ an ICC algebra, defines cosmological entropy or proves a general no-go.
 - Page, D. N., and Wootters, W. K. (1983). [Evolution without evolution:
   Dynamics described by stationary
   observables](https://doi.org/10.1103/PhysRevD.27.2885). *Physical Review D* 27, 2885-2892.
+- Pichler, H., Ramos, T., Daley, A. J., and Zoller, P. (2015). [Quantum Optics
+  of Chiral Spin Networks](https://arxiv.org/abs/1411.2963v2).
+  *Physical Review A* 91, 042116. Sections II.2.2 and IV.1.
 - Planck Collaboration (2020). [Planck 2018 results. VI. Cosmological
   parameters](https://arxiv.org/abs/1807.06209). *Astronomy & Astrophysics* 641,
   A6.
@@ -4133,7 +4505,8 @@ shared-reference, countdown-clock and record-fault analyses; scoped Lean
 proof development and review; the carrier writer-reader construction,
 finite-window error and energy accounting, and their scoped formal checks;
 the timing-label algebra obstruction and conditional causal field-access
-example, their exact diagnostics and bounded reviews;
+example, their exact diagnostics and bounded reviews; the one-way capture
+study and the 20 November block-rotation, simulation and timing analyses;
 literature discovery and
 comparison; code drafting and review; manuscript organization; English drafting
 and rewriting; and preparation of publication metadata. Much of the present

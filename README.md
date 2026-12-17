@@ -8,7 +8,7 @@ Author: Patrik William Pustejovsky
 DOI (all versions):
 [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416).
 
-This repository contains version 0.3.1 of a conceptual research note on emergent
+This repository contains version 0.3.2 of a conceptual research note on emergent
 time, informational conservation, entropy as local readability, and cyclic
 cosmology. It includes a minimal finite-dimensional illustration showing how the
 same global pure state can have different bipartite entanglement entropies under
@@ -28,16 +28,22 @@ not the numerical margins, clock dynamics or physical implementation. Version
 0.3.1 adds a calibrated one-carrier writer-reader with finite-window
 instrument, record-disturbance and mean-energy bounds. Selected finite and
 scalar implications are separately formalized, not the full propagator or
-material apparatus. The same unpublished version now adds two separate
+material apparatus. That version also adds two separate
 access tests: timing-label noise can collapse a conditional algebra distinction,
 while local field coupling gives scalar early and nonscalar late readouts
 under supplied hard timing bounds. The latter concerns generated readout
 algebras, not full regional access or an autonomous clock. No ICC algebra
-selector is derived.
+selector is derived. Version 0.3.2 follows with clock-tail and finite-reservoir
+obstructions, then a conditional one-way capture model. Its complete records
+generate scalar and nonscalar target algebras, with an analytic finite-time
+margin surviving flagged erasure. Directionality, ports, preparation and
+inspection remain specified; this does not derive observer access or an ICC
+selector. Scoped Lean proofs check finite generator closure and conditional
+statistical margins, not the complete dynamics or physical assumptions.
 
-Release date: 6 November 2026.
+Release date: 11 November 2026.
 
-This is version 0.3.1. Its purpose is to be broken.
+This is version 0.3.2. Its purpose is to be broken.
 
 The goal is not to defend this formulation, but to expose it to serious
 criticism, identify where it fails, and use those failure modes to build a
@@ -84,7 +90,41 @@ to every nonzero Hermitian translation-invariant onsite quartic contact in the
 declared four-cell class. This is a stop result for EC specificity, not a
 positive extension of the main ICC proposal.
 
-## What Changed in 0.3.1
+## What Changed in 0.3.2
+
+- Appendix H tests protection of the complete first-output channel. A
+  noncancelling field witness obstructs the unchanged early reader for clocks
+  with responsive tails; an explicit finite reservoir defeats common-mode
+  transition-gap protection alone. Neither is a general ICC no-go.
+- An established strictly one-way cascaded network supplies a stronger
+  sufficient condition: downstream dynamics cannot influence upstream local
+  records. Whole optical-output protection additionally requires a specified
+  causal dilation, not just a marginal master equation.
+- Effective capture with kept blank, written and erased labels gives first
+  target algebra `C I` and second algebra `span{I,Q}`. All runs are retained.
+  At the stated model point, a conservative analytic TV bound exceeds
+  `7/125`; classical simulation of the second record from the first has
+  worst-case error greater than `7/250` over the two tested target inputs.
+- The [supplement](./research/v032/README.md) separates written proofs,
+  exact scalar checks and floating-point diagnostics. Its [Lean package](./research/v032/lean/README.md)
+  checks finite generator closure and conditional statistical margins with
+  two false controls; capture-tail and physical premises remain analytic.
+  No hardware realization, autonomous inspection time or closed energy ledger
+  is claimed. The two specified ports do not select an observer's algebra.
+- The 20 November prepublication revision gives a preliminary all-local-minima
+  argument for the unrestricted selector and clarifies the numerical status of
+  the four-cell twist grid in Appendix A. In H the optimal forward simulation
+  error is exactly half the retained TV; the complete classical records admit
+  a single-$Q$ sampling control. One fixed port in a finite time-homogeneous
+  model cannot be exactly silent on an open interval and become informative
+  later. These additions are analytic, not new Lean results.
+- Core postulates and Appendices B-G remain unchanged. Author, ORCID,
+  all-versions DOI and CC BY 4.0 are retained; no version DOI is invented.
+
+See the [release notes](./RELEASE_NOTES-v0.3.2.md) and
+[release instructions](./RELEASE_INSTRUCTIONS-v0.3.2.md).
+
+## Historical Changes in 0.3.1
 
 - Appendix F replaces the assumed intermediate copy with a coherent reader
   coupled to the same moving carrier as one prescribed write. Both spatial
@@ -345,7 +385,7 @@ rule that selects a stable equivalence class of local algebras.
 
 The interaction-projection cost introduced in version 0.1.2 was one attempt to
 make this requirement concrete. It appears to fail for isolated stationary
-pure states at strict minima on the unrestricted finite factorization space
+pure states of simple energy at local minima on the unrestricted finite factorization space
 when the target is bipartite entanglement entropy. Version 0.1.3 shows that the
 same form of cost can support strict competing minima and stationary
 entanglement on a narrower Dirac-algebra-normalizing CAR manifold. This does
@@ -375,9 +415,16 @@ itself falsify the central aeonic boundary proposal.
 ## Main Document
 
 - [PAPER.md](./PAPER.md)
-- [Formatted PDF (v0.3.1)](./Informational-Cyclic-Cosmology-v0.3.1.pdf)
-- [Release notes for v0.3.1](./RELEASE_NOTES-v0.3.1.md)
-- [Release instructions](./RELEASE_INSTRUCTIONS-v0.3.1.md)
+- [Formatted PDF (v0.3.2)](./Informational-Cyclic-Cosmology-v0.3.2.pdf)
+- [Release notes for v0.3.2](./RELEASE_NOTES-v0.3.2.md)
+- [Release instructions](./RELEASE_INSTRUCTIONS-v0.3.2.md)
+- [v0.3.2 reproducibility supplement](./research/v032/README.md)
+- [v0.3.2 bounded mathematical review](./feedback/v0.3.2-mathematical-review.md)
+- [v0.3.2 bounded physics review](./feedback/v0.3.2-physics-review.md)
+- [v0.3.2 integration verification](./feedback/v0.3.2-integration-verification.md)
+- [Historical PDF (v0.3.1)](./Informational-Cyclic-Cosmology-v0.3.1.pdf)
+- [Historical release notes for v0.3.1](./RELEASE_NOTES-v0.3.1.md)
+- [Historical release instructions](./RELEASE_INSTRUCTIONS-v0.3.1.md)
 - [v0.3.1 reproducibility supplement](./research/v031/README.md)
 - [v0.3.1 PDF mathematical review](./feedback/v0.3.1-pdf-mathematical-review.md)
 - [v0.3.1 PDF physics review](./feedback/v0.3.1-pdf-physics-review.md)
@@ -447,7 +494,17 @@ itself falsify the central aeonic boundary proposal.
 
 ## Reproducing the Finite Calculations
 
-For the new carrier, reader and energy-accounting checks, with NumPy:
+For the new reservoir and semicausal capture checks, with NumPy:
+
+```bash
+python3 -B research/v032/run_checks.py --timeout 120
+```
+
+These diagnostics do not formalize the analytic proof or implement a physical
+apparatus. The separate [v0.3.2 Lean instructions](./research/v032/lean/README.md)
+give the pinned recheck and its exact finite-matrix and conditional-margin
+coverage. For the earlier carrier, reader
+and energy-accounting checks, with NumPy:
 
 ```bash
 python3 research/v031/run_checks.py --timeout 120

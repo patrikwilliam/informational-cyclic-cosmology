@@ -1,0 +1,424 @@
+{
+  "status": "passed",
+  "source_sha256": "5f6b8df236982123cfa9fd874ab4bbfc9bf731ee1a245c69fc49d43e228c952f",
+  "numpy_version": "2.3.5",
+  "default_parameters": {
+    "E_u": 13.0,
+    "E_a": 5.0,
+    "chi": 0.4,
+    "bandwidth": 6.0,
+    "kappa_scale": 1.0,
+    "gamma_scale": 0.7,
+    "upper_shift": 1.0
+  },
+  "markov_formula_checks": {
+    "kappa": 1.0,
+    "gamma": 0.7,
+    "chi": 0.4,
+    "common_mode_first_HS_squared_distance": 0.0,
+    "common_mode_second_HS_squared_distance": 0.6663196251952109,
+    "unequal_linewidth_first_HS_squared_distance": 0.0010185892538833712,
+    "scope": "Floating evaluation of analytic formulas, not their proof."
+  },
+  "exact_short_time_counterexample": {
+    "arithmetic": "exact Fraction Taylor coefficients, not numerical fitting",
+    "H_relative": "[[0,1,0],[1,0,1],[0,1,1-q/2]]",
+    "first_probability_q_plus_minus_q_minus_coefficients_t0_to_t8": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-1/180",
+      "0",
+      "71/20160"
+    ],
+    "second_probability_q_plus_minus_q_minus_coefficients_t0_to_t8": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1/36",
+      "0",
+      "-29/2880"
+    ],
+    "analytic_interval_upper_time": "1/200",
+    "difference_remainder_bound_per_t6": "625/1257984",
+    "conservative_remainder_bound_per_t6": "1/360",
+    "scope": "Finite specified Hamiltonian counterexample; exact coefficients and scalar remainder arithmetic checked; the note supplies the operator-norm/Taylor argument, not Lean."
+  },
+  "finite_reservoir_sweep": [
+    {
+      "modes_per_channel": 4,
+      "sector_dimension_per_q": 21,
+      "parameters_changed": {},
+      "rows": [
+        {
+          "time": 0.5,
+          "first_output_trace_distance": 6.0182722257983565e-05,
+          "second_output_trace_distance": 0.00016019954941348522,
+          "first_energy_mode_population_TV": 5.311152258985832e-05,
+          "second_energy_mode_population_TV": 0.00014257178921868083,
+          "stage_populations_q_minus": [
+            0.7938619742904626,
+            0.19750920906863742,
+            0.008628816640900193
+          ],
+          "stage_populations_q_plus": [
+            0.7938619742904632,
+            0.19750920906863725,
+            0.008628816640900146
+          ]
+        },
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 0.0021084457386299446,
+          "second_output_trace_distance": 0.006779206100928581,
+          "first_energy_mode_population_TV": 0.0017801952500095738,
+          "second_energy_mode_population_TV": 0.005948513119877721,
+          "stage_populations_q_minus": [
+            0.4374189514962333,
+            0.4699762689287259,
+            0.09260477957504094
+          ],
+          "stage_populations_q_plus": [
+            0.4374189514962337,
+            0.4699762689287259,
+            0.09260477957504054
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 0.01914679491770476,
+          "second_output_trace_distance": 0.11634020379465071,
+          "first_energy_mode_population_TV": 0.013363180941829943,
+          "second_energy_mode_population_TV": 0.09805386753836062,
+          "stage_populations_q_minus": [
+            0.1303690998117593,
+            0.4213932704653177,
+            0.4482376297229234
+          ],
+          "stage_populations_q_plus": [
+            0.1303690998117597,
+            0.4213932704653184,
+            0.44823762972292175
+          ]
+        },
+        {
+          "time": 4.0,
+          "first_output_trace_distance": 0.026427791122891252,
+          "second_output_trace_distance": 0.4449593767303202,
+          "first_energy_mode_population_TV": 0.023693803434493475,
+          "second_energy_mode_population_TV": 0.4186494780143019,
+          "stage_populations_q_minus": [
+            0.014695421284153793,
+            0.14095753760028226,
+            0.8443470411155649
+          ],
+          "stage_populations_q_plus": [
+            0.014695421284154223,
+            0.14095753760028826,
+            0.8443470411155577
+          ]
+        }
+      ],
+      "max_energy_error": 1.2435613005176604e-14,
+      "max_norm_error": 8.881784197001252e-16
+    },
+    {
+      "modes_per_channel": 8,
+      "sector_dimension_per_q": 73,
+      "parameters_changed": {},
+      "rows": [
+        {
+          "time": 0.5,
+          "first_output_trace_distance": 6.115548258763939e-05,
+          "second_output_trace_distance": 0.00016314094105957365,
+          "first_energy_mode_population_TV": 5.24944565990209e-05,
+          "second_energy_mode_population_TV": 0.0001415158802085491,
+          "stage_populations_q_minus": [
+            0.7943735231827904,
+            0.19702784626514516,
+            0.008598630552066909
+          ],
+          "stage_populations_q_plus": [
+            0.7943735231827873,
+            0.19702784626514355,
+            0.008598630552066826
+          ]
+        },
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 0.0021038234354369984,
+          "second_output_trace_distance": 0.006806925698895739,
+          "first_energy_mode_population_TV": 0.00170974933899928,
+          "second_energy_mode_population_TV": 0.00580241444145281,
+          "stage_populations_q_minus": [
+            0.44072584194318565,
+            0.4675972161756965,
+            0.09167694188112022
+          ],
+          "stage_populations_q_plus": [
+            0.4407258419431861,
+            0.46759721617569217,
+            0.09167694188111952
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 0.018981333553690916,
+          "second_output_trace_distance": 0.11464745123869226,
+          "first_energy_mode_population_TV": 0.0122986252869841,
+          "second_energy_mode_population_TV": 0.09286747036508028,
+          "stage_populations_q_minus": [
+            0.13015798495517827,
+            0.42589564021133697,
+            0.443946374833487
+          ],
+          "stage_populations_q_plus": [
+            0.1301579849551829,
+            0.42589564021133186,
+            0.44394637483348337
+          ]
+        },
+        {
+          "time": 4.0,
+          "first_output_trace_distance": 0.02935851449815762,
+          "second_output_trace_distance": 0.4449502954820299,
+          "first_energy_mode_population_TV": 0.02193559957443865,
+          "second_energy_mode_population_TV": 0.3526260349271941,
+          "stage_populations_q_minus": [
+            0.013246071166037682,
+            0.14498804867993992,
+            0.841765880154024
+          ],
+          "stage_populations_q_plus": [
+            0.0132460711660372,
+            0.14498804867994072,
+            0.8417658801540201
+          ]
+        }
+      ],
+      "max_energy_error": 3.3750825599191674e-14,
+      "max_norm_error": 2.4424906541753444e-15
+    },
+    {
+      "modes_per_channel": 12,
+      "sector_dimension_per_q": 157,
+      "parameters_changed": {},
+      "rows": [
+        {
+          "time": 0.5,
+          "first_output_trace_distance": 6.132990581612469e-05,
+          "second_output_trace_distance": 0.00016367131484894753,
+          "first_energy_mode_population_TV": 5.2381388742448604e-05,
+          "second_energy_mode_population_TV": 0.00014132190193474892,
+          "stage_populations_q_minus": [
+            0.7944677543095204,
+            0.19693917474713318,
+            0.008593070943347629
+          ],
+          "stage_populations_q_plus": [
+            0.7944677543095207,
+            0.1969391747471331,
+            0.008593070943347667
+          ]
+        },
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 0.0021028585674126433,
+          "second_output_trace_distance": 0.006811532731513496,
+          "first_energy_mode_population_TV": 0.001697188151464829,
+          "second_energy_mode_population_TV": 0.005776090585509796,
+          "stage_populations_q_minus": [
+            0.4413291941741978,
+            0.46716289106632647,
+            0.091507914759478
+          ],
+          "stage_populations_q_plus": [
+            0.44132919417419825,
+            0.46716289106632636,
+            0.09150791475947818
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 0.018948208556942493,
+          "second_output_trace_distance": 0.11434598081065359,
+          "first_energy_mode_population_TV": 0.012117327316896305,
+          "second_energy_mode_population_TV": 0.09196161963005442,
+          "stage_populations_q_minus": [
+            0.13020666518406857,
+            0.4266527391265955,
+            0.44314059568933717
+          ],
+          "stage_populations_q_plus": [
+            0.13020666518406945,
+            0.426652739126595,
+            0.4431405956893379
+          ]
+        },
+        {
+          "time": 4.0,
+          "first_output_trace_distance": 0.029585439592833954,
+          "second_output_trace_distance": 0.44524732286007135,
+          "first_energy_mode_population_TV": 0.021461877307683327,
+          "second_energy_mode_population_TV": 0.3449386403846864,
+          "stage_populations_q_minus": [
+            0.0133519308504778,
+            0.1450649619949928,
+            0.8415831071545299
+          ],
+          "stage_populations_q_plus": [
+            0.013351930850477983,
+            0.14506496199499205,
+            0.8415831071545313
+          ]
+        }
+      ],
+      "max_energy_error": 2.1316444702508496e-14,
+      "max_norm_error": 2.6645352591003757e-15
+    }
+  ],
+  "controls": {
+    "zero_target_coupling": {
+      "modes_per_channel": 4,
+      "sector_dimension_per_q": 21,
+      "parameters_changed": {
+        "chi": 0.0
+      },
+      "rows": [
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 0.0,
+          "second_output_trace_distance": 0.0,
+          "first_energy_mode_population_TV": 0.0,
+          "second_energy_mode_population_TV": 0.0,
+          "stage_populations_q_minus": [
+            0.4374732243430101,
+            0.46931719982056774,
+            0.09320957583642257
+          ],
+          "stage_populations_q_plus": [
+            0.4374732243430101,
+            0.46931719982056774,
+            0.09320957583642257
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 0.0,
+          "second_output_trace_distance": 0.0,
+          "first_energy_mode_population_TV": 0.0,
+          "second_energy_mode_population_TV": 0.0,
+          "stage_populations_q_minus": [
+            0.13032154580142585,
+            0.41845408932961714,
+            0.4512243648689571
+          ],
+          "stage_populations_q_plus": [
+            0.13032154580142585,
+            0.41845408932961714,
+            0.4512243648689571
+          ]
+        }
+      ],
+      "max_energy_error": 7.191640501203643e-15,
+      "max_norm_error": 4.440892098500626e-16
+    },
+    "no_second_transition": {
+      "modes_per_channel": 4,
+      "sector_dimension_per_q": 21,
+      "parameters_changed": {
+        "second_rate": 0.0
+      },
+      "rows": [
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 2.9192683979193814e-15,
+          "second_output_trace_distance": 7.771561172376096e-16,
+          "first_energy_mode_population_TV": 2.5535323463405246e-15,
+          "second_energy_mode_population_TV": 7.771561172376096e-16,
+          "stage_populations_q_minus": [
+            0.4215327557212216,
+            0.578467244278779,
+            0.0
+          ],
+          "stage_populations_q_plus": [
+            0.4215327557212209,
+            0.5784672442787783,
+            0.0
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 5.980134651017584e-15,
+          "second_output_trace_distance": 4.996003610813204e-16,
+          "first_energy_mode_population_TV": 5.100114176787059e-15,
+          "second_energy_mode_population_TV": 4.996003610813204e-16,
+          "stage_populations_q_minus": [
+            0.13016808380237735,
+            0.8698319161976229,
+            0.0
+          ],
+          "stage_populations_q_plus": [
+            0.13016808380237818,
+            0.869831916197621,
+            0.0
+          ]
+        }
+      ],
+      "max_energy_error": 1.2442425513123379e-14,
+      "max_norm_error": 7.771561172376096e-16
+    },
+    "intermediate_only_shift": {
+      "modes_per_channel": 8,
+      "sector_dimension_per_q": 73,
+      "parameters_changed": {
+        "upper_shift": 0.0
+      },
+      "rows": [
+        {
+          "time": 1.0,
+          "first_output_trace_distance": 0.06436349100683458,
+          "second_output_trace_distance": 0.004078418685727231,
+          "first_energy_mode_population_TV": 0.054179392332127776,
+          "second_energy_mode_population_TV": 0.0034741436311550187,
+          "stage_populations_q_minus": [
+            0.44570924696531544,
+            0.4627394669071124,
+            0.09155128612757164
+          ],
+          "stage_populations_q_plus": [
+            0.4457092469653135,
+            0.4627394669071124,
+            0.09155128612757193
+          ]
+        },
+        {
+          "time": 2.0,
+          "first_output_trace_distance": 0.28739773147929093,
+          "second_output_trace_distance": 0.09651666894396506,
+          "first_energy_mode_population_TV": 0.22431935517830692,
+          "second_energy_mode_population_TV": 0.07696791633190499,
+          "stage_populations_q_minus": [
+            0.13021299316706506,
+            0.4279969270562892,
+            0.44179007977664503
+          ],
+          "stage_populations_q_plus": [
+            0.1302129931670662,
+            0.42799692705628506,
+            0.44179007977664686
+          ]
+        }
+      ],
+      "max_energy_error": 2.489376518041578e-14,
+      "max_norm_error": 2.220446049250313e-15
+    }
+  },
+  "scope": "Unconditioned finite output states, including vacuum and every stage. Floating diagnostics, not certified bounds or irreversible record histories. No reader, spacetime locality, continuum limit, or ICC selector derived."
+}
