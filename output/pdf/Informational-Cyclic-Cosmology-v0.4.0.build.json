@@ -1,0 +1,8 @@
+{
+  "version": "0.4.0",
+  "source_sha256": "03df910654d4d38d7c884462104adc9abaeeb55960aeeefb73f48f0995cbbbf1",
+  "builder_sha256": "821adce5831536993980971b04e0ff15f590a61d170bf339322b83acecebd404",
+  "pdf_sha256": "ad546ad34066b069b9a97bacf7bd18371150ee23bf5f612c3204f3dfb5552aa6",
+  "node_version": "v24.22.3",
+  "scope": "Source-to-render identity record; not scientific or visual validation."
+}

@@ -8,19 +8,17 @@ ORCID: [0009-0008-1618-6619](https://orcid.org/0009-0008-1618-6619)
 
 DOI (all versions): [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416)
 
-Version: 0.3.2
+Version: 0.4.0
 
-Release date: 11 November 2026
+Release date: 11 December 2026
 
 Status: speculative hypothesis, not a completed physical theory.
 
-Revision note: version 0.3.2 adds Appendix H: clock-tail and finite-reservoir
-obstructions, followed by conditional one-way capture with retained records.
-The analytic margin does not depend on floating-point estimates. Scoped Lean
-proofs check finite generator closure and conditional statistical bounds, not
-the full dynamics or physical assumptions. The 20 November revision also
-examines non-strict selector minima and the limits of fixed-port readouts.
-No microscopic one-way apparatus, ICC algebra selector or aeonic transition is derived.
+Revision note: v0.4.0, revised 16 December 2026. Appendix I shows why
+knowing whether a detector slot was overwritten is not the same as keeping
+its previous contents. A freshness flag can restore algebraic inclusion
+without recovering the earlier measurement statistics. The separate
+sampler study is simulated. No cosmological postulate is changed.
 
 ## Abstract
 
@@ -38,31 +36,23 @@ resource gaps. A local field example gives scalar early and nonscalar late
 readouts only under supplied hard timing-support bounds. None derives a
 physical selector or cosmological entropy reset.
 
-The present increment tests alternatives to those timing bounds. A
-noncancelling field witness obstructs the unchanged early interface for
-clocks with responsive tails. An explicit finite-reservoir counterexample
-shows that a shared transition shift alone does not protect the first output.
-A stronger, established cascaded-network condition protects the complete
-upstream local channel against downstream influence. Claims about optical
-outputs additionally require a specified causal dilation.
+An earlier one-way capture model yields nested target-record algebras with
+an analytic finite-time statistical margin, conditional on its ports,
+preparations and directionality. Here we ask a different question: can a
+single pointer lose access to one observable while gaining access to another?
+Under repeated identical spin exchange, the pointer's present contents
+generate two non-nested abelian subalgebras of the same input-qubit algebra
+at successive encounters. A cumulative archive reproduces both marginal
+measurements. At a finite deadline, a freshness flag restores algebraic
+inclusion but leaves a strictly positive optimal error in simulating the
+earlier slot from the later record.
 
-Within a zero-delay vacuum Markov model, effective capture and flagged
-storage give scalar first-record and nonscalar second-record target
-algebras. At a stated finite inspection time, a conservative analytic
-paired-input total-variation margin exceeds $7/125$, without discarding
-unfinished or erased runs. The second record cannot be simulated from the
-constant first record with worst-case error at most $7/250$ on that pair.
-These are nested algebras of supplied interfaces, not a derived change of
-an observer's access. Directionality, preparation, local ports and inspection
-time remain inputs; microscopic capture and complete energy accounting
-remain unresolved.
-
-The new arguments combine analytic proofs, scoped Lean checks of finite
-generator closure and conditional margins, and separate floating-point
-diagnostics. Physical assumptions and capture-tail premises are not formally
-derived. Earlier proofs retain their narrower scopes. Physical selection, cosmological
-entropy, relational transition dynamics, repeatability and empirical tests
-remain open. Reported reviews are LLM-assisted, not independent expert review.
+A separate classical sampler model predicts how much of a previous write
+remains at a fixed read port. Predictions frozen before a synthetic holdout
+were compatible with all four simulated mean contrasts. This tests the
+calculation within one model family, not a device or a cosmological
+transition. The reader and its accessible ports remain specified inputs.
+No new Lean certification or independent expert review is claimed.
 
 ## Scope and Claimed Contribution
 
@@ -133,6 +123,12 @@ new or derived from ICC. Selected finite-matrix and conditional statistical
 steps have Lean coverage; the full dynamics do not. These results are not
 composed with Appendices E-G into a single apparatus.
 
+Version 0.4.0 adds Appendix I. It distinguishes the current material record
+from an archive and tests the distinction against extra readable outputs.
+It also gives a delay-dependent prediction for a separate, classical
+sampler. These results concern specified readers, not the selection of a
+reader from a global state.
+
 The narrower claim explored here is that these ingredients may admit a distinct
 cosmological application. In this interpretation, successive aeons are not
 fundamentally successive global states. They are different locally readable
@@ -171,6 +167,8 @@ limited to the proposed synthesis and research question.
 | Causal field access | Scalar early and nonscalar late induced records under one fixed local coupling and supplied support-bounded timing laws | A derived clock-support guarantee, full regional access, autonomous selector or aeonic transition |
 | Clock tails and reservoir feedback | Responsive timing tails spoil the tested scalar interface; a common-mode shift alone fails in an explicit finite reservoir | A no-go for all clocks, causal dilations or ICC |
 | One-way capture and storage | Under a stipulated cascade, a constant first-record channel and nonscalar second record survive flagged erasure with an analytic finite-time margin | Microscopic directionality, generated inspection time, selected observer access, closed energy ledger or cosmological dynamics |
+| Overwritten detector slot | Successive slots generate non-nested algebras. A freshness flag restores inclusion at a deadline but not exact statistical recovery | Replacement for a cumulative observer or a derived cosmological selector |
+| Matched-history sampler | Independent virtual calibration predicts a decaying voltage difference at four read delays | A physical measurement, global erasure or an entropy reset |
 
 The [v0.1.5 reproducibility supplement](./research/v015/README.md) separates
 analytic identities, exact-arithmetic certificates, numerical checks and
@@ -1795,7 +1793,7 @@ finite-dimensional entanglement test, while an Einstein-Cartan-inspired
 restriction of its admissible CAR family yields a bounded finite example with
 strict competing minima and stationary entanglement contrast at two cells. Its
 first three-cell extension fails boundary-independent robustness. A four-cell
-periodic extension has a locally robust small-twist branch, but a matched
+periodic extension passes the sampled small-twist tests, but a matched
 non-axial density contact reproduces the primary gate and the same branch-cost
 law. The final bounded classification shows that every nonzero contact in the
 declared translation-invariant onsite quartic class shares that law. The
@@ -1879,6 +1877,15 @@ ports, preparation, directionality and an inspection time. It neither selects
 an observer's accessible interface nor makes that interface change
 autonomously. Microscopic capture, terminal readout and complete resource
 accounting remain open; no entropy reset follows.
+
+Appendix I compares the current contents of one detector slot after two
+successive encounters under the same exchange law. Each snapshot reveals
+something the other cannot. Keeping the full history would recover both
+snapshots. At a finite deadline, a flag that distinguishes stale from
+fresh readings restores algebraic inclusion, yet cannot reproduce the
+earlier measurement statistics exactly. The distinction depends on which
+records physically reach the reader. A separate simulated sampler tests a
+prediction about residual memory, not a cosmological transition.
 
 To become a physical theory, the hypothesis needs:
 
@@ -4269,6 +4276,144 @@ gains $M2$. The result is a sufficient conditional access example under a
 fixed effective law, not the missing ICC selector, a closed finite apparatus,
 a cosmological entropy functional or an aeonic transition.
 
+## Appendix I. What Survives in a Detector Record?
+
+### I.1. One slot is not an archive
+
+Consider an unknown source qubit and two successive probes prepared along
+positive $Z$. Each probe undergoes the same partial swap with the source,
+$U=\cos\theta\,I-i\sin\theta\,V$, where $V$ swaps the spins. This is the
+collision model of [Ziman et al. (2002)](https://doi.org/10.1103/PhysRevA.65.042105).
+The record comparison adds one fixed $X$ analyzer and a pointer with room
+for one symbol. Each departing probe overwrites the slot with a sign, or a
+blank on failed registration. Old symbols leave with the outgoing modules.
+No outcome is discarded. The question concerns the observable on the
+*initial source* inferred from the current pointer, not a change to the
+physical pointer basis.
+
+Take $\theta=\pi/4$. Writing $D_j$ for the signed observable before loss,
+the first probe gives $D_1=(X+Y)/2$. Summing over the first outcome before
+computing the second gives $D_2=X/2$. For input-independent registration
+efficiency $0<\eta\leq1$, the complete effects are
+
+$$
+F_{j,\pm}=\tfrac{\eta}{2}(I\pm D_j),\qquad F_{j,0}=(1-\eta)I .
+$$
+
+Each $D_j$ squares to a scalar, so its effects generate precisely the
+complex span of $I$ and $D_j$. The two axes are not parallel: neither
+span contains the other. They are different embeddings of the same
+abstract abelian algebra, not two different algebra types. The distinction
+can also be read from probabilities: the two $Y$ eigenstates have identical
+second-slot laws but first-slot total variation $\eta/2$. Conversely, the
+two eigenstates of $(X-Y)/\sqrt{2}$ have identical first-slot laws but
+second-slot total variation $\eta/(2\sqrt{2})$. Neither record is a
+classical postprocessing of the other.
+
+**Archive versus freshness flag.** A complete archive retains both
+symbols, including blanks. Each snapshot is a marginal of that record.
+Its effects generate $M_2$ because the two axes are not parallel. This
+does not implement all sharp qubit measurements.
+
+Now cap snapshot $j$ at passage $j$ or a common deadline, whichever comes
+first. Let $p_0,p_1,p_2$ be the probabilities of zero, exactly one, and at
+least two passages by that deadline, with $p_1,p_2>0$. Arrivals are
+independent of input and registration, and waiting does not change the
+source. Write $F_j$ for the corresponding three-outcome law above on input
+$\rho$, and $F_0$ for a certain blank. Compare the earlier slot alone,
+$P_1$, with the later slot plus a bit reporting whether passage two occurred,
+$Q_2$. The two blocks of $Q_2$ label distinct outcomes:
+
+$$
+P_1=p_0F_0+(p_1+p_2)F_1,\qquad
+Q_2=(p_0F_0+p_1F_1)\oplus p_2F_2 .
+$$
+
+The two signed differences of effects in $Q_2$ are $\eta p_1D_1$ and
+$\eta p_2D_2$. They generate $M_2$, which contains the earlier algebra.
+Unlike an archive, however, the flag does not say what was overwritten.
+
+**Exact simulation error.** Let $K$ range over input-independent classical
+stochastic maps from one flagged later record to the earlier symbol
+alphabet. At $\theta=\pi/4$, the optimal worst-case total variation error
+over all input-qubit states is
+
+$$
+\inf_K\sup_{\rho}\operatorname{TV}\bigl(KQ_2(\rho),P_1(\rho)\bigr)
+=\frac{\eta p_2}{4}.
+$$
+
+For the two $Y$ eigenstates, the earlier laws are separated by
+$\eta(p_1+p_2)/2$ and the flagged later laws by only $\eta p_1/2$.
+Classical processing cannot increase this latter distance. By the triangle
+inequality, the worst-case error is at least half the difference.
+Conversely, forgetting the flag gives $P_2=p_0F_0+p_1F_1+p_2F_2$.
+Since $D_1-D_2=Y/2$ and the blank probabilities agree,
+
+$$
+\operatorname{TV}(P_2(\rho),P_1(\rho))
+=\frac{\eta p_2}{4}\left|\operatorname{Tr}(\rho Y)\right|
+\leq\frac{\eta p_2}{4}.
+$$
+
+This attains the lower bound. The flag changes the generated algebra but
+does not improve this particular minimax error. This is a statement about
+outcome distributions, not recovery of a past individual sign, the input
+state or the measurement backaction. The proof is analytic, not Lean-checked.
+
+A complementary negative control uses a prescribed two-dimensional input
+of a Dicke cascade. At unit efficiency the first click record, including
+silence up to the deadline, is scalar on that input; the full timed record
+is not. Under independent unflagged photon loss at any efficiency strictly
+between zero and one, the first registered photon can be the second emitted
+photon. Both records then generate the same diagonal algebra, although
+their discrimination performance differs. This is why a change of accuracy
+is not sufficient evidence for a change of algebra.
+
+### I.2. Predicting a trace before reading the histories
+
+Can the same final symbol hide a physically readable trace of a preceding
+write? This is a separate classical diagnostic, not a microscopic
+implementation of the spin detector. Reset a sampler capacitance $C_s$ to
+zero. Apply either zero or $-V_s$ for duration $w$ through off-state
+conductance $G_{\rm off}$, followed in both cases by $+V_s$ through
+$G_{\rm on}>0$. Read the same voltage port after delay $t$. Subtracting the
+two solutions of $C_s\dot v=G(v_{\rm drive}-v)$ gives the mean gap before
+digitization for zero-mean additive read noise:
+
+$$
+\Delta v(t)=V_s(1-e^{-G_{\rm off}w/C_s})e^{-G_{\rm on}t/C_s}.
+$$
+
+The first factor in parentheses determines whether the earlier write enters
+the sampler; the last factor determines how much remains. With perfect
+off-state isolation and no other path this port has no history signal.
+Positive leakage leaves a nonzero analog gap at every finite delay for
+$V_s,w>0$. This need not be resolvable with a noisy or quantized reader.
+
+**Synthetic holdout, not laboratory data.** Separate off-state uptake and
+on-state settling preparations gave $G_{\rm off}/G_{\rm on}=0.009828$ and
+$C_s/G_{\rm on}=1.00022$ ms in the virtual sampler. The predictions below
+were frozen before generating 256 independent matched pairs per delay.
+Every pair was retained; no parameter was refit.
+
+| Read delay (ms) | Frozen mean gap (mV) | Simulated holdout mean (mV) |
+|---:|---:|---:|
+| 0.35 | 4.831 | 4.905 |
+| 0.70 | 3.404 | 3.405 |
+| 1.40 | 1.691 | 1.768 |
+| 2.80 | 0.417 | 0.455 |
+
+Prediction and holdout intervals for the means overlapped at each delay
+under the prespecified approximate uncertainty rule. The generator and
+predictor use the same one-pole model family: this is an implementation
+and data-separation check, not independent evidence for that law in nature.
+An extra storage mode or feedthrough path could give a different decay.
+A null at this port would bound distinguishability for this reader, not
+establish global erasure. No cosmological entropy or aeonic transition
+follows from either example. Derivations, scripts, calibration and frozen
+results are indexed in the [v0.4.0 supplement](./research/v040/README.md).
+
 ## References
 
 - Aberg, J. (2014). [Catalytic Coherence](https://arxiv.org/abs/1304.1060v3).
@@ -4476,6 +4621,9 @@ a cosmological entropy functional or an aeonic transition.
 - Zanardi, P., Dallas, E., Andreadakis, F., and Lloyd, S. (2024). [Operational
   Quantum Mereology and Minimal Scrambling](https://arxiv.org/abs/2212.14340).
   *Quantum* 8, 1406.
+- Ziman, M., et al. (2002). [Diluting quantum information: An analysis of
+  information transfer in system-reservoir interactions](https://doi.org/10.1103/PhysRevA.65.042105).
+  *Physical Review A* 65, 042105.
 
 ## Conceptual Provenance and AI-Assistance Disclosure
 
@@ -4507,7 +4655,9 @@ finite-window error and energy accounting, and their scoped formal checks;
 the timing-label algebra obstruction and conditional causal field-access
 example, their exact diagnostics and bounded reviews; the one-way capture
 study and the 20 November block-rotation, simulation and timing analyses;
-literature discovery and
+the Dicke cascade, exchange-memory model, freshness-flag simulation bound
+and numerical checks in Appendix I; the virtual sampler design, synthetic
+calibration, frozen predictions and holdout comparison; literature discovery and
 comparison; code drafting and review; manuscript organization; English drafting
 and rewriting; and preparation of publication metadata. Much of the present
 wording, formal presentation, and exploratory code was generated or revised

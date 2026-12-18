@@ -1,6 +1,6 @@
 # Open Questions
 
-This document accompanies version 0.3.2 (11 November 2026). Its purpose is to
+This document accompanies version 0.4.0 (revised 16 December 2026). Its purpose is to
 identify what remains unresolved.
 
 The first selection-rule issue is isolated as a finite-dimensional
@@ -123,11 +123,20 @@ destroy exact scalar access? Can an observer's access to the two ports be
 derived without supplying the desired sequence? The analytic margin at
 `T=8` does not generate that read time or close preparation and energy costs.
 
-For the next physical test, fix one observer, its operations and retained
-records before selecting any event or calculating entropy. Can the complete
-measurement set change for a reason other than choosing a different port?
-Distinguish exact exclusion from a predeclared error threshold, and compare
-against simple acquisition of a record of the conserved observable.
+The v0.4.0 [single-slot comparison](../research/v040/README.md) fixes the
+analyzer and derives non-nested input algebras for successive pointer
+contents. A full archive reproduces the earlier slot exactly. A freshness
+flag restores algebraic inclusion at the deadline, but the optimal
+single-record simulation error at $\theta=\pi/4$ is still $\eta p_2/4$.
+Which physical interactions determine whether the reader can access the
+old sign, a timing signal, or only the flag? Can we bound the error when
+an auxiliary record retains partial information about the overwritten sign?
+
+The separate virtual sampler compares two prescribed histories, not qubit
+measurements. Would a second storage mode change its predicted delay
+dependence beyond the uncertainty fixed by independent calibration?
+Relating a detectable voltage difference to qubit measurement recovery
+would require an explicit joint model of the detector and reader.
 
 ## Main failure points
 

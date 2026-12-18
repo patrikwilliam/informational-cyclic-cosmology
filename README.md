@@ -8,7 +8,7 @@ Author: Patrik William Pustejovsky
 DOI (all versions):
 [10.5281/zenodo.21115416](https://doi.org/10.5281/zenodo.21115416).
 
-This repository contains version 0.3.2 of a conceptual research note on emergent
+This repository contains version 0.4.0 of a conceptual research note on emergent
 time, informational conservation, entropy as local readability, and cyclic
 cosmology. It includes a minimal finite-dimensional illustration showing how the
 same global pure state can have different bipartite entanglement entropies under
@@ -41,9 +41,9 @@ inspection remain specified; this does not derive observer access or an ICC
 selector. Scoped Lean proofs check finite generator closure and conditional
 statistical margins, not the complete dynamics or physical assumptions.
 
-Release date: 11 November 2026.
+Prepared 11 December 2026. Revised 16 December 2026.
 
-This is version 0.3.2. Its purpose is to be broken.
+This is version 0.4.0. Its purpose is to be broken.
 
 The goal is not to defend this formulation, but to expose it to serious
 criticism, identify where it fails, and use those failure modes to build a
@@ -89,6 +89,25 @@ transported-branch cost law. A bounded analytic classification extends that law
 to every nonzero Hermitian translation-invariant onsite quartic contact in the
 declared four-cell class. This is a stop result for EC specificity, not a
 positive extension of the main ICC proposal.
+
+## What Changed in 0.4.0
+
+Appendix I asks what one detector can read *now*, as distinct from what an
+observer could learn by saving all earlier outputs. Under fixed spin
+exchange, one overwritten slot yields non-nested embedded algebras at two
+successive encounters. A cumulative archive reproduces both measurements.
+At a deadline, knowing whether the second passage occurred restores
+algebraic inclusion but not the earlier statistics. At $\theta=\pi/4$,
+the smallest worst-case total variation error for simulating the earlier
+slot from the flagged later record is $\eta p_2/4$, where $\eta$ is the
+registration efficiency and $p_2$ is the probability of at least two
+passages. The reader's physical access remains an assumption, not a
+cosmological selection rule.
+
+A separate sampler calculation uses independent virtual calibration to
+predict the residual effect of a previous write at four delays. The holdout
+is simulated, not a laboratory measurement. See the [print PDF](./Informational-Cyclic-Cosmology-v0.4.0.pdf)
+and [derivations, data and reproduction instructions](./research/v040/README.md).
 
 ## What Changed in 0.3.2
 
@@ -415,6 +434,9 @@ itself falsify the central aeonic boundary proposal.
 ## Main Document
 
 - [PAPER.md](./PAPER.md)
+- [Formatted A4 PDF (v0.4.0)](./Informational-Cyclic-Cosmology-v0.4.0.pdf)
+- [v0.4.0 release notes and build instructions](./RELEASE_NOTES-v0.4.0.md)
+- [v0.4.0 record and sampler supplement](./research/v040/README.md)
 - [Formatted PDF (v0.3.2)](./Informational-Cyclic-Cosmology-v0.3.2.pdf)
 - [Release notes for v0.3.2](./RELEASE_NOTES-v0.3.2.md)
 - [Release instructions](./RELEASE_INSTRUCTIONS-v0.3.2.md)
